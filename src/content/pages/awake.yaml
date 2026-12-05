@@ -1,0 +1,70 @@
+path: /awake-in-the-wild
+order: 21
+group: Angebote
+nav: "Awake in the Wild"
+title: "Awake in the Wild – Retreat bei Hamburg | School of Nature"
+description: "Outdoor-Retreat in der Lüneburger Heide: 3 Nächte mit 24 Stunden Auszeit allein im Wald, Achtsamkeit, Lagerfeuer und Coaching. 850 € inkl. Verpflegung."
+summary: "Awake in the Wild: Outdoor-Retreat in Jesteburg (30 km südlich von Hamburg), 3 Nächte, davon eine im Wald mit 24 Std. Solo-Auszeit; 850 € inkl. MwSt., auch individuell buchbar."
+image: haengematte-am-see-abendrot
+jsonld:
+  - "@type": Service
+    "@id": "{{url}}#retreat"
+    name: "Awake in the Wild – Outdoor-Retreat"
+    serviceType: "Outdoor-Retreat / Naturcoaching"
+    description: "Outdoor-Retreat im Basiscamp der School of Nature in Jesteburg: zwei Hotelnächte, eine Nacht im Wald, 24 Stunden Auszeit allein im Wald, Achtsamkeits- und Reflexionsübungen, professionelle Begleitung, Follow-up mit 60 Minuten Einzelcoaching."
+    provider: { "@id": "{{site}}/#organization" }
+    areaServed: { "@type": Place, name: "Jesteburg, Lüneburger Heide" }
+    offers: { "@type": Offer, price: "850", priceCurrency: EUR, url: "{{url}}" }
+blocks:
+  - type: hero
+    image: haengematte-am-see-abendrot
+    eyebrow: "Outdoor-Retreat · Lüneburger Heide"
+    title: "Awake in the Wild"
+    lead: "Ein Retreat. Eine Reise in die Natur. Und zu dir selbst. Sei draußen. Spür dich. Erfahre dich. Werde wild."
+    button: { label: "Termin anfragen", href: "/contact" }
+
+  - type: cards
+    columns: 2
+    items:
+      - title: "Du fühlst …"
+        body: "… dich manchmal leer und müde? Du hast den Kopf voller Fragezeichen. Im Bauch rumort es. Deine Emotionen überrennen dich. Irgendetwas stimmt nicht."
+      - title: "Du weißt …"
+        body: "… dass sich etwas ändern sollte. Nur was? Dass du Antworten brauchst. Aber auf welche Fragen?"
+
+  - type: text
+    tone: tint
+    title: "In der Natur findet deine Seele nach Hause"
+    body: |
+      Mach dich auf den Weg – zu deinem Inneren. Entdecke Verborgenes, werde wütend, schließe Frieden, erkenne Grenzen. Überschreite sie. Lerne dich neu kennen. Wachse. Verändere dich. Oder betrachte dich einfach total verliebt.
+
+      Geh deinen Weg zu mehr Klarheit, persönlichem Wachstum und tiefer Zufriedenheit. **Wach auf und werde wild.**
+    image: carsten-dujesiefken-im-wald
+
+  - type: facts
+    title: "Leistungen & Preis"
+    intro: "Dein Retreat findet im Basiscamp der School of Nature statt – zugleich unser Zuhause – etwa 30 km südlich von Hamburg in der Lüneburger Heide."
+    items:
+      - { label: "Preis", value: "**850 € inkl. MwSt.** für 3 Nächte, Verpflegung und Programm" }
+      - { label: "Ort", value: "Jesteburg, Lüneburger Heide (30 km südlich von Hamburg)" }
+      - { label: "Unterkunft", value: "Zwei Nächte im komfortablen Einzelzimmer im Hotel im Ort, eine Nacht unter freiem Himmel oder unter einer Plane bei uns im Wald" }
+      - { label: "Auszeit", value: "24 Stunden allein im Wald – wir sind immer in deiner Nähe" }
+      - { label: "Programm", value: "Übungen zu Wahrnehmung, Achtsamkeit und Reflexion in der Natur; professionelle Begleitung durch Carsten, auch während der Waldauszeit" }
+      - { label: "Verpflegung", value: "Liebevoll zubereitetes vollwertiges Essen, auf Wunsch vegetarisch oder vegan – gekocht wird, wann immer es geht, am Lagerfeuer" }
+      - { label: "Follow-up", value: "E-Mail-Impulse und 60 Minuten Einzelcoaching per Zoom" }
+      - { label: "Termine", value: "Individuell nach Absprache – auch in Wald, Bergen oder am Meer" }
+    button: { label: "Termin anfragen", href: "/contact" }
+
+  - type: faq
+    tone: tint
+    title: Häufige Fragen zu Awake in the Wild
+    items:
+      - q: "Für wen ist das Retreat geeignet?"
+        a: "Für alle, die eine Umbruchphase erleben, Klarheit suchen oder einfach wieder bei sich ankommen möchten. Outdoor-Erfahrung ist nicht nötig."
+      - q: "Was passiert, wenn das Wetter schlecht ist?"
+        a: "Wir sind für jedes Wetter ausgerüstet. Bei Bedarf nutzen wir Planen, Lagerfeuer oder unseren Kaminraum."
+      - q: "Kann ich das Retreat verschenken?"
+        a: "Ja – mit einem [Geschenkgutschein](/geschenkgutscheine) mit frei wählbarem Wert."
+
+  - type: cta
+    title: "Bereit, wach zu werden?"
+    button: { label: "Termin anfragen", href: "/contact" }

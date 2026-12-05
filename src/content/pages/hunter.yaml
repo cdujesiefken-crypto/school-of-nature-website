@@ -1,0 +1,117 @@
+path: /mindful-hunter
+order: 23
+group: Angebote
+nav: "The Mindful Hunter – Jagdcamp"
+title: "Jagdreise in Deutschland: The Mindful Hunter | School of Nature"
+description: "3 Tage Jagdcamp im Schlosswald bei Ingolstadt: achtsame Jagd hautnah erleben, auch für Nichtjäger. Zelt, Mahlzeiten, Ansitze und Kurse inkl., 785 €."
+summary: "The Mindful Hunter: 3 Tage Jagd- und Waldcamp im Schlosswald von Baron Freyberg (Jetzendorf bei Ingolstadt), auch für Nichtjäger, max. 10 Teilnehmende, 785 € inkl. MwSt."
+image: hirsche-im-morgenlicht
+jsonld:
+  - "@type": Service
+    "@id": "{{url}}#camp"
+    name: "The Mindful Hunter – 3 Tage Jagdcamp"
+    serviceType: "Jagdreise / Naturerlebnis"
+    description: "Dreitägiges Waldcamp mit Jagd, Ansitzen mit erfahrenen Jägern, Fährtenkunde, Wildverarbeitung, Lagerfeuerküche, Achtsamkeits- und Wahrnehmungsübungen im Schlosswald von Baron Freyberg in Jetzendorf bei Ingolstadt."
+    provider: { "@id": "{{site}}/#organization" }
+    areaServed: { "@type": Place, name: "Jetzendorf bei Ingolstadt, Bayern" }
+    offers: { "@type": Offer, price: "785", priceCurrency: EUR, url: "{{url}}" }
+blocks:
+  - type: hero
+    image: hirsche-im-morgenlicht
+    eyebrow: "Echtes Männerwochenende – auch für Nichtjäger"
+    title: "The Mindful Hunter: Vom Gejagten zum Jäger"
+    lead: "Einfach mal raus und was erleben: 3 Tage Jagd, Campleben und Natur – Zeit für dich."
+    button: { label: "Platz anfragen", href: "/contact" }
+
+  - type: text
+    title: "Du willst einfach mal wieder raus? Geh jagen!"
+    body: |
+      Du gibst immer alles, hart am Limit. Job und Familie sind fordernd, dein Smartphone wird mit Nachrichten geflutet, jeder zerrt an dir. Die Tage sind hektisch, der Kalender ist voll.
+
+      Lass dich in die Geheimnisse der Jagd einführen. Tauche ein in den Rhythmus der Natur. Beobachte Wild, erkunde den Wald. Finde neue Verbindungen, entdecke Gemeinschaft. Lass den Alltag hinter dir und schaffe Klarheit: **Was ist wirklich wichtig?**
+    image: jaeger-im-wald
+
+  - type: text
+    tone: tint
+    title: "Wir laden dich ein: 3 Tage auf der Jagd"
+    body: |
+      Als erfahrene Jäger, Förster, Wildnispädagogen und Mentoren verbringen wir mit dir drei Tage und Nächte im Wald. Wir jagen, leben im Wald, schnitzen und kochen gemeinsam am Lagerfeuer. Wir laden dich zu Achtsamkeits- und Wahrnehmungsübungen ein und zu Storytelling am Feuer. Du übst dich im Fährtenlesen und in der Orientierung mit traditionellen Mitteln. Morgens und abends gehst du mit erfahrenen Jägern oder allein hinaus.
+
+      Bei gemeinschaftlichen Ansitzen hast du mit etwas Jagdglück die Gelegenheit, die respektvolle Tötung eines Wildes mitzuerleben. **Jeder entscheidet selbst, ob er dabei sein möchte.** Dem erlegten Wild zeigen wir in einer Zeremonie Respekt und Dankbarkeit und verarbeiten es unter Anleitung für unsere Mahlzeiten. Hier draußen kommst du zur Ruhe, deine Sinne schärfen sich, und du spürst, was du wirklich brauchst.
+    image: lagerfeuer-bei-nacht
+    imageSide: left
+
+  - type: facts
+    title: "Was ist enthalten?"
+    items:
+      - { label: "Preis", value: "**785 € inkl. MwSt.**" }
+      - { label: "Unterkunft", value: "3 Tage und Nächte im eigenen Zelt auf einer Waldlichtung oder unter Baumkronen" }
+      - { label: "Verpflegung", value: "Alle Mahlzeiten (gemeinsam zubereitet) sowie Tee, Kaffee, Wasser und Saft" }
+      - { label: "Jagd", value: "3 Ansitze auf Wild, auf Wunsch mit einem erfahrenen Jäger oder als Eigenansitz; erlegtes Wild kann nach Absprache übernommen werden" }
+      - { label: "Programm", value: "Alle Übungen, Meditationen und Waldexkursionen" }
+      - { label: "Gruppe", value: "maximal 10 Teilnehmende" }
+      - { label: "Ort", value: "Schlosswald von Baron Freyberg in Jetzendorf bei Ingolstadt – rund 40 Autominuten von München (Eigenanreise)" }
+      - { label: "Bedingungen", value: "Volljährigkeit; Unverträglichkeiten und Allergien bitte vorab angeben; kein Alkohol, keine Drogen; stornierbar bis 14 Tage vorher" }
+      - { label: "Termine", value: "Wird regelmäßig angeboten – nächster Termin auf Anfrage" }
+    button: { label: "Platz anfragen", href: "/contact" }
+
+  - type: steps
+    tone: tint
+    eyebrow: Ablauf
+    title: "So verlaufen die drei Tage"
+    items:
+      - kicker: Donnerstagabend
+        title: Ankommen am Feuer
+        body: "Wir heißen euch in einer ersten Runde am Lagerfeuer willkommen und geben einen Ausblick. Jeder findet seinen Schlafplatz und baut sein Zelt auf. Den Abend beschließen Geschichten über die Jagd und das Leben im Wald."
+      - kicker: Freitag
+        title: Wahrnehmen und vorbereiten
+        list:
+          - "Aufmerksamkeits- und Wahrnehmungsübungen, Verhalten im Wald, Landschaftsökologie"
+          - "Holz hacken und sägen, Feuerarten, Kochen am Lagerfeuer"
+          - "Erkundung des Campumfelds: Wer lebt hier? Was wächst hier?"
+          - "Vorbereitung auf den Ansitz, Biologie einzelner Tierarten"
+          - "Abendjagd – bei Jagderfolg Zeremonie und Aufbrechen des Wildes"
+          - "Teilen des Erlebten am Lagerfeuer"
+      - kicker: Samstag
+        title: Jagen und verwerten
+        list:
+          - "Morgenjagd"
+          - "Exkursion: Einfluss von Jagd und Wild auf die heimische Natur; Fährtenkunde"
+          - "Grundlagen der Jagdpraxis am Lagerfeuer"
+          - "Zeremonie am Wildkörper, Aus-der-Decke-schlagen und Zerwirken"
+          - "Den ganzen Körper verwerten: Fell, Knochen, Därme"
+          - "Verschiedene Kocharten am Feuer, Abendjagd, Storytelling"
+      - kicker: Sonntag
+        title: Abschluss
+        list:
+          - "Ausgiebiges Frühstück"
+          - "Waldexkursion: Veränderungen in der Landschaft und ihre Auswirkungen"
+          - "Abschlussrunde"
+
+  - type: team
+    title: "Wer begleitet dich?"
+    members:
+      - name: Thomas
+        role: "Diplom-Forstingenieur, Wildnispädagoge, Jäger"
+        image: thomas-wildnispaedagoge
+        body: "Thomas ist gelernter Bankkaufmann und Diplom-Ingenieur der Forstwirtschaft. Lange Aufenthalte in den USA, Kanada und Südamerika haben ihn in der Wildnis geprägt. Er leitet eine private Forstverwaltung und ist als zertifizierter Wildnispädagoge Ansprechpartner für intensive Naturerfahrungen im Unternehmenskontext. Er hat die Gabe, die Geschichten von Landschaften zu lesen und weiterzugeben."
+      - name: Carsten Dujesiefken
+        role: "Gründer der School of Nature, Jäger, Wildnisführer"
+        image: carsten-mit-fernglas
+        body: "Carsten hat Betriebswirtschaft studiert, war Führungskraft in großen Unternehmen und hat eigene Unternehmen gegründet und erfolgreich verkauft. Sein eigentliches Zuhause ist die Natur: Er ist Jäger, Wildnispädagoge, Kanuguide, Wildnisführer und zertifizierter Coach in Transformational Leadership."
+
+  - type: faq
+    tone: tint
+    title: Häufige Fragen zum Jagdcamp
+    items:
+      - q: "Brauche ich einen Jagdschein?"
+        a: "Nein. Das Camp richtet sich an Jäger und an jagdlich Interessierte ohne Jagdschein. Nichtjäger begleiten die Ansitze mit einem erfahrenen Jäger."
+      - q: "Muss ich bei der Tötung eines Tieres dabei sein?"
+        a: "Nein. Jede und jeder entscheidet selbst, ob er oder sie bei der Erlegung dabei sein möchte."
+      - q: "Ist das Camp nur für Männer?"
+        a: "Es ist als echtes Männerwochenende konzipiert, richtet sich aber grundsätzlich an alle Jäger und jagdlich interessierten Menschen. Sprich uns einfach an."
+
+  - type: cta
+    title: "Platz im nächsten Jagdcamp reservieren"
+    body: "Die Jagdreise bieten wir regelmäßig an. Schreib uns – wir halten dich auf dem Laufenden."
+    button: { label: "Platz anfragen", href: "/contact" }

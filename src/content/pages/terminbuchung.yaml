@@ -1,0 +1,19 @@
+path: /terminbuchung
+order: 11
+group: Ausbildung
+nav: "Kostenfreies Erstgespräch"
+breadcrumb: [{ name: "Ausbildung Naturtherapeut", path: /naturtherapeut }]
+title: "Erstgespräch Ausbildung Naturtherapeut | School of Nature"
+description: "Frage dein kostenfreies Erstgespräch zur Ausbildung zum zertifizierten Naturtherapeuten an. Wir rufen dich zum vereinbarten Termin an – 15 bis 20 Minuten."
+summary: "Anfrage für das kostenfreie Erstgespräch (15–20 Min., telefonisch) zur Ausbildung zum Naturtherapeuten."
+image: heike-und-carsten-dujesiefken
+h1: "Dein kostenfreies Erstgespräch"
+blocks:
+  - type: contact
+    title: "Erstgespräch anfragen"
+    intro: |
+      Wir freuen uns, dich kennenzulernen! Nenn uns im Formular zwei, drei Terminvorschläge und erzähl kurz, wo du gerade stehst und was dich an der Ausbildung reizt. So können wir uns gut auf das Gespräch vorbereiten.
+
+      Wir rufen dich zum vereinbarten Termin an. Bitte nimm dir **etwa 15–20 Minuten** Zeit und sorge dafür, dass du ungestört bist.
+    subjects: ["Erstgespräch Ausbildung Naturtherapeut"]
+    context: "Erstgespräch Naturtherapeut"

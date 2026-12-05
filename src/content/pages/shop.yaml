@@ -1,0 +1,50 @@
+path: /shop
+order: 5
+group: Kern
+nav: "Retreats, Reisen & Ausbildung – alle Angebote"
+title: "Retreats, Naturreisen & Ausbildung | School of Nature"
+description: "Alle Angebote der School of Nature auf einen Blick: Ausbildung Naturtherapeut, MännerQuest Schweden, Awake in the Wild, Kanutour Kanada, Jagdcamp und Gutscheine."
+summary: "Übersicht aller Angebote mit Preisen; Buchung per Anfrage."
+image: zelte-am-see
+pageType: CollectionPage
+h1: "Retreats, Reisen & Ausbildung"
+blocks:
+  - type: text
+    body: "Hier findest du alle Angebote der School of Nature mit Preisen. Gebucht wird ganz persönlich: Schick uns eine Anfrage – wir beantworten deine Fragen, stimmen Termine ab und senden dir die Anmeldeunterlagen. Unsere AGB erhältst du vorab mit deinem Angebot."
+  - type: cards
+    columns: 3
+    items:
+      - kicker: "Ausbildung · 2.300 €"
+        title: Zertifizierter Naturtherapeut
+        body: "3 Monate, online mit hohem Praxisanteil in der Natur. Vier Module von Körper bis Integration."
+        image: heike-und-carsten-am-lagerfeuer
+        href: /naturtherapeut
+      - kicker: "Schweden · 1.550 €"
+        title: MännerQuest Schweden
+        body: "Selbsterfahrung im Kynnefjäll mit 48 Stunden Auszeit allein in der Natur. Inkl. Unterkunft und Verpflegung."
+        image: carsten-am-felsen-schweden
+        href: /quest
+      - kicker: "Lüneburger Heide · 850 €"
+        title: Awake in the Wild
+        body: "3 Nächte Outdoor-Retreat mit 24 Stunden allein im Wald, inkl. Verpflegung und Follow-up-Coaching."
+        image: haengematte-am-see-abendrot
+        href: /awake-in-the-wild
+      - kicker: "Kanada · 2.750 €"
+        title: Der Fluss des Lebens
+        body: "12 Tage Kanu-Wildnisreise auf dem Nisutlin im Yukon. Max. 8 Teilnehmende, 30 % Anzahlung."
+        image: fluss-im-gegenlicht-yukon
+        href: /travel
+      - kicker: "Bayern · 785 €"
+        title: The Mindful Hunter
+        body: "3 Tage Jagd- und Waldcamp bei Ingolstadt – auch für Nichtjäger. Max. 10 Teilnehmende."
+        image: hirsche-im-morgenlicht
+        href: /mindful-hunter
+      - kicker: "Ab 25 €"
+        title: Geschenkgutschein
+        body: "Frei wählbarer Wert, ein Jahr gültig, volles Rückgaberecht."
+        image: kanu-im-gegenlicht
+        href: /geschenkgutscheine
+  - type: cta
+    title: "Unsicher, was zu dir passt?"
+    body: "Erzähl uns, wo du gerade stehst – wir beraten dich persönlich."
+    button: { label: "Anfrage senden", href: /contact }

@@ -1,0 +1,77 @@
+path: /geschenkgutscheine
+order: 31
+group: Angebote
+nav: "Geschenkgutscheine"
+title: "Geschenkgutschein: Naturerlebnis verschenken | School of Nature"
+description: "Ein Erlebnis in der Natur verschenken: Gutschein mit frei wählbarem Wert, ein Jahr gültig, volles Rückgaberecht. Ideal für ein außergewöhnliches Männerwochenende."
+summary: "Geschenkgutscheine: frei wählbarer Wert (ab 25 €), als PDF oder gedruckt, 1 Jahr gültig, 100 % Rückgaberecht innerhalb eines Jahres; Bestellung per Anfrage."
+image: kanu-im-gegenlicht
+jsonld:
+  - "@type": Product
+    "@id": "{{url}}#gutschein"
+    name: "Geschenkgutschein The School of Nature"
+    description: "Geschenkgutschein für Naturerlebnisse, Retreats und Mentoring der School of Nature – frei wählbarer Wert, als PDF oder gedruckt mit Umschlag, ein Jahr gültig, volles Rückgaberecht."
+    brand: { "@type": Brand, name: "The School of Nature" }
+    offers: { "@type": Offer, price: "25", priceCurrency: EUR, availability: "https://schema.org/InStock", url: "{{url}}", seller: { "@id": "{{site}}/#organization" } }
+blocks:
+  - type: hero
+    image: kanu-im-gegenlicht
+    eyebrow: Geschenkideen rund um Naturerlebnisse
+    title: "Ein Erlebnis in der Natur verschenken"
+    lead: "Mal etwas anderes schenken: Rauskommen. Back to Basics. Frei wählbarer Gutscheinwert – ohne Risiko, mit vollem Umtauschrecht."
+    button: { label: "Gutschein bestellen", href: "#kontakt" }
+
+  - type: text
+    title: "School of Nature Gutscheine"
+    body: |
+      Unsere Experiences und Mentoring-Angebote lassen sich individuell zuschneiden. Erfahrungen in der Natur erden, verbinden und inspirieren. Sie geben den Raum, sich besser kennenzulernen, die wahren Bedürfnisse und Werte zu entdecken, den eigenen Weg zu gehen und kraftvoll und kooperativ zu handeln.
+
+      **Kein Risiko:** Findet die oder der Beschenkte keine passende Experience, erhältst du innerhalb eines Jahres ab Kaufdatum dein Geld zurück.
+    image: haengematte-am-seeufer
+
+  - type: cards
+    tone: tint
+    title: "Ideen für deinen Gutschein"
+    columns: 2
+    items:
+      - kicker: Idee 1
+        title: "MännerQuest in Schweden"
+        body: "Quest mit Auszeit allein in der Natur, Unterkunft im Pensionat Kynnefjäll, Frühstück, Lunch und Abendessen inklusive."
+        href: /quest
+        image: seelandschaft-schweden
+      - kicker: Idee 2
+        title: "The Mindful Hunter"
+        body: "3 Tage Waldcamp mit Zelt und Verpflegung im Schlosswald von Baron Freyberg – mit Jäger, Wildzubereitung, Exkursionen und Kursen."
+        href: /mindful-hunter
+        image: jaeger-im-nebelwald
+      - kicker: Idee 3
+        title: "Awake in the Wild"
+        body: "Eine Reise in die Natur und zu dir selbst: 3-Tages-Auszeit mit einem Tag und einer Nacht allein im Wald. Sei draußen. Spür dich. Werde wild."
+        href: /awake-in-the-wild
+        image: haengematte-am-see-abendrot
+      - kicker: Idee 4
+        title: "Individuelle Naturerfahrungen"
+        body: "Von persönlichem Mentoring bis zu individuell geplanten Experiences wie Kanureisen oder Übernachten im Wald ist alles möglich."
+        image: blick-aus-dem-zelt-auf-den-see
+
+  - type: quote
+    text: "Ich habe mit Carsten vier Tage lang Schwedens Fjorde erkundet, weit entfernt von jeglicher Zivilisation, und bin transformiert zurückgekehrt. Danke für eine tolle Erfahrung in der Natur."
+    author: "Björn Behrendt, Entrepreneur"
+
+  - type: facts
+    title: "So funktioniert dein Gutschein"
+    items:
+      - { label: "Wert", value: "Frei wählbar ab 25 € – gern auch mehrere Gutscheine" }
+      - { label: "Format", value: "Als PDF zum Selbstausdrucken per E-Mail oder als farbiger Gutschein mit Umschlag per Post" }
+      - { label: "Gültigkeit", value: "1 Jahr ab Kaufdatum für alle Dienstleistungen der School of Nature (eine Marke der Pure Blue GmbH)" }
+      - { label: "Rückgabe", value: "100 % Rückgaberecht innerhalb eines Jahres, Erstattung per Überweisung oder PayPal" }
+      - { label: "Bestellung", value: "Einfach über das Formular unten anfragen – wir senden dir Rechnung und Gutschein" }
+    note: "Der Betrag enthält die gesetzliche Mehrwertsteuer von 19 %. Beim Einlösen bitte das Original vorlegen bzw. den Gutscheincode bei der Anfrage angeben. Eine Barauszahlung, der Weiterverkauf oder die Verwendung zum Kauf sonstiger Waren sind ausgeschlossen. Eigentum und Gefahr des zufälligen Untergangs gehen mit Übergabe bzw. Zustellung auf den Käufer bzw. Empfänger über. Die Pure Blue GmbH haftet nicht für Verluste oder Schäden durch zufälligen Untergang, Diebstahl oder rechtswidrige Nutzung des Gutscheins."
+
+  - type: contact
+    id: kontakt
+    tone: tint
+    title: "Gutschein bestellen"
+    intro: "Nenn uns Wert, gewünschtes Format (PDF oder Post) und gern eine Widmung – wir melden uns umgehend mit Rechnung und Gutschein."
+    subjects: ["Geschenkgutschein"]
+    context: "Gutscheinbestellung"

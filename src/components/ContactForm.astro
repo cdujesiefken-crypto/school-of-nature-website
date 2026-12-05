@@ -1,0 +1,44 @@
+---
+import site from '../site.json';
+interface Props { subjects?: string[]; context?: string }
+const { subjects = site.contact.subjects, context = '' } = Astro.props;
+---
+<form class="form" method="post" action="/api/contact" data-contact data-ok={site.contact.success} data-fail={site.contact.fail}>
+  <input type="hidden" name="context" value={context} />
+  <input type="hidden" name="ts" value="" data-ts />
+  <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off" /></label></div>
+  <div class="row">
+    <label>Name*<input name="name" required autocomplete="name" maxlength="120" /></label>
+    <label>E-Mail*<input name="email" type="email" required autocomplete="email" maxlength="200" /></label>
+  </div>
+  <div class="row">
+    <label>Telefon<input name="phone" type="tel" autocomplete="tel" maxlength="60" /></label>
+    {subjects?.length ? (
+      <label>Anliegen<select name="subject">{subjects.map((s: string) => <option>{s}</option>)}</select></label>
+    ) : <input type="hidden" name="subject" value="Anfrage" />}
+  </div>
+  <label>{site.contact.messageLabel}*<textarea name="message" rows="6" required maxlength="5000"></textarea></label>
+  <label class="consent"><input type="checkbox" name="consent" required /> <span set:html={site.contact.consent} /></label>
+  <button class="btn" type="submit">{site.contact.button}</button>
+  <p class="form-status" role="status" aria-live="polite"></p>
+  <p class="small muted">{site.contact.direct} <a href={`mailto:${site.org.email}`}>{site.org.email}</a>{site.org.telephone && <> · <a href={`tel:${site.org.telephone.replace(/[^+\d]/g, '')}`}>{site.footer.phoneDisplay ?? site.org.telephone}</a></>}</p>
+</form>
+<script>
+  for (const f of document.querySelectorAll<HTMLFormElement>('form[data-contact]')) {
+    const ts = f.querySelector<HTMLInputElement>('[data-ts]');
+    if (ts) ts.value = String(Date.now());
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const status = f.querySelector('.form-status')!;
+      const btn = f.querySelector('button')!;
+      btn.disabled = true; status.textContent = 'Wird gesendet …';
+      try {
+        const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { accept: 'application/json' } });
+        const j = await r.json().catch(() => ({}));
+        if (r.ok) { f.reset(); status.textContent = f.dataset.ok; f.classList.add('sent'); }
+        else status.textContent = j.message ?? f.dataset.fail;
+      } catch { status.textContent = f.dataset.fail!; }
+      btn.disabled = false;
+    });
+  }
+</script>

@@ -1,0 +1,41 @@
+path: /faq
+order: 6
+group: Kern
+nav: "Häufige Fragen"
+title: "FAQ: Naturtherapie, Retreats & Buchung | School of Nature"
+description: "Antworten auf häufige Fragen zur School of Nature: Ausbildung zum Naturtherapeuten, Retreats, MännerQuest, Kanureise, Jagdcamp, Gutscheine, Buchung und Anreise."
+summary: "Sammlung häufiger Fragen zu allen Angeboten, Voraussetzungen, Buchung und Gutscheinen."
+image: lagerfeuer-bei-nacht
+h1: "Häufige Fragen"
+blocks:
+  - type: faq
+    title: "Allgemein"
+    items:
+      - q: "Wer steckt hinter der School of Nature?"
+        a: "Heike und Carsten Dujesiefken haben die School of Nature 2012 gegründet. Beide kommen aus der Businesswelt, sind Jäger und Wildnispädagogen; Carsten ist zudem Kanuguide, Wildnisführer, Visionssucheleiter und zertifizierter Coach in Transformational Leadership. Die School of Nature ist eine Marke der Pure Blue GmbH in Jesteburg."
+      - q: "Was bedeutet Naturtherapie bzw. Naturcoaching?"
+        a: "Naturtherapie und Naturcoaching nutzen bewusste Erfahrungen in der Natur – Achtsamkeit, Stille, Rituale, Zeit allein draußen –, um Stress abzubauen, Selbsterkenntnis zu fördern und Veränderungsprozesse zu begleiten. Die Natur dient dabei als Spiegel und Erfahrungsraum."
+      - q: "Brauche ich Outdoor-Erfahrung oder besondere Fitness?"
+        a: "Für die meisten Angebote nicht. Die Kanutour in Kanada hat Expeditionscharakter und verlangt Grundfitness und Teamgeist – wir beraten dich vorab."
+  - type: faq
+    tone: tint
+    title: "Angebote & Preise"
+    items:
+      - q: "Was kostet die Ausbildung zum Naturtherapeuten?"
+        a: "2.300 €. Die Ausbildung dauert drei Monate und läuft online mit hohem Praxisanteil in der Natur."
+      - q: "Was kosten Retreats und Reisen?"
+        a: "Awake in the Wild 850 €, MännerQuest Schweden 1.550 € (inkl. Unterkunft und Verpflegung), The Mindful Hunter 785 €, Kanureise „Der Fluss des Lebens“ 2.750 € ab Whitehorse. Alle Preise inkl. MwSt., Details auf den jeweiligen Seiten."
+      - q: "Wann finden die nächsten Termine statt?"
+        a: "Termine planen wir laufend und teils individuell. Frag uns einfach über das Kontaktformular – wir nennen dir die nächsten Daten und halten dich auf dem Laufenden."
+  - type: faq
+    title: "Buchung & Gutscheine"
+    items:
+      - q: "Wie buche ich?"
+        a: "Per Anfrage über das Kontaktformular oder an welcome@school-of-nature.com. Wir melden uns persönlich, klären offene Fragen und schicken dir Angebot, AGB und Anmeldeunterlagen."
+      - q: "Kann ich ein Erlebnis verschenken?"
+        a: "Ja, mit einem Geschenkgutschein mit frei wählbarem Wert – als PDF oder gedruckt per Post, ein Jahr gültig, mit vollem Rückgaberecht."
+      - q: "Kann ich stornieren?"
+        a: "Die Storno- und Teilnahmebedingungen findest du in den AGB, die du mit deinem Angebot erhältst. Beim Jagdcamp ist eine Stornierung bis 14 Tage vor Beginn möglich."
+  - type: cta
+    title: "Deine Frage war nicht dabei?"
+    button: { label: "Schreib uns", href: /contact }

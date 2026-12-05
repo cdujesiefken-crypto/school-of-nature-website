@@ -1,0 +1,19 @@
+# 301-Weiterleitungen alter Wix-URLs
+/start / 301
+/home / 301
+/index.html / 301
+/gift-card /geschenkgutscheine 301
+/product-page/geschenkgutschein /geschenkgutscheine 301
+/product-page/männerquest-schweden /quest 301
+/product-page/m%C3%A4nnerquest-schweden /quest 301
+/product-page/the-mindful-hunter /mindful-hunter 301
+/product-page/fluss-des-lebens-30-anzahlung /travel 301
+/product-page/awake-in-the-wild /awake-in-the-wild 301
+/product-page/zertifizierter-naturtherapeut /naturtherapeut 301
+/product-page/* /shop 301
+/ueber-uns /%C3%BCber-uns 301
+/uber-uns /%C3%BCber-uns 301
+/kontakt /contact 301
+/angebote /shop 301
+/category/* /shop 301
+/cart-page /shop 301

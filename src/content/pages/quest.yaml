@@ -1,0 +1,115 @@
+path: /quest
+order: 20
+group: Angebote
+nav: "MännerQuest Schweden"
+title: "MännerQuest Schweden – Visionssuche für Männer | School of Nature"
+description: "MännerQuest im schwedischen Kynnefjäll: Selbsterfahrung für Männer mit 48 Stunden Auszeit allein in der Natur. Unterkunft & Verpflegung inkl., 1.550 €."
+summary: "MännerQuest Schweden: Männer-Selbsterfahrung im Kynnefjäll (Dalsland), Vorbereitung in der Gruppe, 48 Std. Solo-Auszeit in der Natur, Integration; 1.550 € inkl. Unterkunft und Verpflegung."
+image: carsten-am-felsen-schweden
+jsonld:
+  - "@type": TouristTrip
+    "@id": "{{url}}#trip"
+    name: "MännerQuest Schweden – The School of Heroes"
+    description: "Selbsterfahrung für Männer im Kynnefjäll (Dalsland, Schweden): zwei Tage Vorbereitung mit Workshops und Mentoring, 48 Stunden Auszeit allein in der Natur, anschließend Teilen und Integration. Unterkunft im Pensionat Kynnefjäll Natur."
+    touristType: ["Männer", "Selbsterfahrung", "Visionssuche"]
+    provider: { "@id": "{{site}}/#organization" }
+    itinerary: { "@type": Place, name: "Pensionat Kynnefjäll Natur, Dalsland, Schweden", address: { "@type": PostalAddress, addressRegion: "Dalsland", addressCountry: "SE" } }
+    offers: { "@type": Offer, price: "1550", priceCurrency: EUR, availability: "https://schema.org/PreOrder", url: "{{url}}" }
+blocks:
+  - type: hero
+    image: carsten-am-felsen-schweden
+    eyebrow: "The School of Heroes · MännerQuest"
+    title: "Eine Reise in die schwedischen Wälder. Mit dir selbst. Und der Natur."
+    lead: "Es ist Zeit für Neues. Kehre zurück als der Mann, der du wirklich bist."
+    button: { label: "Platz anfragen", href: "/contact" }
+
+  - type: quote
+    text: "Einfach nichts kann eine bessere Antwort auf die großen Fragen deines Lebens geben als die Natur. Jeder Berg, jeder See, Baum oder Stein, jedes Tier, das dir begegnet, berührt deine Seele und lädt dich ein, der großen Stille zu lauschen. Du musst nichts suchen, sondern wirst finden."
+    author: "Carsten Dujesiefken"
+
+  - type: text
+    title: "Irgendetwas ist anders als früher. Du spürst es."
+    body: |
+      Es muss sich etwas verändern. Das weißt du. Es macht dich unruhig und unsicher. Du versuchst, dieses Gefühl zu unterdrücken – bis es nicht mehr geht.
+
+      Du willst Klarheit. Dich richtig fühlen und gut leben. Du suchst die richtigen Fragen und willst Antworten finden.
+
+      Erlebe die Natur Schwedens als einen Ort, an dem du nichts sein und nichts leisten musst – der dich mit offenen Armen empfängt, genau so, wie du bist.
+    list:
+      - "Lerne dich und deine Verbindungen neu kennen und lieben."
+      - "Entdecke deine eigene Spiritualität jenseits von Glaubenssätzen und Religionen."
+      - "Lass dich beschenken mit neuen Erkenntnissen und Erfahrungen."
+      - "Erkenne, was zu tun ist – oder nicht mehr sein muss."
+      - "Lebe dein Leben aus tiefer Präsenz und Wahrhaftigkeit."
+    image: zelte-am-see
+
+  - type: text
+    tone: dark
+    title: "Keine Suche – eine Gelegenheit zu finden"
+    body: |
+      Die MännerQuest ist keine Suche im eigentlichen Sinne, sondern eine Gelegenheit, Neues zu finden und Verlorenes wiederzuentdecken. **Wir begleiten dich dabei.**
+
+      Wir sind ausgebildete Visionssucheleiter, Wildnisführer, Kanuguides, Mentoren und erfolgreiche Unternehmer. Aus eigener Erfahrung unterstützen wir dich bei deinem Gang in die Natur und dem, was neu entstehen und wachsen will. Deinen Weg gehst du selbst – wir schaffen den Raum, der dir Unterstützung, Halt und Gemeinschaft gibt.
+
+      *Carsten Dujesiefken & Frank Robra*
+
+  - type: steps
+    eyebrow: Ablauf
+    title: "So verläuft deine Quest"
+    items:
+      - kicker: "Tag 1–2"
+        title: Die Vorbereitung
+        body: "Die ersten beiden Tage verbringen wir gemeinsam mit den anderen Teilnehmern draußen in der Natur. In Workshops, Mentorings und Übungen klären wir unsere Absichten und die Fragen, die wir mit in die Quest nehmen wollen. Jeder sucht und findet seinen eigenen Platz. Technische Abläufe, Sicherheit und Organisatorisches besprechen wir ausführlich."
+      - kicker: "Tag 3–4"
+        title: Deine Auszeit
+        body: "Am Morgen des dritten Tages beginnt deine Zeit allein in der Natur: zwei Tage und Nächte an deinem Platz – am besten unter freiem Himmel, bei Regen mit Tarp oder Zelt. Du bist mit ausreichend Wasser versorgt; wir empfehlen, die Zeit fastend zu verbringen. Wir bleiben die ganze Zeit in deiner Nähe und sind da, wenn du etwas brauchst."
+      - kicker: "Tag 5"
+        title: Die Nachbereitung
+        body: "Du kehrst ins Basiscamp zurück, wo wir dich herzlich empfangen. Nach Dusche und Frühstück teilst du dein Erlebtes mit der Gruppe und erhältst auf Wunsch Rückmeldung von uns Mentoren. Es bleibt Zeit, die Eindrücke einzuordnen und die Integration in den Alltag vorzubereiten. Am nächsten Morgen reisen wir nach einem gemeinsamen Frühstück ab."
+
+  - type: facts
+    tone: tint
+    title: "Kosten & Leistungen"
+    items:
+      - { label: "Preis", value: "**1.550 € inkl. MwSt.**, inkl. Unterkunft und Verpflegung" }
+      - { label: "Programm", value: "5 Tage Quest inkl. 48 Stunden Auszeit allein in der Natur" }
+      - { label: "Unterkunft", value: "Einzelzimmer mit Dusche/WC in drei Holzhäusern im Wald, ca. 500 m vom Haupthaus des [Pensionat Kynnefjäll Natur](https://kynnefjall.com/) – schwedisch-rustikal und modern" }
+      - { label: "Verpflegung", value: "Frühstück, Lunch und Abendessen; gemeinsame Kochsessions am Lagerfeuer" }
+      - { label: "Inklusive", value: "Speisesaal, Seminarräume, Gästeküche, Feuerstelle mit Windschutz; Workshops, Mentorings und Übungen zur Findung deiner Quest" }
+      - { label: "Nicht enthalten", value: "Anreise bis zum Basiscamp (Auto oder Bahn bis Dingle, dort holen wir dich ab)" }
+      - { label: "Ausrüstung", value: "Warme Kleidung, Isomatte, Schlafsack, Regenschutz oder Zelt – bei Bedarf stellen wir dir diese Gegenstände" }
+      - { label: "Termine", value: "Nächster Termin auf Anfrage" }
+    button: { label: "Platz anfragen", href: "/contact" }
+
+  - type: text
+    title: "Wo? Das Kynnefjäll in Dalsland"
+    body: |
+      Das Pensionat „Kynnefjäll Natur“ liegt am westlichen Rand der Landschaft Dalsland. Das Kynnefjäll ist ein rund 30 km langer Höhenrücken mit Fjäll-Charakter: Krüppelkiefern, Feuchtgebiete, Waldtümpel und Seen. Es gilt als **Schwedens südlichste Wildmark** mit nur vereinzelten kleinen Höfen – viele Jahre war es ein festes Wolfsrevier.
+
+      **Anreise:** mit Auto, Bahn oder Fähre nach Göteborg, von dort etwa eine Stunde mit dem Zug nach Dingle, wo wir dich abholen.
+
+      **Verlängern?** Göteborg und Oslo sind jeweils etwa zwei Stunden entfernt. An der Westküste Bohusläns – etwa in Grebbestad oder Fjällbacka, 30–40 km vom Pensionat – liegt eines der schönsten Kajakreviere der Welt. Wir helfen dir gern bei der Planung.
+    image: seelandschaft-schweden
+    imageSide: left
+
+  - type: quote
+    tone: tint
+    text: "Wahre Lebenskraft zeigt sich nicht nur als Stehvermögen, sondern als Mut zum Neubeginn."
+    author: "Francis Scott Fitzgerald"
+
+  - type: faq
+    title: Häufige Fragen zur MännerQuest
+    items:
+      - q: "Was ist eine Quest bzw. Visionssuche?"
+        a: "Eine Quest ist eine begleitete Zeit allein in der Natur, eingebettet in Vorbereitung und Nachbereitung in der Gruppe. Sie bietet Raum, Abstand vom Alltag zu gewinnen, innere Fragen zu klären und mit neuer Klarheit zurückzukehren."
+      - q: "Muss ich fasten?"
+        a: "Wir empfehlen es für die 48 Stunden der Auszeit; Wasser hast du immer ausreichend. Gesundheitliche Fragen besprechen wir vorab individuell."
+      - q: "Bin ich während der Auszeit wirklich allein?"
+        a: "Du bist allein an deinem Platz, aber nie ohne Sicherheit: Wir bleiben die ganze Zeit in der Nähe und haben vereinbarte Zeichen, falls du etwas brauchst."
+      - q: "Warum nur für Männer?"
+        a: "Viele Männer erleben im geschützten Kreis anderer Männer eine besondere Offenheit. Themen wie Rolle, Kraft, Verletzlichkeit und Neubeginn lassen sich hier oft freier erkunden."
+
+  - type: cta
+    title: "Hast du noch Fragen?"
+    body: "Wir freuen uns auf deine Nachricht – und halten dich über die nächsten Termine auf dem Laufenden."
+    button: { label: "Nachricht schreiben", href: "/contact" }

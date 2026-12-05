@@ -1,0 +1,14 @@
+path: /agb
+order: 92
+group: Rechtliches
+nav: AGB
+title: "AGB | The School of Nature"
+description: "Allgemeine Geschäftsbedingungen der School of Nature: Unsere AGB erhältst du vorab per E-Mail als Anhang zu deinem individuellen Angebot."
+priority: 0.2
+h1: Allgemeine Geschäftsbedingungen
+blocks:
+  - type: prose
+    body: |
+      Unsere Allgemeinen Geschäftsbedingungen erhältst du **vorab per E-Mail als Anhang zu deinem Angebot** – zusammen mit den Teilnahme- und Stornobedingungen des jeweiligen Angebots.
+
+      Du möchtest die AGB schon vorher lesen? Schreib uns gern an [welcome@school-of-nature.com](mailto:welcome@school-of-nature.com) oder über das [Kontaktformular](/contact).

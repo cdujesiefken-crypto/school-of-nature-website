@@ -1,0 +1,44 @@
+path: /impressum
+order: 90
+group: Rechtliches
+nav: Impressum
+title: "Impressum | The School of Nature (Pure Blue GmbH)"
+description: "Impressum der School of Nature, einer Marke der Pure Blue GmbH, Roybergschneise 18, 21266 Jesteburg. Geschäftsführer Carsten Dujesiefken, HRB 205111."
+priority: 0.2
+h1: Impressum
+blocks:
+  - type: prose
+    body: |
+      **The School of Nature ist eine Marke der Pure Blue GmbH.**
+
+      ## Angaben gemäß § 5 DDG
+
+      Pure Blue GmbH  
+      Roybergschneise 18  
+      21266 Jesteburg  
+      Deutschland
+
+      **Vertreten durch den Geschäftsführer:** Carsten Dujesiefken  
+      **Sitz der Gesellschaft:** Jesteburg  
+      **Registergericht:** Amtsgericht Tostedt, HRB 205111
+
+      ## Kontakt
+
+      Telefon: +49 (0) 4183 7735381  
+      E-Mail: [cd@school-of-nature.com](mailto:cd@school-of-nature.com)
+
+      ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
+
+      Carsten Dujesiefken, Roybergschneise 18, 21266 Jesteburg
+
+      ## Verbraucherstreitbeilegung
+
+      Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+
+      ## Haftung für Inhalte und Links
+
+      Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt. Für Richtigkeit, Vollständigkeit und Aktualität übernehmen wir keine Gewähr. Für Inhalte externer Websites sind ausschließlich deren Betreiber verantwortlich.
+
+      ## Bildnachweise
+
+      Fotos: The School of Nature / Pure Blue GmbH; einzelne Motive Unsplash-Lizenz (u. a. Seb Mooze) und lizenzierte Stockfotos.

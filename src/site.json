@@ -1,0 +1,117 @@
+{
+  "name": "The School of Nature",
+  "url": "https://www.school-of-nature.com",
+  "lang": "de",
+  "locale": "de_DE",
+  "updated": "2026-12-05",
+  "description": "The School of Nature begleitet Menschen, Gruppen und Unternehmen seit 2012 durch tiefgreifende Erfahrungen in der Natur: Ausbildung zum Naturtherapeuten, Retreats, Männerquest und Leadership Mentoring.",
+  "defaultImage": "kanu-im-abendlicht",
+  "notFound": "Diesen Pfad gibt es hier nicht (mehr). Über die Startseite findest du alle Angebote – oder schreib uns einfach.",
+  "brand": {
+    "name": "School of Nature",
+    "tagline": "Soul · Heart · Mind",
+    "mark": "<svg viewBox='0 0 40 40' aria-hidden='true'><circle cx='20' cy='20' r='19' fill='#4d6122'/><path d='M20 8c5.5 5.5 7.3 11 5.5 16.5C24 28.6 21.8 31 20 32c-1.8-1-4-3.4-5.5-7.5C12.7 19 14.5 13.5 20 8z' fill='#efe7cf'/><path d='M20 13v19' stroke='#4d6122' stroke-width='1.5' stroke-linecap='round'/></svg>"
+  },
+  "theme": {
+    "bg": "#f6f3ec",
+    "fg": "#2f2c24",
+    "heading": "#263318",
+    "muted": "#6a6556",
+    "primary": "#4d6122",
+    "primary-hover": "#3c4d19",
+    "accent": "#9a6b25",
+    "link": "#4d6122",
+    "surface": "#ece6d6",
+    "card": "#fffdf8",
+    "line": "#ddd5c2",
+    "dark": "#1e2716",
+    "on-dark": "#d6dcc7",
+    "accent-on-dark": "#d9b36a",
+    "font-head": "'Fraunces Variable', Georgia, serif",
+    "font-body": "'Source Sans 3 Variable', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "head-weight": "500",
+    "head-tracking": "-.015em",
+    "radius": "10px",
+    "radius-btn": "999px",
+    "max": "1200px",
+    "quote-style": "normal",
+    "hero-overlay": "linear-gradient(180deg, rgba(20,26,12,.25) 0%, rgba(20,26,12,.3) 40%, rgba(20,26,12,.78) 100%)"
+  },
+  "org": {
+    "type": ["EducationalOrganization", "LocalBusiness"],
+    "name": "The School of Nature",
+    "legalName": "Pure Blue GmbH",
+    "description": "The School of Nature – eine Marke der Pure Blue GmbH aus Jesteburg in der Lüneburger Heide – begleitet seit 2012 Menschen, Gruppen und Unternehmen bei tiefgreifenden Wandlungsprozessen in und mit der Natur: Ausbildung zum zertifizierten Naturtherapeuten, Outdoor-Retreats, Männerquest in Schweden, Kanu-Wildnisreisen in Kanada, achtsame Jagd und Leadership Mentoring.",
+    "slogan": "Gehe in die Natur & entdecke neue Verbindungen.",
+    "email": "welcome@school-of-nature.com",
+    "telephone": "+49 4183 7735381",
+    "image": "heike-und-carsten-dujesiefken",
+    "logo": "/icon-512.png",
+    "foundingDate": "2012",
+    "priceRange": "€€",
+    "address": { "streetAddress": "Roybergschneise 18", "postalCode": "21266", "addressLocality": "Jesteburg", "addressRegion": "Niedersachsen", "addressCountry": "DE" },
+    "areaServed": [{ "@type": "Country", "name": "Deutschland" }, { "@type": "Country", "name": "Österreich" }, { "@type": "Country", "name": "Schweiz" }],
+    "knowsAbout": ["Naturtherapie", "Naturcoaching", "Visionssuche", "Männerarbeit", "Wildnispädagogik", "Achtsamkeit in der Natur", "Waldbaden", "Kanureisen", "Achtsame Jagd", "Leadership Mentoring", "Resilienz"],
+    "languages": ["de", "en"],
+    "sameAs": ["https://www.instagram.com/the_school_of_nature/", "https://www.facebook.com/SchoolofN", "https://www.youtube.com/channel/UC8eM3Bz7NRai3pAyzoWgDWQ", "https://www.pinterest.de/carstendujesief/"],
+    "parentOrganization": { "@type": "Organization", "name": "Pure Blue GmbH", "url": "https://www.pure-blue.de" }
+  },
+  "people": [
+    { "id": "carsten-dujesiefken", "founder": true, "name": "Carsten Dujesiefken", "jobTitle": "Gründer der School of Nature, Mentor und Wildnisführer", "image": "carsten-dujesiefken-portrait", "description": "Studierter Betriebswirt, ehemaliger Manager und Unternehmer; Jäger, Wildnispädagoge, Kanuguide, Wildnisführer, Visionssucheleiter und zertifizierter Coach in Transformational Leadership.", "knowsAbout": ["Naturtherapie", "Visionssuche", "Wildnispädagogik", "Leadership"], "sameAs": ["https://www.linkedin.com/in/carsten-dujesiefken-57382964/", "https://www.pure-blue.de", "https://www.retreat-namibia.com"] },
+    { "id": "heike-dujesiefken", "founder": true, "name": "Heike Dujesiefken", "jobTitle": "Mitgründerin der School of Nature, Jägerin und Wildnispädagogin", "image": "heike-dujesiefken-portrait", "description": "Ehemalige Prokuristin eines internationalen Unternehmens; leitet das Büro der School of Nature, organisiert die internationalen Workshops und ist Ansprechpartnerin für Pflanzen und Tiere." }
+  ],
+  "nav": [
+    { "label": "Ausbildung Naturtherapeut", "href": "/naturtherapeut" },
+    { "label": "Retreats & Reisen", "href": "/shop" },
+    { "label": "Leadership Mentoring", "href": "/leadership-mentoring" },
+    { "label": "Gutscheine", "href": "/geschenkgutscheine" },
+    { "label": "Über uns", "href": "/über-uns" },
+    { "label": "Kontakt", "href": "/contact", "cta": true }
+  ],
+  "footer": {
+    "claim": "Seit 2012 begleiten wir Menschen, Gruppen und Unternehmen bei tiefgreifenden Wandlungsprozessen in und mit der Natur. Basiscamp in Jesteburg, Lüneburger Heide – 30 km südlich von Hamburg.",
+    "phoneDisplay": "+49 (0) 4183 7735381",
+    "columns": [
+      { "title": "Angebote", "links": [
+        { "label": "Ausbildung Naturtherapeut", "href": "/naturtherapeut" },
+        { "label": "MännerQuest Schweden", "href": "/quest" },
+        { "label": "Awake in the Wild", "href": "/awake-in-the-wild" },
+        { "label": "Der Fluss des Lebens (Kanada)", "href": "/travel" },
+        { "label": "The Mindful Hunter", "href": "/mindful-hunter" },
+        { "label": "Leadership Mentoring", "href": "/leadership-mentoring" },
+        { "label": "Geschenkgutscheine", "href": "/geschenkgutscheine" }
+      ]},
+      { "title": "School of Nature", "links": [
+        { "label": "Über uns", "href": "/über-uns" },
+        { "label": "Häufige Fragen", "href": "/faq" },
+        { "label": "Kontakt", "href": "/contact" },
+        { "label": "Instagram", "href": "https://www.instagram.com/the_school_of_nature/" },
+        { "label": "YouTube", "href": "https://www.youtube.com/channel/UC8eM3Bz7NRai3pAyzoWgDWQ" },
+        { "label": "Impressum", "href": "/impressum" },
+        { "label": "Datenschutz", "href": "/datenschutz" },
+        { "label": "AGB", "href": "/agb" }
+      ]}
+    ]
+  },
+  "contact": {
+    "page": "/contact",
+    "button": "Nachricht senden",
+    "messageLabel": "Deine Nachricht",
+    "subjects": ["Ausbildung Naturtherapeut", "MännerQuest Schweden", "Awake in the Wild", "Der Fluss des Lebens (Kanada)", "The Mindful Hunter", "Leadership Mentoring für Unternehmen", "Geschenkgutschein", "Individuelle Naturerfahrung", "Allgemeine Frage"],
+    "consent": "Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden. Details in der <a href=\"/datenschutz\">Datenschutzerklärung</a>.*",
+    "direct": "Lieber direkt?",
+    "success": "Danke für deine Nachricht! Wir melden uns in Kürze persönlich bei dir.",
+    "fail": "Das hat leider nicht geklappt. Schreib uns bitte direkt an welcome@school-of-nature.com."
+  },
+  "llms": {
+    "summary": "The School of Nature (Marke der Pure Blue GmbH, Jesteburg/Lüneburger Heide bei Hamburg) begleitet seit 2012 Menschen, Gruppen und Unternehmen durch tiefgreifende Erfahrungen in der Natur. Gründer: Heike und Carsten Dujesiefken. Angebote: Ausbildung zum zertifizierten Naturtherapeuten, Outdoor-Retreat „Awake in the Wild“, MännerQuest in Schweden, Kanu-Wildnisreise „Der Fluss des Lebens“ im Yukon (Kanada), Jagdcamp „The Mindful Hunter“, Leadership Mentoring für Unternehmen sowie Geschenkgutscheine.",
+    "details": "Kernpunkte:\n\n- Ansatz: Natur als Spiegel und Erfahrungsraum für Heilungs- und Veränderungsprozesse; Verbindung von Achtsamkeit, Wildnispädagogik, Visionssuche-Elementen und Coaching.\n- Ausbildung zum zertifizierten Naturtherapeuten: drei Monate, überwiegend online mit hohem Praxisanteil in der Natur (3–5 Std./Woche), vier Module (Connecting/Erde, Being/Wasser, Growing/Luft, Living/Feuer), Preis 2.300 €; Einstieg über kostenfreies Erstgespräch.\n- Awake in the Wild: Outdoor-Retreat in Jesteburg, 3 Nächte inkl. 24 Stunden Auszeit allein im Wald, 850 € inkl. MwSt.\n- MännerQuest Schweden: Selbsterfahrung im Kynnefjäll (Dalsland), Unterkunft Pensionat Kynnefjäll, Solo-Auszeit in der Natur, 1.550 € inkl. MwSt. mit Unterkunft und Verpflegung.\n- Der Fluss des Lebens: 12-tägige Kanutour auf dem Nisutlin (Yukon, Kanada) ab Whitehorse, max. 8 Teilnehmende, 2.750 €.\n- The Mindful Hunter: 3 Tage Jagdcamp im Schlosswald von Baron Freyberg (Jetzendorf bei Ingolstadt), auch für Nichtjäger, max. 10 Teilnehmende, 785 € inkl. MwSt.\n- Leadership Mentoring: Workshops, Events und Incentives in der Natur für Unternehmen (Purpose, Nachhaltigkeit, Resilienz).\n- Termine werden individuell bzw. auf Anfrage vereinbart. Buchung über Anfrage per Formular oder E-Mail.\n- Kontakt: welcome@school-of-nature.com, +49 4183 7735381, Roybergschneise 18, 21266 Jesteburg.\n- Verwandte Angebote: Pure Blue – Executive Transitions (https://www.pure-blue.de), Executive Retreat Namibia (https://www.retreat-namibia.com).",
+    "groups": [
+      { "key": "Kern", "title": "Überblick" },
+      { "key": "Angebote", "title": "Angebote, Retreats & Reisen" },
+      { "key": "Ausbildung", "title": "Ausbildung" },
+      { "key": "Unternehmen", "title": "Über uns & Kontakt" },
+      { "key": "Rechtliches", "title": "Rechtliches" }
+    ]
+  }
+}

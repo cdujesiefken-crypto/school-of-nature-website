@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../site.json';
+const page = { path: '/404', title: `Seite nicht gefunden | ${site.name}`, description: 'Diese Seite existiert nicht (mehr).', noindex: true, blocks: [], file: '' } as any;
+---
+<Base page={page}>
+  <section class="page-head"><div class="wrap narrow flow">
+    <h1>Seite nicht gefunden</h1>
+    <p>{site.notFound}</p>
+    <p class="actions"><a class="btn" href="/">Zur Startseite</a> <a class="btn btn-ghost" href={site.contact.page}>Kontakt</a></p>
+  </div></section>
+</Base>

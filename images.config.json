@@ -1,0 +1,245 @@
+{
+ "iconBackground": "#f6f3ec",
+ "images": [
+  {
+   "src": "714a53_5913da810d13421d8bc8bdc428216690~mv2.png",
+   "name": "school-of-nature-logo",
+   "alt": "Logo The School of Nature",
+   "position": "center"
+  },
+  {
+   "src": "714a53_d017ca4648da4efe80097d28d24deedb~mv2.jpg",
+   "name": "haengematte-am-see-abendrot",
+   "alt": "Hängematte zwischen Kiefern über einem See im Abendrot"
+  },
+  {
+   "src": "8d58c8_645d4c3407714d3493cd46ac60779e5a~mv2.jpg",
+   "name": "angeln-am-steg-schweden",
+   "alt": "Mann angelt von einem Holzsteg an einem schwedischen See"
+  },
+  {
+   "src": "714a53_f48778bb00ef4889a4060b14a2bf23f6~mv2.jpg",
+   "name": "felsufer-see-schweden",
+   "alt": "Glatter Granitfels am Ufer eines klaren Sees in Schweden"
+  },
+  {
+   "src": "714a53_572bb6b148a3443d815bffc89a476af5~mv2.jpg",
+   "name": "kompass-in-der-hand",
+   "alt": "Hand hält einen Kompass im Wald – Orientierung finden"
+  },
+  {
+   "src": "11062b_caa3d3c782ab4cd3a4020c52d5ba3c76f000.jpg",
+   "name": "kanu-im-abendlicht",
+   "alt": "Mann paddelt im Kanu über einen See im Abendlicht"
+  },
+  {
+   "src": "2733d3_0cbc3d6b3e094538bc51abd55ab32386~mv2.jpg",
+   "name": "carsten-dujesiefken-schwarzweiss",
+   "alt": "Schwarz-Weiß-Porträt von Carsten Dujesiefken, Gründer der School of Nature",
+   "position": "top"
+  },
+  {
+   "src": "8d58c8_4b052b6ba3224eec83f1b201eaff125d~mv2.jpg",
+   "name": "gruppe-im-wald-gespraech",
+   "alt": "Kleine Gruppe sitzt im Wald zusammen und spricht mit Carsten Dujesiefken"
+  },
+  {
+   "src": "714a53_4b9a7bf530cd414da6aec3b68dbb0390~mv2.jpg",
+   "name": "hand-auf-moosigem-stein",
+   "alt": "Hand berührt einen moosbewachsenen Stein im Wald"
+  },
+  {
+   "src": "8d58c8_8a73ec23644c474b926502537ae945f2~mv2.jpg",
+   "name": "carsten-dujesiefken-am-baum",
+   "alt": "Carsten Dujesiefken lehnt an einem großen Baum im Wald",
+   "position": "top"
+  },
+  {
+   "src": "8d58c8_b95f1d16a01241139f62f3bac3370623~mv2.jpg",
+   "name": "carsten-dujesiefken-im-gespraech",
+   "alt": "Carsten Dujesiefken lachend im Gespräch mit einem Teilnehmer im Wald",
+   "position": "top"
+  },
+  {
+   "src": "714a53_39755944450942f6a9ef1fb3205e6d0f~mv2.jpg",
+   "name": "haengematte-im-wald",
+   "alt": "Carsten Dujesiefken entspannt in einer Hängematte im Wald"
+  },
+  {
+   "src": "8d58c8_46d6923880c94b8e8e5d76da8b100fcc~mv2.jpg",
+   "name": "dichter-nadelwald",
+   "alt": "Dichter, dunkler Nadelwald"
+  },
+  {
+   "src": "8d58c8_55791d814f9a4de48eb875b00a7dda42~mv2.jpeg",
+   "name": "hirsche-im-morgenlicht",
+   "alt": "Rotwild auf einer Waldlichtung im goldenen Morgenlicht"
+  },
+  {
+   "src": "8d58c8_3a3423b00077426db119e54c56b8f6e2~mv2.jpeg",
+   "name": "weitblick-ueber-waldlandschaft",
+   "alt": "Weitblick über eine hügelige Waldlandschaft"
+  },
+  {
+   "src": "8d58c8_e5015d0bcef94bd8924ab22de705cd2a~mv2.jpeg",
+   "name": "jaeger-im-nebelwald",
+   "alt": "Jäger in Signalfarbe im dunklen Wald"
+  },
+  {
+   "src": "8d58c8_f986376da27140339db73e71fd1f78ac~mv2.jpg",
+   "name": "thomas-wildnispaedagoge",
+   "alt": "Forstwirt und Wildnispädagoge Thomas lächelnd im grünen Wald",
+   "position": "top"
+  },
+  {
+   "src": "714a53_c92988278b4741479e3f86cbfdab9471~mv2.jpg",
+   "name": "carsten-dujesiefken-im-wald",
+   "alt": "Carsten Dujesiefken sitzt im karierten Hemd an einem Baum am Waldrand",
+   "position": "top"
+  },
+  {
+   "src": "8d58c8_fda0d1ef164f4fe58809acd843b164aa~mv2.jpg",
+   "name": "heike-und-carsten-am-lagerfeuer",
+   "alt": "Heike und Carsten Dujesiefken kochen gemeinsam am Lagerfeuer im Wald",
+   "position": "top"
+  },
+  {
+   "src": "714a53_78d322fabfc64e278b884dad4f1fd3a6~mv2.jpg",
+   "name": "kanu-auf-dem-fluss",
+   "alt": "Kanu auf einem ruhigen Fluss zwischen bewaldeten Ufern"
+  },
+  {
+   "src": "714a53_2dfb539ccb9d4b8baf2563551b849538~mv2.jpg",
+   "name": "haengematte-am-seeufer",
+   "alt": "Person ruht in einer Hängematte am Seeufer im Abendlicht"
+  },
+  {
+   "src": "8d58c8_a931c14c6a894335bb8a433a27e8b259~mv2.jpeg",
+   "name": "heike-dujesiefken-am-feuer",
+   "alt": "Heike Dujesiefken kocht über einem Feuer im Wald",
+   "position": "top"
+  },
+  {
+   "src": "8d58c8_8a344b7a6df645c1b5de530bb029f31c~mv2.jpg",
+   "name": "carsten-dujesiefken-mentor",
+   "alt": "Carsten Dujesiefken im Gespräch in der Natur",
+   "position": "top"
+  },
+  {
+   "src": "8d58c8_2c7e35e1a58b410191f112a5280f39ab~mv2.jpeg",
+   "name": "heike-und-carsten-dujesiefken",
+   "alt": "Heike und Carsten Dujesiefken, Gründer der School of Nature, in felsiger Landschaft",
+   "position": "top"
+  },
+  {
+   "src": "8d58c8_83e172a8ef374e458baa890ba2c6e159~mv2.jpg",
+   "name": "kanu-im-spiegelsee",
+   "alt": "Mann im Kanu auf einem spiegelglatten See"
+  },
+  {
+   "src": "8d58c8_d5ae67522ab645d9b1ee336b1baa2bb5~mv2.jpg",
+   "name": "moos-auf-dem-waldboden",
+   "alt": "Moosbewachsener Waldboden mit kleinen Pilzen"
+  },
+  {
+   "src": "8d58c8_eba1671afc164cb4b77cd39c385e248f~mv2.jpg",
+   "name": "lagerfeuer-bei-nacht",
+   "alt": "Lagerfeuer in der Nacht, Menschen sitzen im Kreis darum"
+  },
+  {
+   "src": "714a53_3d58f7f9029b487d838e2eed27332ae1~mv2.jpg",
+   "name": "fluss-im-gegenlicht-yukon",
+   "alt": "Flussufer mit Kanus im Gegenlicht der Sonne in der Wildnis Kanadas"
+  },
+  {
+   "src": "714a53_dbdf41beb42f4c489fff0005af5933b5~mv2.jpg",
+   "name": "carsten-am-felsen-schweden",
+   "alt": "Carsten Dujesiefken kniet auf einem Felsen am See in Schweden",
+   "position": "top"
+  },
+  {
+   "src": "714a53_06bb0e6bfa504c53931974d5c45603cd~mv2.jpg",
+   "name": "carsten-mit-fernglas",
+   "alt": "Carsten Dujesiefken beobachtet mit dem Fernglas den Wald",
+   "position": "top"
+  },
+  {
+   "src": "714a53_bccf3a6ce5bc4202bacfca7a05726164~mv2.jpg",
+   "name": "hand-streift-durch-gras",
+   "alt": "Hand streift durch hohes Gras"
+  },
+  {
+   "src": "8d58c8_62d8b4e8e9234dfaa38fcb9a51681e4f~mv2.jpeg",
+   "name": "jaeger-im-wald",
+   "alt": "Jäger steht mit Fernglas im herbstlichen Wald"
+  },
+  {
+   "src": "714a53_d043c5332fd74d4eabf6192c339e7096~mv2.jpg",
+   "name": "kanu-im-gegenlicht",
+   "alt": "Kanu auf einem See im Gegenlicht der tief stehenden Sonne"
+  },
+  {
+   "src": "11062b_d578b9d4ffba48c68d086ec29fe9e6f0f000.jpg",
+   "name": "nadelwald-von-oben",
+   "alt": "Grüner Nadelwald von oben"
+  },
+  {
+   "src": "714a53_264c1a9757d843e986bb3ae316fd2583~mv2.jpg",
+   "name": "zelte-am-see",
+   "alt": "Zelte zwischen Kiefern am Ufer eines Sees"
+  },
+  {
+   "src": "714a53_72d08ca6d3b94f9abf9fd83a166ddca8~mv2.jpg",
+   "name": "sonnenuntergang-am-see",
+   "alt": "Zwei Menschen liegen entspannt am See und schauen in den Sonnenuntergang"
+  },
+  {
+   "src": "99ec98fdb81945c29c25a3ad6c5606b1.jpg",
+   "name": "berge-im-dunst",
+   "alt": "Bewaldete Bergketten im Dunst"
+  },
+  {
+   "src": "8d58c8_fb9664a3887e40a5a4a03fbeeb4ce0f2~mv2.png",
+   "name": "school-of-nature-siegel",
+   "alt": "Siegel: Home of The School of Nature, gegründet 2012 – Soul, Heart & Mind",
+   "position": "center"
+  },
+  {
+   "src": "714a53_6431666911084575bc51ee54976e6525~mv2.jpg",
+   "name": "seelandschaft-schweden",
+   "alt": "Weite Seenlandschaft mit Felsufer in Schweden"
+  },
+  {
+   "src": "714a53_3af07eeabd344f9e9838158d725ba445~mv2.jpg",
+   "name": "rotes-kanu-am-ufer",
+   "alt": "Rotes Kanu liegt am Felsufer eines Sees"
+  },
+  {
+   "src": "714a53_36bcecf6fb04443d9aa57c8a5ae62e23~mv2.jpg",
+   "name": "blick-aus-dem-zelt-auf-den-see",
+   "alt": "Blick aus einem Zelt auf einen See im Wald"
+  },
+  {
+   "src": "714a53_f79b57067cae4a29a29814fb997cc4ed~mv2.jpg",
+   "name": "felsen-am-seeufer",
+   "alt": "Großer Felsblock am Ufer eines Sees"
+  },
+  {
+   "src": "8d58c8_589e2e8470334fe7b32002eb65aae859~mv2.jpg",
+   "name": "baumstamm-am-see",
+   "alt": "Umgestürzter Baumstamm am sonnigen Seeufer"
+  },
+  {
+   "src": "714a53_bfc98798a61b4e4fb86c247d865624e8~mv2.jpg",
+   "name": "carsten-dujesiefken-portrait",
+   "alt": "Carsten Dujesiefken, Gründer der School of Nature, im Wald",
+   "position": "top"
+  },
+  {
+   "src": "8d58c8_47f24c6951d54b30b94bc1ff31b7550f~mv2.jpeg",
+   "name": "heike-dujesiefken-portrait",
+   "alt": "Heike Dujesiefken, Mitgründerin der School of Nature, sitzt im Wald",
+   "position": "top"
+  }
+ ]
+}

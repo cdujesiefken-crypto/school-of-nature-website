@@ -1,0 +1,534 @@
+{
+  "school-of-nature-logo": {
+    "name": "school-of-nature-logo",
+    "alt": "Logo The School of Nature",
+    "w": 1359,
+    "h": 591,
+    "widths": [
+      480,
+      800,
+      1200,
+      1359
+    ]
+  },
+  "haengematte-am-see-abendrot": {
+    "name": "haengematte-am-see-abendrot",
+    "alt": "Hängematte zwischen Kiefern über einem See im Abendrot",
+    "w": 2400,
+    "h": 1350,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "angeln-am-steg-schweden": {
+    "name": "angeln-am-steg-schweden",
+    "alt": "Mann angelt von einem Holzsteg an einem schwedischen See",
+    "w": 2303,
+    "h": 1536,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2303
+    ]
+  },
+  "felsufer-see-schweden": {
+    "name": "felsufer-see-schweden",
+    "alt": "Glatter Granitfels am Ufer eines klaren Sees in Schweden",
+    "w": 2400,
+    "h": 1350,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "kompass-in-der-hand": {
+    "name": "kompass-in-der-hand",
+    "alt": "Hand hält einen Kompass im Wald – Orientierung finden",
+    "w": 1000,
+    "h": 1000,
+    "widths": [
+      480,
+      800,
+      1000
+    ]
+  },
+  "kanu-im-abendlicht": {
+    "name": "kanu-im-abendlicht",
+    "alt": "Mann paddelt im Kanu über einen See im Abendlicht",
+    "w": 1920,
+    "h": 1080,
+    "widths": [
+      800,
+      1200,
+      1800,
+      1920
+    ]
+  },
+  "carsten-dujesiefken-schwarzweiss": {
+    "name": "carsten-dujesiefken-schwarzweiss",
+    "alt": "Schwarz-Weiß-Porträt von Carsten Dujesiefken, Gründer der School of Nature",
+    "w": 600,
+    "h": 455,
+    "widths": [
+      480,
+      600
+    ]
+  },
+  "gruppe-im-wald-gespraech": {
+    "name": "gruppe-im-wald-gespraech",
+    "alt": "Kleine Gruppe sitzt im Wald zusammen und spricht mit Carsten Dujesiefken",
+    "w": 2303,
+    "h": 1536,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2303
+    ]
+  },
+  "hand-auf-moosigem-stein": {
+    "name": "hand-auf-moosigem-stein",
+    "alt": "Hand berührt einen moosbewachsenen Stein im Wald",
+    "w": 1000,
+    "h": 667,
+    "widths": [
+      480,
+      800,
+      1000
+    ]
+  },
+  "carsten-dujesiefken-am-baum": {
+    "name": "carsten-dujesiefken-am-baum",
+    "alt": "Carsten Dujesiefken lehnt an einem großen Baum im Wald",
+    "w": 1536,
+    "h": 2303,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ]
+  },
+  "carsten-dujesiefken-im-gespraech": {
+    "name": "carsten-dujesiefken-im-gespraech",
+    "alt": "Carsten Dujesiefken lachend im Gespräch mit einem Teilnehmer im Wald",
+    "w": 2303,
+    "h": 1536,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2303
+    ]
+  },
+  "haengematte-im-wald": {
+    "name": "haengematte-im-wald",
+    "alt": "Carsten Dujesiefken entspannt in einer Hängematte im Wald",
+    "w": 1000,
+    "h": 667,
+    "widths": [
+      480,
+      800,
+      1000
+    ]
+  },
+  "dichter-nadelwald": {
+    "name": "dichter-nadelwald",
+    "alt": "Dichter, dunkler Nadelwald",
+    "w": 2400,
+    "h": 1600,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "hirsche-im-morgenlicht": {
+    "name": "hirsche-im-morgenlicht",
+    "alt": "Rotwild auf einer Waldlichtung im goldenen Morgenlicht",
+    "w": 2400,
+    "h": 1596,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "weitblick-ueber-waldlandschaft": {
+    "name": "weitblick-ueber-waldlandschaft",
+    "alt": "Weitblick über eine hügelige Waldlandschaft",
+    "w": 2400,
+    "h": 1601,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "jaeger-im-nebelwald": {
+    "name": "jaeger-im-nebelwald",
+    "alt": "Jäger in Signalfarbe im dunklen Wald",
+    "w": 2400,
+    "h": 1600,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "thomas-wildnispaedagoge": {
+    "name": "thomas-wildnispaedagoge",
+    "alt": "Forstwirt und Wildnispädagoge Thomas lächelnd im grünen Wald",
+    "w": 2000,
+    "h": 1471,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2000
+    ]
+  },
+  "carsten-dujesiefken-im-wald": {
+    "name": "carsten-dujesiefken-im-wald",
+    "alt": "Carsten Dujesiefken sitzt im karierten Hemd an einem Baum am Waldrand",
+    "w": 2303,
+    "h": 1536,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2303
+    ]
+  },
+  "heike-und-carsten-am-lagerfeuer": {
+    "name": "heike-und-carsten-am-lagerfeuer",
+    "alt": "Heike und Carsten Dujesiefken kochen gemeinsam am Lagerfeuer im Wald",
+    "w": 2400,
+    "h": 1422,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "kanu-auf-dem-fluss": {
+    "name": "kanu-auf-dem-fluss",
+    "alt": "Kanu auf einem ruhigen Fluss zwischen bewaldeten Ufern",
+    "w": 2049,
+    "h": 1537,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2049
+    ]
+  },
+  "haengematte-am-seeufer": {
+    "name": "haengematte-am-seeufer",
+    "alt": "Person ruht in einer Hängematte am Seeufer im Abendlicht",
+    "w": 2400,
+    "h": 1350,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "heike-dujesiefken-am-feuer": {
+    "name": "heike-dujesiefken-am-feuer",
+    "alt": "Heike Dujesiefken kocht über einem Feuer im Wald",
+    "w": 2400,
+    "h": 3600,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "carsten-dujesiefken-mentor": {
+    "name": "carsten-dujesiefken-mentor",
+    "alt": "Carsten Dujesiefken im Gespräch in der Natur",
+    "w": 2303,
+    "h": 1536,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2303
+    ]
+  },
+  "heike-und-carsten-dujesiefken": {
+    "name": "heike-und-carsten-dujesiefken",
+    "alt": "Heike und Carsten Dujesiefken, Gründer der School of Nature, in felsiger Landschaft",
+    "w": 2400,
+    "h": 1800,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "kanu-im-spiegelsee": {
+    "name": "kanu-im-spiegelsee",
+    "alt": "Mann im Kanu auf einem spiegelglatten See",
+    "w": 1266,
+    "h": 1192,
+    "widths": [
+      480,
+      800,
+      1200,
+      1266
+    ]
+  },
+  "moos-auf-dem-waldboden": {
+    "name": "moos-auf-dem-waldboden",
+    "alt": "Moosbewachsener Waldboden mit kleinen Pilzen",
+    "w": 1600,
+    "h": 1200,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ]
+  },
+  "lagerfeuer-bei-nacht": {
+    "name": "lagerfeuer-bei-nacht",
+    "alt": "Lagerfeuer in der Nacht, Menschen sitzen im Kreis darum",
+    "w": 2049,
+    "h": 1537,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2049
+    ]
+  },
+  "fluss-im-gegenlicht-yukon": {
+    "name": "fluss-im-gegenlicht-yukon",
+    "alt": "Flussufer mit Kanus im Gegenlicht der Sonne in der Wildnis Kanadas",
+    "w": 2049,
+    "h": 1537,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2049
+    ]
+  },
+  "carsten-am-felsen-schweden": {
+    "name": "carsten-am-felsen-schweden",
+    "alt": "Carsten Dujesiefken kniet auf einem Felsen am See in Schweden",
+    "w": 2048,
+    "h": 1536,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2048
+    ]
+  },
+  "carsten-mit-fernglas": {
+    "name": "carsten-mit-fernglas",
+    "alt": "Carsten Dujesiefken beobachtet mit dem Fernglas den Wald",
+    "w": 698,
+    "h": 667,
+    "widths": [
+      480,
+      698
+    ]
+  },
+  "hand-streift-durch-gras": {
+    "name": "hand-streift-durch-gras",
+    "alt": "Hand streift durch hohes Gras",
+    "w": 1000,
+    "h": 667,
+    "widths": [
+      480,
+      800,
+      1000
+    ]
+  },
+  "jaeger-im-wald": {
+    "name": "jaeger-im-wald",
+    "alt": "Jäger steht mit Fernglas im herbstlichen Wald",
+    "w": 1932,
+    "h": 3632,
+    "widths": [
+      800,
+      1200,
+      1800,
+      1932
+    ]
+  },
+  "kanu-im-gegenlicht": {
+    "name": "kanu-im-gegenlicht",
+    "alt": "Kanu auf einem See im Gegenlicht der tief stehenden Sonne",
+    "w": 2049,
+    "h": 1537,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2049
+    ]
+  },
+  "nadelwald-von-oben": {
+    "name": "nadelwald-von-oben",
+    "alt": "Grüner Nadelwald von oben",
+    "w": 1920,
+    "h": 1080,
+    "widths": [
+      800,
+      1200,
+      1800,
+      1920
+    ]
+  },
+  "zelte-am-see": {
+    "name": "zelte-am-see",
+    "alt": "Zelte zwischen Kiefern am Ufer eines Sees",
+    "w": 2400,
+    "h": 1349,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "sonnenuntergang-am-see": {
+    "name": "sonnenuntergang-am-see",
+    "alt": "Zwei Menschen liegen entspannt am See und schauen in den Sonnenuntergang",
+    "w": 2049,
+    "h": 1537,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2049
+    ]
+  },
+  "berge-im-dunst": {
+    "name": "berge-im-dunst",
+    "alt": "Bewaldete Bergketten im Dunst",
+    "w": 1920,
+    "h": 1280,
+    "widths": [
+      800,
+      1200,
+      1800,
+      1920
+    ]
+  },
+  "school-of-nature-siegel": {
+    "name": "school-of-nature-siegel",
+    "alt": "Siegel: Home of The School of Nature, gegründet 2012 – Soul, Heart & Mind",
+    "w": 1658,
+    "h": 1659,
+    "widths": [
+      480,
+      800,
+      1200,
+      1658
+    ]
+  },
+  "seelandschaft-schweden": {
+    "name": "seelandschaft-schweden",
+    "alt": "Weite Seenlandschaft mit Felsufer in Schweden",
+    "w": 2400,
+    "h": 1350,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "rotes-kanu-am-ufer": {
+    "name": "rotes-kanu-am-ufer",
+    "alt": "Rotes Kanu liegt am Felsufer eines Sees",
+    "w": 2049,
+    "h": 1537,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2049
+    ]
+  },
+  "blick-aus-dem-zelt-auf-den-see": {
+    "name": "blick-aus-dem-zelt-auf-den-see",
+    "alt": "Blick aus einem Zelt auf einen See im Wald",
+    "w": 2049,
+    "h": 1537,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2049
+    ]
+  },
+  "felsen-am-seeufer": {
+    "name": "felsen-am-seeufer",
+    "alt": "Großer Felsblock am Ufer eines Sees",
+    "w": 2048,
+    "h": 1536,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2048
+    ]
+  },
+  "baumstamm-am-see": {
+    "name": "baumstamm-am-see",
+    "alt": "Umgestürzter Baumstamm am sonnigen Seeufer",
+    "w": 2400,
+    "h": 1350,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "carsten-dujesiefken-portrait": {
+    "name": "carsten-dujesiefken-portrait",
+    "alt": "Carsten Dujesiefken, Gründer der School of Nature, im Wald",
+    "w": 2303,
+    "h": 1536,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2303
+    ]
+  },
+  "heike-dujesiefken-portrait": {
+    "name": "heike-dujesiefken-portrait",
+    "alt": "Heike Dujesiefken, Mitgründerin der School of Nature, sitzt im Wald",
+    "w": 2400,
+    "h": 3600,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  }
+}

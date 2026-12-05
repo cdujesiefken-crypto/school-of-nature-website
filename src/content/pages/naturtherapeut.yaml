@@ -1,0 +1,163 @@
+path: /naturtherapeut
+order: 10
+group: Ausbildung
+nav: "Ausbildung zum zertifizierten Naturtherapeuten"
+title: "Ausbildung zum Naturtherapeuten | School of Nature"
+description: "Werde zertifizierter Naturtherapeut: 3-monatige integrale Ausbildung, online mit hohem Praxisanteil in der Natur. 4 Module, 2.300 €. Kostenfreies Erstgespräch."
+summary: "Ausbildung zum zertifizierten Naturtherapeuten: 3 Monate, online + Praxis in der Natur, 4 Module (Körper/Erde, Geist/Wasser, Seele/Luft, Integration/Feuer), 2.300 €."
+image: heike-und-carsten-am-lagerfeuer
+jsonld:
+  - "@type": Course
+    "@id": "{{url}}#course"
+    name: "Ausbildung zum zertifizierten Naturtherapeuten"
+    description: "Dreimonatige integrale Ausbildung der School of Nature: Methoden, Rituale und Werkzeuge, um eine tiefe und nachhaltige Naturverbindung bewusst herzustellen und Menschen in Retreats und Workshops in der Natur zu begleiten. Vier Module: Connecting (Körper, Erde), Being (Geist, Wasser), Growing (Seele, Luft), Living (Integration, Feuer)."
+    provider: { "@id": "{{site}}/#organization" }
+    inLanguage: de
+    educationalCredentialAwarded: "Zertifikat „Zertifizierter Naturtherapeut“ der School of Nature"
+    timeRequired: P3M
+    hasCourseInstance:
+      "@type": CourseInstance
+      courseMode: blended
+      courseWorkload: "PT4H"
+      instructor: [{ "@id": "{{site}}/#carsten-dujesiefken" }, { "@id": "{{site}}/#heike-dujesiefken" }]
+    offers: { "@type": Offer, price: "2300", priceCurrency: EUR, category: "Ausbildung", availability: "https://schema.org/InStock", url: "{{url}}" }
+blocks:
+  - type: hero
+    image: heike-und-carsten-am-lagerfeuer
+    eyebrow: "Erfahre und nutze die Kraft der Transformation durch die Natur"
+    title: "Werde zertifizierter Naturtherapeut"
+    lead: "…und verhilf dir und deinen Klientinnen und Klienten durch tiefgreifende Erfahrungen in der Natur zu einem erfüllten Leben. Integrale Ausbildung – online und mit hohem Praxisanteil draußen."
+    button: { label: "Kostenfreies Erstgespräch", href: /terminbuchung }
+
+  - type: text
+    title: "Zeit, Menschen an die Kraft der Natur zu erinnern"
+    body: |
+      Du wünschst dir, dass deine Klientinnen und Klienten trotz Alltagsstress, Arbeit und Familie ein ausgeglichenes Leben führen? Aus eigener Erfahrung wissen wir, die Gründer der School of Nature: **Zeit in der Natur ist lebensverändernd.** In unserer Gesellschaft ist diese Verbindung jedoch verloren gegangen.
+
+      **Im kostenfreien Erstgespräch erfährst du,**
+    list:
+      - "wie du Menschen in einen harmonischen Einklang mit sich selbst und der Natur bringst und heilsame Prozesse in Bewegung setzt,"
+      - "welche tiefgreifenden Erfahrungen in der Natur dir helfen, ein sinnerfülltes und auf allen Ebenen gesundes Leben zu führen,"
+      - "wie du als zertifizierter Naturtherapeut eigenständig Retreats und Workshops in der Natur leitest – und damit eine neue, erfüllende berufliche Richtung einschlägst."
+    image: hand-auf-moosigem-stein
+
+  - type: cards
+    tone: tint
+    eyebrow: "In der Wildnis erfahren wir unsere wahre Kraft"
+    title: "Der Weg zu einem sinnerfüllten Leben beginnt in der Natur"
+    columns: 3
+    items:
+      - title: "Gefangen in der Hektik des Alltags …"
+        body: "Reizüberflutung, Stress, Migräne, Erschöpfung, oft auch muskuläre Schmerzen oder depressive Verstimmungen – Begleiter einer hektischen Welt. Uns fehlt es an Erdung und Verbundenheit. Wir sind genetisch auf den Rhythmus der Natur ausgerichtet – und leben doch meist gegen ihn."
+      - title: "Hilf Menschen, ihren Ursprung wiederzufinden"
+        body: "Unmittelbare Naturerfahrung ist ein menschliches Grundbedürfnis, das immer mehr aus dem Alltag verdrängt wird. Wer ein sinnerfülltes Leben führen möchte, braucht Antworten auf große Fragen: Woher komme ich? Wer bin ich wirklich? Was darf geheilt werden?"
+      - title: "Verwirkliche deinen Traum"
+        body: "Vielleicht arbeitest du bereits mit Menschen und möchtest ihnen zu ganzheitlicher Heilung verhelfen. Du siehst dich Workshops in der Natur leiten. Mit der Ausbildung machst du deine Leidenschaft für die Natur zum Beruf."
+
+  - type: cards
+    eyebrow: Das erwartet dich
+    title: "Deine Vorteile mit The School of Nature"
+    columns: 3
+    items:
+      - title: "Du findest zurück zu dir selbst"
+        body: "Was du später weitergibst, durchläufst du zuerst selbst: Du lernst dich tiefer kennen, erkennst deine Werte und weißt, was zu tun ist, um Veränderung zu erleben. Du fühlst dich verbunden und siehst das große Ganze."
+        image: carsten-dujesiefken-am-baum
+      - title: "Du bringst Menschen in ihre volle Kraft"
+        body: "Du zeigst Menschen, wie sie sich mit der Natur verbinden und von ihr lernen. Das körperliche, geistige und spirituelle Potenzial wird geweckt, Selbstheilungskräfte werden gestärkt."
+        image: gruppe-im-wald-gespraech
+      - title: "Du richtest dich beruflich neu aus"
+        body: "Vielleicht bist du in einer Übergangsphase oder einer spirituellen Krise und möchtest dich neu finden. Als zertifizierter Naturtherapeut lebst du deinen Traumjob und begleitest Menschen in der Natur."
+        image: angeln-am-steg-schweden
+
+  - type: steps
+    tone: dark
+    eyebrow: "Wildnis im Herzen, Weisheit im Kopf"
+    title: "In 4 Schritten zu mehr Kontakt mit der Natur und dir selbst"
+    intro: "Die Ausbildung ist eine transformative Reise, in der du die Natur als Spiegel erlebst. In den ersten drei Modulen sammelst du Erfahrungen auf körperlicher, geistiger und seelischer Ebene; im vierten verbindest du sie zu einem kraftvollen, selbstbestimmten Leben. Optional vertiefst du alles in einem exklusiven Nature Retreat."
+    items:
+      - kicker: "Modul 1 · Element Erde"
+        title: "Connecting – die Dimension des Körpers"
+        body: "Mit einfach anwendbaren Tools und Übungen erfährst du, wie heilsam eine nachhaltige Naturverbindung für Nerven-, Hormon- und Immunsystem ist: Die Atmung vertieft sich, Stresshormone sinken, die Konzentration steigt. Durch die Verbindung mit der Natur werden viele Heilungsprozesse möglich."
+      - kicker: "Modul 2 · Element Wasser"
+        title: "Being – die Dimension des Geistes"
+        body: "Du lernst, Auszeiten in der Natur zu nutzen, um Antworten auf praktische Lebensfragen zu finden: mit Methoden, Ritualen und Werkzeugen, die zeigen, wo du gerade stehst, welche Entscheidungen anstehen und welchen Widerständen und Schwellen du begegnest."
+      - kicker: "Modul 3 · Element Luft"
+        title: "Growing – die seelische & spirituelle Dimension"
+        body: "In achtsamen Zeremonien, Übungen und Ritualen spürst du deine Zugehörigkeit zur Natur über den Verstand hinaus. Du findest heraus, mit welcher Haltung du leben, was du konsumieren und welchen Fußabdruck du hinterlassen möchtest."
+      - kicker: "Modul 4 · Element Feuer"
+        title: "Living – die integrale Dimension"
+        body: "Echte Veränderung braucht konkretes, absichtsvolles Handeln. Wir lassen das Feuer in dir leuchten: Du manifestierst, was sich gezeigt hat, und kreierst eine Rückkehr in dein Leben, in der die Verbindung zur Natur dich weiter begleitet."
+
+  - type: facts
+    title: "Die Ausbildung auf einen Blick"
+    items:
+      - { label: "Dauer", value: "3 Monate" }
+      - { label: "Format", value: "Integral: Inhalte und Begleitung digital, Übungen eigenständig draußen in der Natur; optionales Nature Retreat" }
+      - { label: "Zeitaufwand", value: "mind. 3–5 Stunden pro Woche" }
+      - { label: "Abschluss", value: "Zertifikat „Zertifizierter Naturtherapeut“ der School of Nature" }
+      - { label: "Investition", value: "2.300 €" }
+      - { label: "Termine", value: "Nächster Start auf Anfrage" }
+    note: "Bei Anmeldung vor festem Starttermin gilt: Passt dir der Termin nicht, erhältst du deine Anzahlung in voller Höhe zurück; vor Ausbildungsbeginn kannst du jederzeit zurücktreten."
+    button: { label: "Erstgespräch anfragen", href: /terminbuchung }
+
+  - type: cards
+    tone: tint
+    eyebrow: "Findest du dich hier wieder?"
+    title: "Für wen ist die Ausbildung geeignet?"
+    intro: "Du möchtest eine neue berufliche Richtung einschlagen oder deine Expertise erweitern? Du liebst die Natur und möchtest Menschen auf ihrem Weg begleiten? Dann ist die Ausbildung vielleicht genau das Richtige für dich."
+    columns: 3
+    items:
+      - title: "Du steckst in einer spirituellen Krise …"
+        body: "… oder Übergangsphase und möchtest dich neu entdecken und beruflich neu ausrichten. Wenn du deine Antworten gefunden hast, möchtest du auch andere begleiten."
+      - title: "Du arbeitest bereits mit Menschen …"
+        body: "… etwa als Pädagogin, Yogalehrer oder Heilpraktikerin und möchtest Menschen noch tiefer begleiten – mit eigenen Workshops und Retreats in der Natur."
+      - title: "Dein Job erfüllt dich nicht …"
+        body: "… und du möchtest dich beruflich neu orientieren. Natur und Planet liegen dir am Herzen – das möchtest du mit deinem Beruf verbinden."
+      - title: "Du weißt, dass …"
+        body: "… Geld und Konsum allein nicht glücklich machen. Du sehnst dich nach einem geerdeten Leben mit mehr Kontakt zu dir selbst und der Natur."
+      - title: "Du möchtest Teil einer Community werden …"
+        body: "… von Gleichgesinnten, die sich nachhaltig mit der Natur verbinden. Du spürst, dass The School of Nature der richtige Ort dafür sein kann."
+
+  - type: text
+    title: "Hallo, wir sind Heike und Carsten"
+    image: heike-und-carsten-dujesiefken
+    imageSide: left
+    body: |
+      Ursprünglich kommen wir aus der Businesswelt: Heike war Prokuristin in einem internationalen Unternehmen, Carsten Manager und Gründer erfolgreicher Unternehmen im Finanzbereich.
+
+      Schon 2010 merkten wir, dass uns diese Art zu leben nicht glücklich macht. Nach einer tiefen spirituellen Krise beschlossen wir, unser Leben zu verändern. 2015 verkauften wir unsere Firma, reisten mit unserem Sohn im VW-Bus durch Südamerika, paddelten im Kanu durch die Wildnis Kanadas, überquerten zu Fuß die Hochebenen Islands und vertieften unseren spirituellen Weg in der Natur.
+
+      Heute begleiten wir andere Menschen dabei, ihren Weg mithilfe der Natur zu finden und zu gehen – überzeugt, dass wir uns und die Welt durch eine tiefe Verbindung zur Natur besser wahrnehmen, fühlen und verstehen können.
+    button: { label: "Mehr über uns", href: /über-uns }
+
+  - type: steps
+    tone: tint
+    title: "So geht es weiter"
+    items:
+      - title: "Deine Anfrage"
+        body: "Über das Formular stellst du uns ein paar Fragen und erzählst kurz von dir. So können wir uns individuell auf dein Erstgespräch vorbereiten."
+        href: /terminbuchung
+        linkLabel: Erstgespräch anfragen
+      - title: "Unser persönliches Gespräch"
+        body: "Wir sprechen über deine Fragen und dein Potenzial und schauen gemeinsam, ob die Ausbildung das Richtige für dich ist. Kostenfrei und unverbindlich, ca. 15–20 Minuten."
+      - title: "Mögliche Zusammenarbeit"
+        body: "Wenn wir beide einen gemeinsamen Weg sinnvoll finden, besprechen wir, wie deine Teilnahme an der Ausbildung aussieht."
+
+  - type: faq
+    title: Häufige Fragen zur Ausbildung
+    items:
+      - q: "Was macht ein Naturtherapeut?"
+        a: "Ein Naturtherapeut bzw. Naturcoach begleitet Menschen dabei, durch bewusste Erfahrungen in der Natur zur Ruhe zu kommen, sich selbst besser kennenzulernen, Antworten auf Lebensfragen zu finden und Selbstheilungskräfte zu stärken – etwa in Workshops, Retreats und Einzelbegleitungen draußen."
+      - q: "Ist die Ausbildung online?"
+        a: "Ja, Inhalte und Prozessbegleitung werden digital vermittelt. Die Übungen machst du eigenständig draußen in der Natur – daher der hohe Praxisanteil. Optional vertiefst du alles in einem gemeinsamen Nature Retreat."
+      - q: "Brauche ich Vorkenntnisse?"
+        a: "Nein. Hilfreich sind Liebe zur Natur, Offenheit für Selbsterfahrung und die Bereitschaft, wöchentlich 3–5 Stunden draußen zu üben."
+      - q: "Ist „Naturtherapeut“ eine staatlich anerkannte Berufsbezeichnung?"
+        a: "Nein. Die Ausbildung schließt mit dem Zertifikat der School of Nature ab. Eine Heilerlaubnis ist damit nicht verbunden; für die Behandlung von Krankheiten gelten die gesetzlichen Vorgaben (z. B. Heilpraktikererlaubnis)."
+      - q: "Was kostet die Ausbildung?"
+        a: "Die Ausbildung kostet 2.300 €. Alle Details besprechen wir im kostenfreien Erstgespräch."
+
+  - type: cta
+    title: "Bereit, die Kraft der Natur weiterzugeben?"
+    body: "Buche dir dein kostenfreies Erstgespräch – wir freuen uns, dich kennenzulernen."
+    button: { label: "Erstgespräch anfragen", href: /terminbuchung }

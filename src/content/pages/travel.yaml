@@ -1,0 +1,107 @@
+path: /travel
+order: 22
+group: Angebote
+nav: "Der Fluss des Lebens – Kanutour Kanada"
+title: "Kanutour Kanada: 12 Tage Yukon-Wildnis | School of Nature"
+description: "Der Fluss des Lebens: 12 Tage mit dem Kanu auf dem Nisutlin durch die Wildnis des Yukon. Ab Whitehorse, max. 8 Teilnehmende, inkl. Ausrüstung, 2.750 €."
+summary: "Der Fluss des Lebens: 12-tägige Kanutour auf dem Nisutlin (Yukon, Kanada) ab Whitehorse mit Impulsen zur Selbsterfahrung; max. 8 Teilnehmende; 2.750 €, 30 % Anzahlung."
+image: fluss-im-gegenlicht-yukon
+jsonld:
+  - "@type": TouristTrip
+    "@id": "{{url}}#trip"
+    name: "Der Fluss des Lebens – 12 Tage Kanu-Wildnisreise auf dem Nisutlin (Yukon)"
+    description: "Geführte 12-tägige Kanutour auf dem Nisutlin im Yukon-Territorium (Kanada) mit Expeditionscharakter, Bushcraft, Campleben, Tierbeobachtung und Impulsen zur Selbsterfahrung. Start und Ende in Whitehorse."
+    touristType: ["Abenteuerreise", "Kanureise", "Selbsterfahrung"]
+    provider: { "@id": "{{site}}/#organization" }
+    itinerary: { "@type": Place, name: "Nisutlin River, Yukon, Kanada", address: { "@type": PostalAddress, addressRegion: "Yukon", addressCountry: "CA" } }
+    offers: { "@type": Offer, price: "2750", priceCurrency: EUR, availability: "https://schema.org/PreOrder", url: "{{url}}" }
+blocks:
+  - type: hero
+    image: fluss-im-gegenlicht-yukon
+    eyebrow: "Reconnect with Nature · Kanada"
+    title: "Der Fluss des Lebens"
+    lead: "Mit dem Kanu 12 Tage durch die unberührte Wildnis Nordkanadas. Paddle den Fluss deines Lebens."
+    button: { label: "Platz anfragen", href: "/contact" }
+
+  - type: quote
+    text: "Niemand kommt von Reisen so zurück, wie er weggefahren ist."
+    author: "Graham Greene"
+
+  - type: text
+    title: "Tauche ein in die Wildnis"
+    body: |
+      Atme durch. Spüre die Sonne, den Regen, den Wind. Horch hinein – in die grandiose Landschaft und in dich selbst. Werde eins mit dem Kanu, dem Fluss, der Axt, der Angel, dem Wald. Schärfe deine Sinne. Spüre die Grenzen. Erfahre das Wesentliche.
+
+      Am Lagerfeuer sitzen und die eigene Welt aus geschützter Distanz betrachten – die gewaltige Natur der kanadischen Wildnis im Rücken.
+    image: kanu-auf-dem-fluss
+
+  - type: cards
+    tone: tint
+    columns: 3
+    items:
+      - kicker: Abenteuer
+        title: "Stark durch den Tag"
+        body: "Dein Körper wird gestärkt durch die täglichen Herausforderungen: Paddeln, Angeln, Campaufbau, Feuerholz. Biber, Karibus, Weißkopfseeadler und Braunbären sind deine Begleiter."
+      - kicker: Wahrnehmen & Verbinden
+        title: "Schärfere Sinne"
+        body: "Mit jedem Tag wirst du aufmerksamer: Du riechst den Regenschauer schon am Nachmittag und bemerkst jede kleine Bewegung am Ufer. Du gleitest immer tiefer in die Natur hinein."
+      - kicker: Neue Pfade
+        title: "Tiefe Ruhe"
+        body: "Die Stille dieser Wildnis erzählt dir Geschichten deines Lebens und lädt dich ein, neue Perspektiven einzunehmen."
+
+  - type: text
+    title: "Reconnect with Nature"
+    list:
+      - "Unvergessliche Naturerlebnisse und Tierbeobachtungen"
+      - "Bushcraft, Campleben und Lagerfeuerküche"
+      - "Kanufahren, Angeln, Zelten"
+      - "Tour mit Expeditionscharakter"
+      - "Selbsterfahrung in der Wildnis mit Impulsen, Storytelling und Journal"
+    image: rotes-kanu-am-ufer
+    imageSide: left
+
+  - type: steps
+    tone: dark
+    eyebrow: Reiseverlauf
+    title: "12 Tage auf dem Nisutlin, einem der schönsten Flüsse des Yukon"
+    items:
+      - kicker: Ankommen
+        title: "Whitehorse"
+        body: "Wir treffen uns auf dem Campground direkt am Yukon in Whitehorse zum Kennenlernen und Akklimatisieren. Am nächsten Tag verteilen wir die Ausrüstung, besprechen Organisatorisches, bilden 2er-Teams für die Kanus und ergänzen in der Stadt Ausrüstung und Lebensmittel – und genießen ein letztes Bier."
+      - kicker: Aufbruch
+        title: "In die Wildnis"
+        body: "Nach etwa vier Stunden Fahrt erreichen wir den Nisutlin, entladen die Kanus und machen uns startklar. Schon nach wenigen Metern auf dem klaren Wasser umhüllt uns die Wildnis."
+      - kicker: "12 Tage auf dem Fluss"
+        title: "Paddeln, Camp, Lagerfeuer"
+        body: "Wir gleiten überwiegend über ruhige bis sehr ruhige Gewässer. Große Sandbänke laden zum Angeln, Sonnenbaden und Übernachten ein. Abends bleibt Zeit für Meditation, Insights, Storytelling, Tagebuch, Bushcraft, Schwimmen – oder einfach Feuer. Carsten gibt Impulse; jeder nutzt sie so, wie er möchte. Vor der Abreise erhältst du ein Journal für deine innere Reise."
+      - kicker: Rückkehr
+        title: "Zurück nach Whitehorse"
+        body: "Unser Shuttle holt uns am Treffpunkt ab. In Whitehorse übernachtest du wahlweise auf dem Campground oder im Hotel – endlich wieder Dusche und Bett. Wer mag, lässt die Tour abends gemeinsam im Restaurant ausklingen."
+
+  - type: facts
+    title: "Kosten & Leistungen"
+    items:
+      - { label: "Preis", value: "**2.750 €** ab/bis Whitehorse" }
+      - { label: "Anzahlung", value: "30 % bei Buchung, Restzahlung bis Reisebeginn" }
+      - { label: "Inklusive", value: "12-tägige Kanutour inkl. Kanu, Schwimmwesten, Paddel, Kochausrüstung, Verpflegung und Sicherheitsausrüstung (u. a. Satellitentelefon); Transfer zum Fluss; Impulse, Storytelling und Übungen" }
+      - { label: "Gruppe", value: "maximal 8 Teilnehmende" }
+      - { label: "Verpflegung", value: "Frisch am Feuer gekocht, wo möglich mit vollwertigen Bio-Produkten; vegetarisch und vegan möglich" }
+      - { label: "Nicht enthalten", value: "Flug nach Whitehorse, Übernachtungen in Whitehorse" }
+      - { label: "Termine", value: "Nächste Reise auf Anfrage (in der Regel im Sommer)" }
+    note: "Die Reise hat Expeditionscharakter und führt durch unberührte, wilde Landschaften. Je nach Wetter können Planungen angepasst werden. Wir reisen im Team – gemeinsames Anpacken beim Holzsammeln, Feuermachen und Kochen gehört dazu."
+    button: { label: "Platz anfragen", href: "/contact" }
+
+  - type: faq
+    tone: tint
+    title: Häufige Fragen zur Kanureise
+    items:
+      - q: "Für wen ist die Reise geeignet?"
+        a: "Für Menschen, die unberührte Natur hautnah erleben und diese Erfahrung für persönliches Wachstum, Klarheit und Zufriedenheit nutzen möchten. Grundlegende Fitness und Teamgeist sind wichtig; Kanu-Erfahrung ist hilfreich, aber nicht zwingend."
+      - q: "Wie melde ich mich an?"
+        a: "Wenn du dich für die Reise interessierst, hat deine innere Reise eigentlich schon begonnen. Vereinbare mit uns ein etwa 15-minütiges Gespräch über deine Absichten. Wenn es passt, senden wir dir die Anmeldung zu."
+      - q: "Wie sicher ist die Tour?"
+        a: "Die Tour wird von erfahrenen Kanuguides geführt. Wir haben Sicherheitsausrüstung inklusive Satellitentelefon dabei und passen die Route an Wetter und Gruppe an."
+
+  - type: cta
+    title: "Paddle den Fluss deines Lebens"
+    button: { label: "Gespräch vereinbaren", href: "/contact" }

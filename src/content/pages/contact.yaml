@@ -1,0 +1,23 @@
+path: /contact
+order: 41
+group: Unternehmen
+nav: Kontakt
+title: "Kontakt & Anfrage | The School of Nature, Jesteburg"
+description: "Fragen zu Ausbildung, Retreats oder Gutscheinen? Schreib der School of Nature in Jesteburg: welcome@school-of-nature.com, +49 4183 7735381 oder per Formular."
+summary: "Kontaktformular und Kontaktdaten: welcome@school-of-nature.com, +49 4183 7735381, Roybergschneise 18, 21266 Jesteburg."
+image: blick-aus-dem-zelt-auf-den-see
+pageType: ContactPage
+h1: "Kontakt"
+blocks:
+  - type: contact
+    title: "Schreib uns"
+    intro: "Du möchtest wissen, ob unsere Angebote zu dir passen, einen Platz anfragen oder einen Gutschein bestellen? Wir freuen uns sehr über deine Nachricht und melden uns persönlich – meist innerhalb von ein bis zwei Werktagen."
+    aside: |
+      **The School of Nature**  
+      eine Marke der Pure Blue GmbH  
+      Roybergschneise 18 · 21266 Jesteburg
+
+      E-Mail: [welcome@school-of-nature.com](mailto:welcome@school-of-nature.com)  
+      Telefon: [+49 (0) 4183 7735381](tel:+4941837735381)
+
+      [Instagram](https://www.instagram.com/the_school_of_nature/) · [YouTube](https://www.youtube.com/channel/UC8eM3Bz7NRai3pAyzoWgDWQ) · [Facebook](https://www.facebook.com/SchoolofN)

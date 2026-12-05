@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "school-of-nature",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  "routes": [
+    { "pattern": "www.school-of-nature.com", "custom_domain": true },
+    { "pattern": "school-of-nature.com", "custom_domain": true }
+  ],
+  "vars": {
+    "SITE_NAME": "School of Nature",
+    "CANONICAL_HOST": "www.school-of-nature.com",
+    "MAIL_TO": "welcome@school-of-nature.com",
+    "MAIL_FROM": "website@school-of-nature.com",
+    "CONTACT_PATH": "/contact",
+    "THANKS_PATH": "/contact?gesendet=1",
+    "MSG_OK": "Danke für deine Nachricht! Wir melden uns in Kürze persönlich bei dir.",
+    "MSG_INVALID": "Bitte prüfe deine Angaben (Name, gültige E-Mail, Nachricht und Einwilligung).",
+    "MSG_FAIL": "Das hat leider nicht geklappt. Schreib uns bitte direkt an welcome@school-of-nature.com."
+  },
+  // Variante A: Cloudflare Email Routing (siehe README)
+  "send_email": [{ "name": "MAIL", "destination_address": "welcome@school-of-nature.com" }],
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,55 @@
+path: /datenschutz
+order: 91
+group: Rechtliches
+nav: Datenschutz
+title: "Datenschutzerklärung | The School of Nature"
+description: "Datenschutzerklärung der School of Nature (Pure Blue GmbH): welche Daten beim Besuch der Website und bei Anfragen verarbeitet werden – ohne Tracking, ohne Cookies."
+priority: 0.2
+h1: Datenschutzerklärung
+updated: "2026-12-05"
+blocks:
+  - type: prose
+    body: |
+      Stand: Dezember 2026
+
+      ## 1. Verantwortlicher
+
+      The School of Nature – eine Marke der Pure Blue GmbH, vertreten durch den Geschäftsführer Carsten Dujesiefken  
+      Roybergschneise 18, 21266 Jesteburg  
+      Telefon: +49 (0) 4183 7735381 · E-Mail: [welcome@school-of-nature.com](mailto:welcome@school-of-nature.com)
+
+      ## 2. Das Wichtigste in Kürze
+
+      - Diese Website verwendet **keine Cookies**, **kein Tracking** und **keine Analyse-Tools**.
+      - Schriften und Bilder werden **von unserem eigenen Server** geladen – es werden keine Daten an Google Fonts oder ähnliche Dienste übertragen.
+      - Personenbezogene Daten verarbeiten wir nur, wenn Sie uns kontaktieren, und nur zur Bearbeitung Ihres Anliegens.
+
+      ## 3. Hosting und Bereitstellung der Website
+
+      Diese Website wird über die Infrastruktur der Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA, ausgeliefert (Cloudflare Workers und Content Delivery Network). Beim Aufruf der Website verarbeitet Cloudflare technisch notwendige Verbindungsdaten, insbesondere IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser- und Betriebssysteminformationen sowie Referrer-URL. Dies ist erforderlich, um die Website sicher, schnell und stabil auszuliefern und Angriffe abzuwehren.
+
+      Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und effizienten Bereitstellung). Mit Cloudflare besteht ein Auftragsverarbeitungsvertrag. Cloudflare ist unter dem EU-U.S. Data Privacy Framework zertifiziert; ergänzend gelten die EU-Standardvertragsklauseln. Weitere Informationen: [cloudflare.com/privacypolicy](https://www.cloudflare.com/privacypolicy/).
+
+      ## 4. Kontaktaufnahme per Formular, E-Mail oder Telefon
+
+      Wenn Sie uns kontaktieren, verarbeiten wir die von Ihnen mitgeteilten Daten (z. B. Name, E-Mail-Adresse, Telefonnummer, Inhalt Ihrer Nachricht) ausschließlich zur Bearbeitung Ihrer Anfrage und für mögliche Anschlussfragen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung von Anfragen) sowie Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO, die Sie jederzeit widerrufen können.
+
+      Nachrichten aus dem Kontaktformular werden von unserem Server (Cloudflare Worker) per E-Mail an uns weitergeleitet und nicht in einer Datenbank gespeichert. Ihre Daten löschen wir, sobald die Anfrage abschließend bearbeitet ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Eine Weitergabe an Dritte erfolgt nicht ohne Ihre Einwilligung.
+
+      ## 5. Externe Links
+
+      Diese Website enthält Links zu externen Websites (z. B. Instagram, Facebook, YouTube). Erst wenn Sie einen solchen Link anklicken, werden Daten an den jeweiligen Anbieter übertragen. Für deren Datenverarbeitung ist der jeweilige Anbieter verantwortlich.
+
+      ## 6. Ihre Rechte
+
+      Sie haben jederzeit das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen die Verarbeitung (Art. 21 DSGVO). Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen. Es genügt eine formlose Nachricht an [welcome@school-of-nature.com](mailto:welcome@school-of-nature.com).
+
+      Sie haben außerdem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, etwa bei der Landesbeauftragten für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover.
+
+      ## 7. Datensicherheit
+
+      Diese Website wird ausschließlich verschlüsselt über HTTPS (TLS) ausgeliefert.
+
+      ## 8. Änderungen
+
+      Wir passen diese Datenschutzerklärung an, sobald sich Technik oder Rechtslage ändern. Es gilt die jeweils hier veröffentlichte Fassung.

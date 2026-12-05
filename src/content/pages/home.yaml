@@ -1,0 +1,103 @@
+path: /
+order: 1
+group: Kern
+nav: Startseite
+title: "School of Nature – Naturtherapeut, Retreats & Naturcoaching"
+description: "Seit 2012 begleiten Heike und Carsten Dujesiefken Menschen durch Erfahrungen in der Natur: Ausbildung zum Naturtherapeuten, Retreats, Männerquest und Mentoring."
+summary: "Startseite: Überblick über Ansatz, Gründer und alle Angebote der School of Nature."
+image: kanu-im-abendlicht
+priority: 1
+blocks:
+  - type: hero
+    image: kanu-im-abendlicht
+    eyebrow: "Wilderness Academy · Nature Retreats & Experiences · Leadership Mentoring"
+    title: "Gehe in die Natur & entdecke neue Verbindungen."
+    lead: "Wir begleiten Menschen auf ihrem Weg zu einem sinnerfüllten, erfolgreichen und nachhaltigen Leben – durch tiefgreifende Erfahrungen in der Natur."
+    button: { label: "Angebote entdecken", href: /shop }
+    button2: { label: "Ausbildung Naturtherapeut", href: /naturtherapeut }
+
+  - type: text
+    eyebrow: Willkommen bei der School of Nature
+    title: "Natur als Spiegel und Erfahrungsraum"
+    body: |
+      Seit 2012 begleiten wir Menschen, Gruppen und Unternehmen bei tiefgreifenden Wandlungsprozessen in und mit der Natur. Wir sind Expertinnen und Experten für **Workshops, Ausbildungen, Reisen und Seminare**, bei denen Natur und Wildnis Spiegel und Erfahrungsraum sind – für nachhaltige Heilungs- und Veränderungsprozesse.
+
+      Erfahrungen in der Natur erden, verbinden und inspirieren. Sie geben uns den Raum, uns besser kennenzulernen, unsere wahren Bedürfnisse und Werte zu entdecken, den eigenen Weg zu gehen und kraftvoll und kooperativ zu handeln.
+    image: heike-und-carsten-dujesiefken
+    caption: "Heike und Carsten Dujesiefken, Gründer der School of Nature"
+
+  - type: quote
+    text: "Wie können wir gut leben, wenn wir uns selbst nicht kennen? Was nützt uns unser Wissen, ohne zu ahnen wofür? Wie helfen uns Technologien, wenn wir nicht wissen wobei?"
+
+  - type: text
+    tone: tint
+    eyebrow: "Reconnect with Nature"
+    title: "Ausbildung zum zertifizierten Naturtherapeuten"
+    body: "Verhilf anderen Menschen zu tiefgreifenden Erfahrungen in der Natur und zu einem erfüllten Leben. Unsere integrale Ausbildung läuft **online und mit hohem Praxisanteil** draußen in der Natur – in vier Modulen von Körper über Geist und Seele bis zur Integration in den Alltag."
+    image: heike-und-carsten-am-lagerfeuer
+    imageSide: left
+    button: { label: "Zur Ausbildung", href: /naturtherapeut }
+
+  - type: cards
+    eyebrow: Unsere Angebote
+    title: "Retreats, Reisen & Experiences"
+    columns: 3
+    items:
+      - kicker: Retreat · Lüneburger Heide
+        title: Awake in the Wild
+        body: "Das Alte verabschieden und Neues gestalten: intensive Selbstwahrnehmung mit 24 Stunden Auszeit allein im Wald."
+        image: haengematte-am-see-abendrot
+        href: /awake-in-the-wild
+      - kicker: Selbsterfahrung · Schweden
+        title: MännerQuest
+        body: "Selbsterfahrung in den Wäldern Schwedens – mit dir selbst und der Natur. Kehre zurück als der Mann, der du wirklich bist."
+        image: carsten-am-felsen-schweden
+        href: /quest
+      - kicker: Wildnisreise · Kanada
+        title: Der Fluss des Lebens
+        body: "12 Tage mit dem Kanu durch die unberührte Wildnis des Yukon. Paddle den Fluss deines Lebens."
+        image: fluss-im-gegenlicht-yukon
+        href: /travel
+      - kicker: Jagdcamp · Bayern
+        title: The Mindful Hunter
+        body: "3 Tage Jagd, Campleben und Natur – auch für Nichtjäger. Vom Gejagten zum Jäger."
+        image: hirsche-im-morgenlicht
+        href: /mindful-hunter
+      - kicker: Für Unternehmen
+        title: Leadership Mentoring
+        body: "Bewusst wahrnehmen und handeln: Workshops, Events und Incentives in der Natur für erfolgreiche Führung in Krisenzeiten."
+        image: gruppe-im-wald-gespraech
+        href: /leadership-mentoring
+      - kicker: Geschenkidee
+        title: Gutscheine
+        body: "Ein Erlebnis in der Natur verschenken – mit frei wählbarem Wert und vollem Umtauschrecht."
+        image: kanu-im-gegenlicht
+        href: /geschenkgutscheine
+
+  - type: quote
+    tone: tint
+    text: "Ich habe mit Carsten vier Tage lang Schwedens Fjorde erkundet, weit entfernt von jeglicher Zivilisation, und bin transformiert zurückgekehrt. Danke für eine tolle Erfahrung in der Natur."
+    author: "Björn Behrendt, Entrepreneur"
+
+  - type: faq
+    title: Häufige Fragen
+    items:
+      - q: "Was ist die School of Nature?"
+        a: "The School of Nature ist eine Schule für Naturerfahrung und -therapie aus Jesteburg in der Lüneburger Heide, gegründet 2012 von Heike und Carsten Dujesiefken. Sie bietet die Ausbildung zum zertifizierten Naturtherapeuten, Retreats und Wildnisreisen sowie Leadership Mentoring für Unternehmen an."
+      - q: "Brauche ich Outdoor-Erfahrung?"
+        a: "Nein. Unsere Angebote sind so gestaltet, dass du ohne Vorerfahrung teilnehmen kannst. Wir begleiten dich professionell und sind auch während der Auszeiten allein in der Natur immer in deiner Nähe. Nur die Kanutour in Kanada hat Expeditionscharakter – dazu beraten wir dich vorab persönlich."
+      - q: "Wo finden die Angebote statt?"
+        a: "In unserem Basiscamp in Jesteburg (30 km südlich von Hamburg), im Kynnefjäll in Schweden, im Yukon in Kanada, im Schlosswald bei Ingolstadt – und für Unternehmen an individuell gewählten Orten."
+      - q: "Wie melde ich mich an?"
+        a: "Schreib uns über das Kontaktformular oder per E-Mail an welcome@school-of-nature.com. Wir melden uns persönlich, beantworten deine Fragen und schicken dir die Anmeldeunterlagen."
+
+  - type: contact
+    tone: tint
+    title: "Lass uns sprechen"
+    intro: "Du möchtest wissen, ob unsere Ausbildungen und Angebote zu dir passen, oder hast Fragen? Wir freuen uns sehr auf ein erstes Gespräch mit dir! Melde dich über das Formular – oder ruf uns einfach an."
+    aside: |
+      **The School of Nature**  
+      Roybergschneise 18 · 21266 Jesteburg
+
+      [welcome@school-of-nature.com](mailto:welcome@school-of-nature.com)  
+      [+49 (0) 4183 7735381](tel:+4941837735381)

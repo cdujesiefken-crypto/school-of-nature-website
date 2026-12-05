@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import Block from '../components/Block.astro';
+import { pages, href } from '../lib/pages';
+import type { Page } from '../lib/pages';
+
+export function getStaticPaths() {
+  return pages.map((p) => ({ params: { slug: p.path === '/' ? undefined : p.path.slice(1) }, props: { page: p } }));
+}
+const { page } = Astro.props as { page: Page };
+const hasH1 = page.blocks[0]?.type === 'hero';
+const crumbs = page.breadcrumb ?? [];
+---
+<Base page={page}>
+  {!hasH1 && (
+    <section class="page-head">
+      <div class="wrap narrow">
+        {crumbs.length > 0 && (
+          <nav class="crumbs" aria-label="Brotkrumen"><a href="/">Start</a>{crumbs.map((c) => <> / <a href={href(c.path)}>{c.name}</a></>)}</nav>
+        )}
+        <h1>{page.h1 ?? page.title}</h1>
+        {page.published && <p class="muted small">Veröffentlicht am <time datetime={page.published}>{new Date(page.published).toLocaleDateString('de-DE', { day: '2-digit', month: 'long', year: 'numeric' })}</time>{page.updated && page.updated !== page.published && <> · aktualisiert <time datetime={page.updated}>{new Date(page.updated).toLocaleDateString('de-DE')}</time></>}</p>}
+      </div>
+    </section>
+  )}
+  {page.blocks.map((b, i) => <Block b={b} first={hasH1 && i === 0} />)}
+</Base>

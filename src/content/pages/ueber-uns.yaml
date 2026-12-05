@@ -1,0 +1,71 @@
+path: /über-uns
+order: 40
+group: Unternehmen
+nav: "Über uns"
+title: "Über uns: Heike & Carsten Dujesiefken | School of Nature"
+description: "Seit 2012 bringen Heike und Carsten Dujesiefken Menschen in die Natur. Unsere Vision, unser Weg vom Business in die Wildnis und warum Natur heilt und verbindet."
+summary: "Gründer Heike und Carsten Dujesiefken, Vision, Arbeitsweise und Gründungsgeschichte (2012)."
+image: heike-und-carsten-dujesiefken
+pageType: AboutPage
+blocks:
+  - type: hero
+    image: seelandschaft-schweden
+    size: medium
+    eyebrow: Über uns
+    title: "Willkommen in der Natur. Willkommen zuhause!"
+    lead: "Wir sind fortwährend auf der Suche – nach etwas Größerem, nach Anerkennung, Bedeutung und tieferem Sinn. Wir versuchen, alles zu kontrollieren: unser Leben, unsere Arbeit, unsere Gefühle und Beziehungen. Das ist anstrengend. Häufig verlieren wir uns dabei und übersehen das Wesentliche."
+
+  - type: quote
+    text: "Was wäre, wenn alles schon da ist? Immer, jeden Tag und überall!"
+
+  - type: cards
+    columns: 3
+    items:
+      - kicker: Unsere Vision
+        title: "Tiefe Verbindung"
+        body: "Menschen, Unternehmen und Organisationen stehen in einer tiefen, bewussten Verbindung zur Natur, zu ihrer Umwelt und zu sich selbst – und finden so neue Zugänge für die Herausforderungen unserer Zeit."
+      - kicker: Was wir tun
+        title: "Wir bringen euch in die Natur"
+        body: "Wir laden euch ein, die Natur zu spüren und kennenzulernen: die Wildnis, die Ursprünglichkeit, euch selbst. Online wie offline – von kurzen Tagescamps bis zu mehrwöchigen Wildnisreisen mit tiefem transformativem Potenzial."
+      - kicker: Warum Natur?
+        title: "Unser ursprüngliches Zuhause"
+        body: "Wir kommen aus der Natur. Wir sind Natur. Sie wertet nicht und lässt uns sein, wie wir sind. Sie ist Spiegel unseres Inneren, zeigt systemische Zusammenhänge und kann ein großartiger spiritueller Begleiter sein."
+
+  - type: team
+    tone: tint
+    title: "Unser Team"
+    members:
+      - id: carsten
+        name: Carsten Dujesiefken
+        role: "Gründer · Mentor · Wildnisführer"
+        image: carsten-dujesiefken-portrait
+        body: "Carsten hat Betriebswirtschaft studiert, war in Führungspositionen großer Unternehmen, hat eigene Unternehmen gegründet und erfolgreich verkauft. Sein eigentliches Zuhause ist die Natur: Er ist Jäger, Wildnispädagoge, Kanuguide, Wildnisführer und zertifizierter Coach in Transformational Leadership."
+      - id: heike
+        name: Heike Dujesiefken
+        role: "Mitgründerin · Jägerin · Wildnispädagogin"
+        image: heike-dujesiefken-portrait
+        body: "Heike ist Dreh- und Angelpunkt der School of Nature und leitet unser Büro. Sie organisiert unsere internationalen Workshops genauso routiniert, wie sie auf unseren Camps ihr legendäres Brot über dem Feuer backt. Als Jägerin und Wildnispädagogin ist sie gefragte Ansprechpartnerin für alle Fragen zu Pflanzen und Tieren."
+
+  - type: text
+    eyebrow: "Carsten Dujesiefken · Unternehmer und Mentor"
+    title: "„Irgendetwas stimmt nicht.“"
+    image: carsten-dujesiefken-schwarzweiss
+    body: |
+      Als mich dieses Gefühl zum ersten Mal ergriff, war ich ein erfolgreicher Unternehmer und hatte allen Grund, glücklich zu sein. Doch da war dieses Gefühl: Ich war abgeschnitten von mir selbst und meiner Umwelt und verlor zunehmend meinen inneren Kompass.
+
+      Ich sah viele Menschen neben mir, denen es ähnlich ging – in materieller Fülle lebend und innerlich doch so leer.
+
+      Meiner Erfahrung nach sind Mensch und Natur in unserer Gesellschaft voneinander getrennt. Viele Probleme unserer Zeit lassen sich aufgrund dieser Trennung nicht mehr lösen. Wir kennen unsere Antworten auf die großen Fragen des Lebens nicht mehr, spüren trotz Wohlstand Angst und Unwohlsein – und wissen eigentlich, dass wir diesen Planeten durch unser Verhalten gefährden.
+
+      Ich bin überzeugt: Durch eine stetige, enge und tiefe Verbindung zur Natur können wir uns selbst und die Welt wieder besser wahrnehmen, fühlen und verstehen. Mir selbst und vielen anderen Menschen und Unternehmen hat es geholfen, wieder eine bewusste Beziehung zur Natur zu entwickeln – und mit dieser Verbindung die richtigen Antworten zu finden.
+
+      **Dafür habe ich 2012 die School of Nature gegründet.**
+
+  - type: gallery
+    tone: tint
+    title: "Eindrücke"
+    images: [heike-und-carsten-am-lagerfeuer, rotes-kanu-am-ufer, gruppe-im-wald-gespraech, lagerfeuer-bei-nacht, felsufer-see-schweden, haengematte-im-wald]
+
+  - type: cta
+    title: "Lerne uns kennen"
+    button: { label: "Kontakt aufnehmen", href: /contact }

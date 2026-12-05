@@ -1,0 +1,102 @@
+---
+import site from '../site.json';
+import '../styles/fonts.css';
+import '../styles/base.css';
+import type { Page } from '../lib/pages';
+import { absUrl, href, pageByPath } from '../lib/pages';
+import { img, ogSrc } from '../lib/images';
+import { jsonLd } from '../lib/schema';
+interface Props { page: Page }
+const { page } = Astro.props;
+const canonical = absUrl(page.path);
+const og = img(page.image ?? site.defaultImage);
+const ogUrl = og ? site.url + ogSrc(og) : undefined;
+const theme = Object.entries(site.theme).map(([k, v]) => `--${k}:${v}`).join(';');
+const current = (p: string) => page.path === p || (p !== '/' && page.path.startsWith(p + '/'));
+---
+<!doctype html>
+<html lang={site.lang}>
+<head>
+  <script is:inline>document.documentElement.classList.add('js')</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{page.title}</title>
+  <meta name="description" content={page.description} />
+  <link rel="canonical" href={canonical} />
+  <meta name="robots" content={page.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
+  <link rel="alternate" hreflang={site.lang} href={canonical} />
+  <link rel="alternate" hreflang="x-default" href={canonical} />
+  <meta property="og:type" content={page.published ? 'article' : 'website'} />
+  <meta property="og:site_name" content={site.name} />
+  <meta property="og:locale" content={site.locale} />
+  <meta property="og:title" content={page.title} />
+  <meta property="og:description" content={page.description} />
+  <meta property="og:url" content={canonical} />
+  {ogUrl && <meta property="og:image" content={ogUrl} />}
+  {ogUrl && <meta property="og:image:width" content="1200" />}
+  {ogUrl && <meta property="og:image:height" content="630" />}
+  {og && <meta property="og:image:alt" content={og.alt} />}
+  {page.published && <meta property="article:published_time" content={page.published} />}
+  {page.published && page.updated && <meta property="article:modified_time" content={page.updated} />}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content={site.theme.primary} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+  <link rel="alternate" type="text/plain" title="LLM-Übersicht" href="/llms.txt" />
+  <meta name="author" content={site.org.name} />
+  <script type="application/ld+json" set:html={jsonLd(page)} />
+  <style set:html={`:root{${theme}}`}></style>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label={`${site.name} – Startseite`}>
+        <span class="brand-mark" set:html={site.brand.mark} />
+        <span class="brand-text"><strong>{site.brand.name}</strong>{site.brand.tagline && <small>{site.brand.tagline}</small>}</span>
+      </a>
+      <div class="menu">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="hauptnav" aria-label="Menü"><span></span><span></span><span></span></button>
+        <nav id="hauptnav" aria-label="Hauptnavigation">
+          <ul>
+            {site.nav.map((n: any) => (
+              <li><a href={href(n.href)} aria-current={current(n.href) ? 'page' : undefined} class={n.cta ? 'btn btn-sm' : ''}>{n.label}</a></li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="inhalt">
+    <slot />
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">{site.brand.name}</p>
+        <p class="muted">{site.footer.claim}</p>
+        <address>
+          {site.org.legalName}<br />{site.org.address?.streetAddress}<br />{site.org.address?.postalCode} {site.org.address?.addressLocality}<br />
+          {site.org.telephone && <a href={`tel:${site.org.telephone.replace(/[^+\d]/g, '')}`}>{site.footer.phoneDisplay ?? site.org.telephone}</a>}<br />
+          <a href={`mailto:${site.org.email}`}>{site.org.email}</a>
+        </address>
+      </div>
+      {site.footer.columns.map((c: any) => (
+        <div>
+          <p class="footer-head">{c.title}</p>
+          <ul>{c.links.map((l: any) => <li><a href={href(l.href)} rel={l.href.startsWith('http') ? 'noopener' : undefined}>{l.label}</a></li>)}</ul>
+        </div>
+      ))}
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© {new Date().getFullYear()} {site.org.legalName}</span>
+      <span><a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">Sitemap</a></span>
+    </div>
+  </footer>
+  <script>
+    const t = document.querySelector('.menu-toggle');
+    t?.addEventListener('click', () => { const o = t.getAttribute('aria-expanded') !== 'true'; t.setAttribute('aria-expanded', String(o)); document.body.classList.toggle('nav-open', o); });
+  </script>
+</body>
+</html>

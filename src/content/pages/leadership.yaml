@@ -1,0 +1,83 @@
+path: /leadership-mentoring
+order: 30
+group: Angebote
+nav: "Leadership Mentoring by Nature"
+title: "Leadership Mentoring in der Natur | School of Nature"
+description: "Leadership Mentoring by Nature: Workshops, Events und Incentives in der Natur für Unternehmen – zu Purpose, Nachhaltigkeit, Resilienz und bewusster Führung."
+summary: "Leadership Mentoring für Unternehmen: Naturbasierte Workshops, Events und Incentives zu Purpose & Value, Sustainability und Resilience – von Tagesformaten in der Lüneburger Heide bis zu Wildnistouren."
+image: gruppe-im-wald-gespraech
+jsonld:
+  - "@type": Service
+    "@id": "{{url}}#service"
+    name: "Leadership Mentoring by Nature"
+    serviceType: "Führungskräfteentwicklung und Teamentwicklung in der Natur"
+    description: "Naturbasierte Workshops, Events und Incentives für Unternehmen und Führungskräfte zu Purpose & Value, Sustainability & Ecological Impact sowie Resilience & Inner Wealth."
+    provider: { "@id": "{{site}}/#organization" }
+    audience: { "@type": BusinessAudience, audienceType: "Unternehmen, Führungskräfte, Teams" }
+    areaServed: ["DE", "AT", "CH"]
+blocks:
+  - type: hero
+    image: gruppe-im-wald-gespraech
+    eyebrow: Für Unternehmen & Führungskräfte
+    title: "Leadership Mentoring by Nature"
+    lead: "„Nur das, was wir mit all unseren Sinnen wirklich erleben und fühlen, können wir auch begreifen und verändern.“ – Carsten Dujesiefken"
+    button: { label: "Format anfragen", href: "/contact" }
+
+  - type: text
+    title: "Verbindung schaffen"
+    body: |
+      Unternehmen und Führungskräfte stehen vor tiefgreifenden Transformationen: Digitalisierung, Mitarbeiterzufriedenheit und -bindung, nachhaltiges Wirtschaften, Klima- und Umweltschutz, gesellschaftliche Teilhabe. Dafür braucht es neue Ansätze.
+
+      Wir laden Sie ein, diese Ansätze durch tiefgreifende Erfahrungen in der Natur zu entwickeln: lineares Denken durch zirkuläre Ansätze zu ergänzen und technische und organisatorische Methoden mit individueller und organisationaler Intuition und altem Wissen zu verbinden.
+    image: carsten-dujesiefken-im-gespraech
+
+  - type: quote
+    tone: dark
+    text: "Vielleicht geht es gar nicht so sehr darum, völlig neu zu denken. Vielleicht sollten wir anfangen, künftig aus einer tiefen Verbundenheit zu uns und der Welt zu handeln."
+
+  - type: text
+    title: "Natur als Partner"
+    body: |
+      Wir halten es für eine gute Idee, von der Natur zu lernen – für Ihre persönliche Entwicklung ebenso wie für die Ihrer Organisation. Etwa, wenn es darum geht, den tieferen Sinn Ihres unternehmerischen Handelns zu erforschen, mehr Resilienz und Zufriedenheit zu entwickeln oder Ihre Green Strategy durch echte Naturerfahrung zu verankern.
+
+      Aus langjähriger Erfahrung entwickeln wir die passenden **Workshops, Events und Incentives**: von eintägigen Auszeiten in der Lüneburger Heide über Visionssuchen im Oman und auf Island bis zu Wildnistouren im Norden Kanadas. Wir finden das passende Format. Versprochen.
+    image: carsten-dujesiefken-am-baum
+    imageSide: left
+
+  - type: text
+    tone: tint
+    title: "Bewusst wahrnehmen und handeln"
+    body: |
+      Was wäre, wenn wir Entscheidungen für uns und unser Unternehmen aus tiefer innerer Ruhe und Überzeugung träfen – nicht nur anhand von Kennzahlen, sondern in Resonanz mit Herz, Seele und Intuition?
+
+      In der Natur wirkt alles zusammen. Erst dieser Austausch in unerschöpflicher Vielfalt macht unseren Planeten zu einem einzigartigen, leistungsfähigen, resilienten und hochkomplexen System. Wir Menschen sind Teil davon: Wir beeinflussen die Natur – und sie beeinflusst uns. Was wäre, wenn wir unserem kognitiven Denken einen Partner zur Seite stellten: die Weisheit der Natur und das Wissen unserer Vorfahren?
+
+  - type: cards
+    eyebrow: Themenfelder
+    title: "Drei Schwerpunkte für Ihr Unternehmen"
+    columns: 3
+    items:
+      - title: "Sustainability & Ecological Impact"
+        body: "Echte Nachhaltigkeit braucht mehr als Technologie und Strategie: Mitarbeitende müssen überzeugt sein, warum ein achtsamer Umgang mit Ressourcen ökonomisch, ökologisch und sozial notwendig ist. Diese Überzeugung entsteht langfristig nicht über Aufklärung, sondern über eine erlebte, tiefe Verbindung zur Natur."
+        image: nadelwald-von-oben
+      - title: "Purpose & Value"
+        body: "Was wollen wir als Unternehmen wirklich – und welche Werte leiten uns? Für eine echte Auseinandersetzung braucht es Zugang zu persönlichen, oft unbewussten Werteräumen und zu kollektiven Unternehmensprozessen. Hokuspokus? Mitnichten. Wir schaffen die Räume in Natur und Wildnis, fernab von allem anderen."
+        image: kompass-in-der-hand
+      - title: "Resilience & Inner Wealth"
+        body: "Natur fördert Widerstandskraft und Gesundheit, macht kreativ, lebendig und glücklich – das bestätigen zahlreiche Studien. Unsere Formate motivieren Mitarbeitende, sich länger und intensiver mit der Natur zu beschäftigen: die Grundlage für gesündere, zufriedenere Teams und nachhaltigen Erfolg."
+        image: weitblick-ueber-waldlandschaft
+
+  - type: faq
+    tone: tint
+    title: Häufige Fragen von Unternehmen
+    items:
+      - q: "Welche Formate bieten Sie für Unternehmen an?"
+        a: "Workshops, Führungskräfte-Retreats, Team-Events und Incentives in der Natur – von einem Tag in der Lüneburger Heide bei Hamburg bis zu mehrtägigen Wildnisformaten im In- und Ausland. Jedes Format wird individuell konzipiert."
+      - q: "Für welche Gruppengrößen eignen sich die Formate?"
+        a: "Von Einzelmentoring für Geschäftsführung und Vorstand bis zu Teams. Die passende Größe klären wir im Vorgespräch."
+      - q: "Gibt es auch Angebote für Führungskräfte im Übergang?"
+        a: "Ja. Für Executives beim Ausscheiden aus der Verantwortung bietet Carsten Dujesiefken mit [Pure Blue](https://www.pure-blue.de) eine eigene Begleitung an – und mit dem [Executive Retreat Namibia](https://www.retreat-namibia.com) ein Gruppenformat in der Wüste."
+
+  - type: cta
+    title: "Haben Sie Fragen? Wir freuen uns auf Ihre Nachricht!"
+    button: { label: "Format anfragen", href: "/contact" }
