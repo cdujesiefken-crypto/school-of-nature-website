@@ -25,7 +25,6 @@
     "MSG_INVALID": "Bitte prüfe deine Angaben (Name, gültige E-Mail, Nachricht und Einwilligung).",
     "MSG_FAIL": "Das hat leider nicht geklappt. Schreib uns bitte direkt an welcome@school-of-nature.com."
   },
-  // Variante A: Cloudflare Email Routing (siehe README)
-  "send_email": [{ "name": "MAIL", "destination_address": "welcome@school-of-nature.com" }],
+  // E-Mail-Versand wird nach Klärung des Mail-Anbieters ergänzt (siehe README)
   "observability": { "enabled": true }
 }
