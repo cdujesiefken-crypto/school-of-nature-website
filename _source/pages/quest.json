@@ -1,0 +1,780 @@
+{
+  "url": "https://www.school-of-nature.com/quest",
+  "title": "Männer Quest | School Of Nature",
+  "meta_description": "3 Nächte in der Pension Kynnefjäll inkl. Frühstück, Lunch und Abendessen. Buche jetzt 5 Tage Quest inklusive 2 tägiger Auszeit in der Natur.",
+  "meta_robots": null,
+  "canonical": "https://www.school-of-nature.com/quest",
+  "lang": "de",
+  "og": {
+    "og:title": "Männer Quest | School Of Nature",
+    "og:description": "3 Nächte in der Pension Kynnefjäll inkl. Frühstück, Lunch und Abendessen. Buche jetzt 5 Tage Quest inklusive 2 tägiger Auszeit in der Natur.",
+    "og:image": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg",
+    "og:image:width": "2500",
+    "og:image:height": "1330",
+    "og:url": "https://www.school-of-nature.com/quest",
+    "og:site_name": "School Of Nature",
+    "og:type": "website"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Männer Quest | School Of Nature",
+    "twitter:description": "3 Nächte in der Pension Kynnefjäll inkl. Frühstück, Lunch und Abendessen. Buche jetzt 5 Tage Quest inklusive 2 tägiger Auszeit in der Natur.",
+    "twitter:image": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg"
+  },
+  "hreflang": [
+    {
+      "lang": "x-default",
+      "href": "https://www.school-of-nature.com/quest"
+    },
+    {
+      "lang": "en-gb",
+      "href": "https://www.school-of-nature.com/en/quest"
+    },
+    {
+      "lang": "de-de",
+      "href": "https://www.school-of-nature.com/quest"
+    }
+  ],
+  "jsonld": [],
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "Mehr"
+    },
+    {
+      "tag": "p",
+      "text": "Mehr"
+    },
+    {
+      "tag": "h2",
+      "text": "The School of Heroes Mens Quest"
+    },
+    {
+      "tag": "p",
+      "text": "5-Tages-Reise in die schwedischen Wälder."
+    },
+    {
+      "tag": "p",
+      "text": "Mit Dir selbst. Und der Natur."
+    },
+    {
+      "tag": "p",
+      "text": "€1550,- inkl. MwSt."
+    },
+    {
+      "tag": "h4",
+      "text": "Es ist Zeit für Neues."
+    },
+    {
+      "tag": "p",
+      "text": "Zusammenfassung der Experience:"
+    },
+    {
+      "tag": "li",
+      "text": "Preis: €1550,- inkl. MwSt inkl. Unterkunft und Verpflegung"
+    },
+    {
+      "tag": "p",
+      "text": "Preis: €1550,- inkl. MwSt inkl. Unterkunft und Verpflegung"
+    },
+    {
+      "tag": "li",
+      "text": "9 Tage Quest inklusive 3 tägiger Auszeit in der Natur"
+    },
+    {
+      "tag": "p",
+      "text": "9 Tage Quest inklusive 3 tägiger Auszeit in der Natur"
+    },
+    {
+      "tag": "li",
+      "text": "5 Nächte in Hütten/ Einzelzimmern."
+    },
+    {
+      "tag": "p",
+      "text": "5 Nächte in Hütten/ Einzelzimmern."
+    },
+    {
+      "tag": "li",
+      "text": "Frühstück, Lunch und Abendessen inkl."
+    },
+    {
+      "tag": "p",
+      "text": "Frühstück, Lunch und Abendessen inkl."
+    },
+    {
+      "tag": "p",
+      "text": "Was ist enthalten?"
+    },
+    {
+      "tag": "li",
+      "text": "Unterkunft: Pensionat \"Kynnefjäll Natur\" liegt am westlichen Rand der Landschaft Dalsland."
+    },
+    {
+      "tag": "p",
+      "text": "Unterkunft: Pensionat \"Kynnefjäll Natur\" liegt am westlichen Rand der Landschaft Dalsland."
+    },
+    {
+      "tag": "li",
+      "text": "Nutzung des Speisesaals, der Seminarräume sowie einer Gästeküche."
+    },
+    {
+      "tag": "p",
+      "text": "Nutzung des Speisesaals, der Seminarräume sowie einer Gästeküche."
+    },
+    {
+      "tag": "li",
+      "text": "Die Zimmer befinden sich ca. 500 m im Wald in 3 länglichen Holzhäusern mit jew. 4 Einzelzimmern mit Dusche / WC, schwedisch rustikal und modern eingerichtet."
+    },
+    {
+      "tag": "p",
+      "text": "Die Zimmer befinden sich ca. 500 m im Wald in 3 länglichen Holzhäusern mit jew. 4 Einzelzimmern mit Dusche / WC, schwedisch rustikal und modern eingerichtet."
+    },
+    {
+      "tag": "li",
+      "text": "Nutzung der Feuerstelle mit Windschutz für unsere Treffen im Freien und unsere gemeinsamen Kochsessions am Lagerfeuer."
+    },
+    {
+      "tag": "p",
+      "text": "Nutzung der Feuerstelle mit Windschutz für unsere Treffen im Freien und unsere gemeinsamen Kochsessions am Lagerfeuer."
+    },
+    {
+      "tag": "li",
+      "text": "Workshops, Mentorings und Übungen zur Findung deines Quest."
+    },
+    {
+      "tag": "p",
+      "text": "Workshops, Mentorings und Übungen zur Findung deines Quest."
+    },
+    {
+      "tag": "li",
+      "text": "Finden deines Platzes, an dem du 72 Stunden alleine mit dir verbringen wirst. Wir bleiben in Deiner Nähe."
+    },
+    {
+      "tag": "p",
+      "text": "Finden deines Platzes, an dem du 72 Stunden alleine mit dir verbringen wirst. Wir bleiben in Deiner Nähe."
+    },
+    {
+      "tag": "p",
+      "text": "Was ist nicht enthalten?"
+    },
+    {
+      "tag": "li",
+      "text": "Eigene Anreise: bis zum Basiscamp mit Auto oder per Bahn bis nach Dingle, von wo aus wir Dich abholen."
+    },
+    {
+      "tag": "p",
+      "text": "Eigene Anreise: bis zum Basiscamp mit Auto oder per Bahn bis nach Dingle, von wo aus wir Dich abholen."
+    },
+    {
+      "tag": "li",
+      "text": "Erforderliche Ausrüstung: Für die Auszeit solltest du dir neben entsprechend warmer Kleidung für die Nacht auch eine bequeme Unterlage, z.B. eine selbstaufblasbare Isomatte, einen Schlafsack und einen Regenschutz oder ein Zelt mitnehmen. Gerne können wir bei Bedarf aber auch diese Gegenstände stellen."
+    },
+    {
+      "tag": "p",
+      "text": "Erforderliche Ausrüstung: Für die Auszeit solltest du dir neben entsprechend warmer Kleidung für die Nacht auch eine bequeme Unterlage, z.B. eine selbstaufblasbare Isomatte, einen Schlafsack und einen Regenschutz oder ein Zelt mitnehmen. Gerne können wir bei Bedarf aber auch diese Gegenstände stellen."
+    },
+    {
+      "tag": "p",
+      "text": "​"
+    },
+    {
+      "tag": "h5",
+      "text": "Herzlich Willkommen im MännerQuest"
+    },
+    {
+      "tag": "p",
+      "text": "„Einfach nichts kann eine bessere Antwort geben auf die großen Fragen Deines Lebens als die Natur."
+    },
+    {
+      "tag": "p",
+      "text": "Jeder Berg, jeder See, Baum oder Stein, jedes Tier welche Dir begegnen, berührt Deine Seele und lädt Dich ein, der großen Stille zu lauschen."
+    },
+    {
+      "tag": "p",
+      "text": "Du musst nichts suchen, sondern wirst finden.“"
+    },
+    {
+      "tag": "p",
+      "text": "Carsten Dujesiefken"
+    },
+    {
+      "tag": "h4",
+      "text": "„Wir sehen die Dinge nicht, wie sie sind, wir sehen sie so, wie wir sind.“"
+    },
+    {
+      "tag": "p",
+      "text": "Anaïs Nin"
+    },
+    {
+      "tag": "p",
+      "text": "Irgendwas ist bei Dir anders als früher. Du spürst es. Es muss sich etwas verändern. Das weißt Du."
+    },
+    {
+      "tag": "p",
+      "text": "Es macht Dich unruhig und unsicher. Du versuchst, dieses Gefühl zu unterdrücken. Bis es nicht mehr geht."
+    },
+    {
+      "tag": "p",
+      "text": "Du willst Klarheit. Dich richtig fühlen und gut leben. Du suchst die richtigen Fragen, willst Antworten finden."
+    },
+    {
+      "tag": "p",
+      "text": "Und möchtest in erfüllt und in Frieden Dein richtiges Leben genießen."
+    },
+    {
+      "tag": "p",
+      "text": "Erlebe die Natur Schwedens als Ort, in dem Du nichts sein und nichts leisten musst, die Dich mit offenen Armen empfängt, genau so wie Du bist."
+    },
+    {
+      "tag": "p",
+      "text": "Lerne dich und Deine Verbindungen neu kennen und lieben. Entdecke Deine eigene Spiritualität jenseits von Glaubenssätzen und Religionen."
+    },
+    {
+      "tag": "p",
+      "text": "Lasse Dich beschenken mit neuen Erkenntnissen und Erfahrungen."
+    },
+    {
+      "tag": "p",
+      "text": "Erkenne das, was zu tun ist – oder nicht mehr sein braucht."
+    },
+    {
+      "tag": "p",
+      "text": "Lebe aus einer tiefen Präsenz und Wahrhaftigkeit Dein Leben."
+    },
+    {
+      "tag": "h5",
+      "text": "Kehre zurück, als der Mann, der Du wirklich bist"
+    },
+    {
+      "tag": "p",
+      "text": "Wahre Lebenskraft zeigt sich nicht nur als Stehvermögen, sondern als Mut zum Neubeginn"
+    },
+    {
+      "tag": "p",
+      "text": "Francis Scott Fitzgerald"
+    },
+    {
+      "tag": "p",
+      "text": "MännerQuest ist keine Suche im eigentlichen Sinne, sondern eine Gelegenheit, in der Du Neues finden wirst und Verlorenes wiederentdeckst."
+    },
+    {
+      "tag": "p",
+      "text": "Wir begleiten Dich dabei."
+    },
+    {
+      "tag": "p",
+      "text": "Wir sind ausgebildete Visionssucheleiter, Wildnisführer, Kanuguides, Mentoren und erfolgreiche Unternehmer."
+    },
+    {
+      "tag": "p",
+      "text": "Aus unserer eigenen Erfahrung heraus unterstützen wir Dich bei Deinem Gang in die Natur und dem, was neu entstehen und wachsen will"
+    },
+    {
+      "tag": "p",
+      "text": "Deinen Weg wirst Du dabei selber gehen. Wir schaffen Dir dabei den richtigen Raum, der Dir Unterstützung, Halt und Gemeinschaft gibt."
+    },
+    {
+      "tag": "p",
+      "text": "Carsten Dujesiefken & Frank Robra"
+    },
+    {
+      "tag": "h5",
+      "text": "TERMINE"
+    },
+    {
+      "tag": "h6",
+      "text": "WANN? 2024 ist in Planung"
+    },
+    {
+      "tag": "p",
+      "text": "WO?"
+    },
+    {
+      "tag": "p",
+      "text": "Das Pensionat \"Kynnefjäll Natur\" liegt am westlichen Rand der Landschaft Dalsland. Das Kynnefjäll ist ein ca. 30 km langer Höhenrücken mit Fjäll-Charakter: Krüppelkiefern, Feuchtgebiete, Waldtümpel und Seen. Es gilt als Schwedens südlichste Wildmark mit nur vereinzelten kleinen Höfen. Viele Jahre lang war dort ein festes Wolfsrevier."
+    },
+    {
+      "tag": "p",
+      "text": "Das Pensionat liegt offen auf einem Hügel. Im Haupthaus sind Speisesaal und Seminarräume sowie eine Gästeküche."
+    },
+    {
+      "tag": "p",
+      "text": "Nahe des Haupthauses haben wir ein Feuerstelle mit Windschutz, die wir für unsere Treffen im Freien und unsere gemeinsamen Kochsessions am Lagerfeuer nutzen werden."
+    },
+    {
+      "tag": "h4",
+      "text": "ABLAUF"
+    },
+    {
+      "tag": "p",
+      "text": "Die Vorbereitung:"
+    },
+    {
+      "tag": "p",
+      "text": "Die ersten beiden Tage verbringen wir gemeinsam mit den anderen Teilnehmern. Wir sind draußen in der Natur uns klären über gemeinsame Workshops, Mentorings und Übungen"
+    },
+    {
+      "tag": "p",
+      "text": "unsere Absichten und ob es Fragen gibt, die wir mit zu unserer Quest nehmen wollen."
+    },
+    {
+      "tag": "p",
+      "text": "Wir suchen und finden unseren eigenen Platz, an dem wir 48 Stunden alleine mit uns verbringen werden."
+    },
+    {
+      "tag": "p",
+      "text": "Vor unserer Auszeit werden wir über technische Abläufe, Sicherheit und sonstige organisatorische Fragen intensiv sprechen."
+    },
+    {
+      "tag": "h4",
+      "text": "DEINE AUSZEIT"
+    },
+    {
+      "tag": "h6",
+      "text": "Am Morgen des dritten Tages beginnt Deine Auszeit mit Dir alleine in der Natur. Nach einem guten Frühstück, einer letzten Überprüfung Deiner Ausrüstung verabschieden wir Dich. Nun beginnt Deine ganz persönliche Zeit. Du wirst alleine 2 Tage und Nächte an Deinem Platz sein. Diesen kannst Du Dir grundsätzlich so einrichten, das Du Dich sicher und gut fühlst. Wir empfehlen Dir, diese Zeit möglichst unter freien Himmel zu verbringen. Bei Regen kannst Du natürlich auch ein Tarp oder ein Zelt nutzen. Du wirst mit ausreichend Wasser versorgt sein. Wir empfehlen Dir, diese Zeit ansonsten fastend zu verbringen. Die ganze Zeit über bleiben wir in Deiner Nähe und sind für Dich da, wenn Du etwas brauchst."
+    },
+    {
+      "tag": "h4",
+      "text": "DIE NACHBEREITUNG"
+    },
+    {
+      "tag": "h6",
+      "text": "Am fünften Tag kehrst Du in das Basiscamp zurück, wo wir Dich herzlich willkommen heißen. Nach einer Dusche und einem Frühstück ist nun die Gelegenheit da, das von Dir in den Tagen Deiner Auszeit Erlebte mit den anderen zu teilen und, sofern Du das möchtest, eine Rückmeldung von uns Mentoren oder der Gruppe zu erhalten. Es gibt genügend Zeit, Deine Eindrücke noch einmal zu betrachten, einzuordnen und die Integration des Erlebten in den Alltag vorzubereiten. Gemeinsam am Lagerfeuer oder mit Dir selbst. Am kommenden Morgen brechen wir nach einem letzten gemeinsamen Frühstück wieder auf."
+    },
+    {
+      "tag": "h4",
+      "text": "AN-UND ABREISE"
+    },
+    {
+      "tag": "p",
+      "text": "Grundsätzlich kannst Du mit dem Auto, der Bahn oder der Fähre nach Göteborg anreisen. Von dort aus ist es noch eine Stunde Zugfahrt nach Dirgle, von wo aus wir Dich abholen und ins Basiscamp bringen werden, sofern Du nicht mit dem Auto direkt anreist."
+    },
+    {
+      "tag": "p",
+      "text": "Wenn Du Deinen Aufenthalt nach der Quest in Schweden, zum Beispiel für eine Wanderung im Kynnefjäll oder einer Besichtigung Göteborgs verlängern möchtest, helfen wir Dir gerne weiter."
+    },
+    {
+      "tag": "h6",
+      "text": "Wer seine Zeit in Schweden nach dem Seminar noch verlängern möchte, findet vielfältige Möglichkeiten. Die Großstädte Göteborg und Oslo mit ihren Kulturangeboten sind jeweils nur etwa 2 Auto- oder Zugstunden entfernt. An der Westküste Bohusläns liegt eines der schönsten Kajakreviere der Welt. Die kleinen Orte Grebbestad oder Fjällbacka z.B. sind von unserem Pensionat nur 30-40 km entfernt, dort gibt es zahlreiche B&B und professionelle Kajakverleiher für einmalige Touren in den Schären."
+    },
+    {
+      "tag": "h4",
+      "text": "KOSTEN & LEISTUNGEN"
+    },
+    {
+      "tag": "h6",
+      "text": "3 Nächte in der Pension Kynnefjäll. www.kynnefj äll.com"
+    },
+    {
+      "tag": "h6",
+      "text": "Frühstück, Lunch und Abendessen"
+    },
+    {
+      "tag": "h6",
+      "text": "5 Tage Quest inklusive 2 tägiger Auszeit in der Natur"
+    },
+    {
+      "tag": "h6",
+      "text": "1150- Euro"
+    },
+    {
+      "tag": "h6",
+      "text": "AUSRÜSTUNG"
+    },
+    {
+      "tag": "h6",
+      "text": "Für Eure Auszeit solltet ihr Euch neben entsprechend warmer Kleidung für die Nacht auch eine bequeme Unterlage, z.B. eine selbstaufblasbare Isomatte, einen Schlafsack und einen Regenschutz oder ein Zelt mitnehmen. Gerne können wir bei Bedarf aber auch diese Gegenstände stellen"
+    },
+    {
+      "tag": "h5",
+      "text": "Hast Du noch Fragen? Wir freuen uns auf Deine Nachricht! Hier gibt es regelmäßig die neuesten Termine und Infos."
+    },
+    {
+      "tag": "p",
+      "text": "Home"
+    },
+    {
+      "tag": "p",
+      "text": "Video"
+    },
+    {
+      "tag": "p",
+      "text": "Gutscheine"
+    },
+    {
+      "tag": "p",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "p",
+      "text": "Newsletter"
+    },
+    {
+      "tag": "p",
+      "text": "Impressum"
+    },
+    {
+      "tag": "p",
+      "text": "Datenschutz"
+    },
+    {
+      "tag": "p",
+      "text": "AGB"
+    },
+    {
+      "tag": "p",
+      "text": "Shop"
+    },
+    {
+      "tag": "p",
+      "text": "Über uns"
+    },
+    {
+      "tag": "p",
+      "text": "Ausbildung Naturtherapeut"
+    },
+    {
+      "tag": "p",
+      "text": "Awake in the wild"
+    },
+    {
+      "tag": "p",
+      "text": "Mens Quest Sweden"
+    },
+    {
+      "tag": "p",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "tag": "p",
+      "text": "Mentoring"
+    },
+    {
+      "tag": "p",
+      "text": "Trage dich in unsere Mailingliste ein,"
+    },
+    {
+      "tag": "p",
+      "text": "um kein Event zu verpassen."
+    },
+    {
+      "tag": "p",
+      "text": "© 2023 School of Nature"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "The School of Heroes Mens Quest"
+    },
+    {
+      "tag": "h4",
+      "text": "Es ist Zeit für Neues."
+    },
+    {
+      "tag": "h5",
+      "text": "Herzlich Willkommen im MännerQuest"
+    },
+    {
+      "tag": "h4",
+      "text": "„Wir sehen die Dinge nicht, wie sie sind, wir sehen sie so, wie wir sind.“"
+    },
+    {
+      "tag": "h5",
+      "text": "Kehre zurück, als der Mann, der Du wirklich bist"
+    },
+    {
+      "tag": "h5",
+      "text": "TERMINE"
+    },
+    {
+      "tag": "h6",
+      "text": "WANN? 2024 ist in Planung"
+    },
+    {
+      "tag": "h4",
+      "text": "ABLAUF"
+    },
+    {
+      "tag": "h4",
+      "text": "DEINE AUSZEIT"
+    },
+    {
+      "tag": "h6",
+      "text": "Am Morgen des dritten Tages beginnt Deine Auszeit mit Dir alleine in der Natur. Nach einem guten Frühstück, einer letzten Überprüfung Deiner Ausrüstung verabschieden wir Dich. Nun beginnt Deine ganz persönliche Zeit. Du wirst alleine 2 Tage und Nächte an Deinem Platz sein. Diesen kannst Du Dir grundsätzlich so einrichten, das Du Dich sicher und gut fühlst. Wir empfehlen Dir, diese Zeit möglichst unter freien Himmel zu verbringen. Bei Regen kannst Du natürlich auch ein Tarp oder ein Zelt nutzen. Du wirst mit ausreichend Wasser versorgt sein. Wir empfehlen Dir, diese Zeit ansonsten fastend zu verbringen. Die ganze Zeit über bleiben wir in Deiner Nähe und sind für Dich da, wenn Du etwas brauchst."
+    },
+    {
+      "tag": "h4",
+      "text": "DIE NACHBEREITUNG"
+    },
+    {
+      "tag": "h6",
+      "text": "Am fünften Tag kehrst Du in das Basiscamp zurück, wo wir Dich herzlich willkommen heißen. Nach einer Dusche und einem Frühstück ist nun die Gelegenheit da, das von Dir in den Tagen Deiner Auszeit Erlebte mit den anderen zu teilen und, sofern Du das möchtest, eine Rückmeldung von uns Mentoren oder der Gruppe zu erhalten. Es gibt genügend Zeit, Deine Eindrücke noch einmal zu betrachten, einzuordnen und die Integration des Erlebten in den Alltag vorzubereiten. Gemeinsam am Lagerfeuer oder mit Dir selbst. Am kommenden Morgen brechen wir nach einem letzten gemeinsamen Frühstück wieder auf."
+    },
+    {
+      "tag": "h4",
+      "text": "AN-UND ABREISE"
+    },
+    {
+      "tag": "h6",
+      "text": "Wer seine Zeit in Schweden nach dem Seminar noch verlängern möchte, findet vielfältige Möglichkeiten. Die Großstädte Göteborg und Oslo mit ihren Kulturangeboten sind jeweils nur etwa 2 Auto- oder Zugstunden entfernt. An der Westküste Bohusläns liegt eines der schönsten Kajakreviere der Welt. Die kleinen Orte Grebbestad oder Fjällbacka z.B. sind von unserem Pensionat nur 30-40 km entfernt, dort gibt es zahlreiche B&B und professionelle Kajakverleiher für einmalige Touren in den Schären."
+    },
+    {
+      "tag": "h4",
+      "text": "KOSTEN & LEISTUNGEN"
+    },
+    {
+      "tag": "h6",
+      "text": "3 Nächte in der Pension Kynnefjäll. www.kynnefj äll.com"
+    },
+    {
+      "tag": "h6",
+      "text": "Frühstück, Lunch und Abendessen"
+    },
+    {
+      "tag": "h6",
+      "text": "5 Tage Quest inklusive 2 tägiger Auszeit in der Natur"
+    },
+    {
+      "tag": "h6",
+      "text": "1150- Euro"
+    },
+    {
+      "tag": "h6",
+      "text": "AUSRÜSTUNG"
+    },
+    {
+      "tag": "h6",
+      "text": "Für Eure Auszeit solltet ihr Euch neben entsprechend warmer Kleidung für die Nacht auch eine bequeme Unterlage, z.B. eine selbstaufblasbare Isomatte, einen Schlafsack und einen Regenschutz oder ein Zelt mitnehmen. Gerne können wir bei Bedarf aber auch diese Gegenstände stellen"
+    },
+    {
+      "tag": "h5",
+      "text": "Hast Du noch Fragen? Wir freuen uns auf Deine Nachricht! Hier gibt es regelmäßig die neuesten Termine und Infos."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/714a53_dbdf41beb42f4c489fff0005af5933b5~mv2.jpg/v1/fill/w_288,h_216,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/714a53_dbdf41beb42f4c489fff0005af5933b5~mv2.jpg",
+      "alt": "",
+      "width": "1920",
+      "height": "1920",
+      "original": "https://static.wixstatic.com/media/714a53_dbdf41beb42f4c489fff0005af5933b5~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/714a53_5913da810d13421d8bc8bdc428216690~mv2.png/v1/fill/w_179,h_73,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/SchoolofNatur-neu2.png",
+      "alt": "SchoolofNatur-neu2.png",
+      "width": "179",
+      "height": "73",
+      "original": "https://static.wixstatic.com/media/714a53_5913da810d13421d8bc8bdc428216690~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/714a53_06bb0e6bfa504c53931974d5c45603cd~mv2.jpg/v1/fill/w_61,h_59,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/714a53_06bb0e6bfa504c53931974d5c45603cd~mv2.jpg",
+      "alt": "845C8870-1121-4F85-8521-3D8C5486268D_edited.jpg",
+      "width": "245",
+      "height": "407",
+      "original": "https://static.wixstatic.com/media/714a53_06bb0e6bfa504c53931974d5c45603cd~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/714a53_bccf3a6ce5bc4202bacfca7a05726164~mv2.jpg/v1/fill/w_123,h_82,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/714a53_bccf3a6ce5bc4202bacfca7a05726164~mv2.jpg",
+      "alt": "0A2D12EC-76DE-46B6-AA8C-BA63BB6B7805.jpg",
+      "width": "490",
+      "height": "437",
+      "original": "https://static.wixstatic.com/media/714a53_bccf3a6ce5bc4202bacfca7a05726164~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/714a53_1ea84c99991841d6b2c5cae07d15a764~mv2.jpg/v1/fill/w_69,h_95,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/714a53_1ea84c99991841d6b2c5cae07d15a764~mv2.jpg",
+      "alt": "6B757698-7FB3-44A4-8537-364F05E81CD5_edited.jpg",
+      "width": "274",
+      "height": "669",
+      "original": "https://static.wixstatic.com/media/714a53_1ea84c99991841d6b2c5cae07d15a764~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/8d58c8_62d8b4e8e9234dfaa38fcb9a51681e4f~mv2.jpeg/v1/fill/w_69,h_129,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/8d58c8_62d8b4e8e9234dfaa38fcb9a51681e4f~mv2.jpeg",
+      "alt": "3.jpeg",
+      "width": "275",
+      "height": "669",
+      "original": "https://static.wixstatic.com/media/8d58c8_62d8b4e8e9234dfaa38fcb9a51681e4f~mv2.jpeg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/714a53_d043c5332fd74d4eabf6192c339e7096~mv2.jpg/v1/fill/w_123,h_92,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/714a53_d043c5332fd74d4eabf6192c339e7096~mv2.jpg",
+      "alt": "D30D0905-3297-4C57-B620-B565DD55B78A.jpg",
+      "width": "490",
+      "height": "528",
+      "original": "https://static.wixstatic.com/media/714a53_d043c5332fd74d4eabf6192c339e7096~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/11062b_d578b9d4ffba48c68d086ec29fe9e6f0f000.jpg/v1/fill/w_122,h_69,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11062b_d578b9d4ffba48c68d086ec29fe9e6f0f000.jpg",
+      "alt": "",
+      "width": "490",
+      "height": "1055",
+      "original": "https://static.wixstatic.com/media/11062b_d578b9d4ffba48c68d086ec29fe9e6f0f000.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/714a53_264c1a9757d843e986bb3ae316fd2583~mv2.jpg/v1/fill/w_123,h_69,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/714a53_264c1a9757d843e986bb3ae316fd2583~mv2.jpg",
+      "alt": "438C88A6-AFDF-416D-B4F5-A182D4AB7530.jpg",
+      "width": "490",
+      "height": "792",
+      "original": "https://static.wixstatic.com/media/714a53_264c1a9757d843e986bb3ae316fd2583~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/714a53_72d08ca6d3b94f9abf9fd83a166ddca8~mv2.jpg/v1/fill/w_123,h_92,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/714a53_72d08ca6d3b94f9abf9fd83a166ddca8~mv2.jpg",
+      "alt": "41040BF7-A3CB-43F8-828B-A320662EA62C.jpg",
+      "width": "490",
+      "height": "586",
+      "original": "https://static.wixstatic.com/media/714a53_72d08ca6d3b94f9abf9fd83a166ddca8~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
+      "alt": "Schwarz Instagram Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png",
+      "alt": "Schwarz Facebook Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/4daf0d4700a04cdc8ff7b682936de67d.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4daf0d4700a04cdc8ff7b682936de67d.png",
+      "alt": "Schwarz Google Icon Spielen",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/4daf0d4700a04cdc8ff7b682936de67d.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/78aa2057f0cb42fbbaffcbc36280a64a.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/78aa2057f0cb42fbbaffcbc36280a64a.png",
+      "alt": "Schwarz YouTube Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/78aa2057f0cb42fbbaffcbc36280a64a.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/8f6f59264a094af0b46e9f6c77dff83e.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8f6f59264a094af0b46e9f6c77dff83e.png",
+      "alt": "Schwarz Pinterest Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/8f6f59264a094af0b46e9f6c77dff83e.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg",
+      "alt": null,
+      "original": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "/contact",
+      "text": "Kostenloses Infogespräch vereinbaren"
+    },
+    {
+      "href": "/contact",
+      "text": "Rückfragen?"
+    },
+    {
+      "href": "/contact",
+      "text": "Kontakt aufnehmen"
+    },
+    {
+      "href": "/contact",
+      "text": "Unverbindlich Kontakt aufnehmen"
+    },
+    {
+      "href": "/contact",
+      "text": "Unverbindlich anfragen"
+    },
+    {
+      "href": "/start",
+      "text": "Home"
+    },
+    {
+      "href": "/geschenkgutscheine",
+      "text": "Gutscheine"
+    },
+    {
+      "href": "/contact",
+      "text": "Kontakt"
+    },
+    {
+      "href": "/impressum",
+      "text": "Impressum"
+    },
+    {
+      "href": "/datenschutz",
+      "text": "Datenschutz"
+    },
+    {
+      "href": "/agb",
+      "text": "AGB"
+    },
+    {
+      "href": "/shop",
+      "text": "Shop"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/naturtherapeut",
+      "text": "Ausbildung Naturtherapeut"
+    },
+    {
+      "href": "/awake-in-the-wild",
+      "text": "Awake in the wild"
+    },
+    {
+      "href": "/quest",
+      "text": "Mens Quest Sweden"
+    },
+    {
+      "href": "/mindful-hunter",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "href": "/leadership-mentoring",
+      "text": "Mentoring"
+    }
+  ],
+  "external_links": [
+    {
+      "href": "https://www.youtube.com/embed/DIr7uXfvvWw",
+      "text": "Video ansehen"
+    },
+    {
+      "href": "http://www.kynnefj",
+      "text": "www.kynnefj"
+    },
+    {
+      "href": "https://www.youtube.com/embed/DIr7uXfvvWw",
+      "text": "Video"
+    },
+    {
+      "href": "https://www.instagram.com/the_school_of_nature/",
+      "text": ""
+    },
+    {
+      "href": "https://www.facebook.com/SchoolofN",
+      "text": ""
+    },
+    {
+      "href": "https://g.page/r/CbDA5xSkhTQwEBA",
+      "text": ""
+    },
+    {
+      "href": "https://www.youtube.com/channel/UC8eM3Bz7NRai3pAyzoWgDWQ",
+      "text": ""
+    },
+    {
+      "href": "https://www.pinterest.de/carstendujesief/",
+      "text": ""
+    }
+  ],
+  "path": "/quest",
+  "status": 200,
+  "final_url": "https://www.school-of-nature.com/quest",
+  "in_sitemap": true,
+  "lastmod": "2026-03-13"
+}

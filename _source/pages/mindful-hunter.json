@@ -1,0 +1,803 @@
+{
+  "url": "https://www.school-of-nature.com/mindful-hunter",
+  "title": "Eine Jagdreise in Deutschland um Jagd hautnah zu erleben | School Of Nature",
+  "meta_description": "Geh mit einem erfahrenen Jäger auf eine Jagdreise in Deutschland für 3 Tage, um die achtsame Jagd hautnah zu erleben. Gönn dir einen Jagdurlaub mit einem erfahrenen Jäger.",
+  "meta_robots": null,
+  "canonical": "https://www.school-of-nature.com/mindful-hunter",
+  "lang": "de",
+  "og": {
+    "og:title": "Eine Jagdreise in Deutschland um Jagd hautnah zu erleben | School Of Nature",
+    "og:description": "Geh mit einem erfahrenen Jäger auf eine Jagdreise in Deutschland für 3 Tage, um die achtsame Jagd hautnah zu erleben. Gönn dir einen Jagdurlaub mit einem erfahrenen Jäger.",
+    "og:image": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg",
+    "og:image:width": "2500",
+    "og:image:height": "1330",
+    "og:url": "https://www.school-of-nature.com/mindful-hunter",
+    "og:site_name": "School Of Nature",
+    "og:type": "website"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Eine Jagdreise in Deutschland um Jagd hautnah zu erleben | School Of Nature",
+    "twitter:description": "Geh mit einem erfahrenen Jäger auf eine Jagdreise in Deutschland für 3 Tage, um die achtsame Jagd hautnah zu erleben. Gönn dir einen Jagdurlaub mit einem erfahrenen Jäger.",
+    "twitter:image": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg"
+  },
+  "hreflang": [
+    {
+      "lang": "x-default",
+      "href": "https://www.school-of-nature.com/mindful-hunter"
+    },
+    {
+      "lang": "en-gb",
+      "href": "https://www.school-of-nature.com/en/mindful-hunter"
+    },
+    {
+      "lang": "de-de",
+      "href": "https://www.school-of-nature.com/mindful-hunter"
+    }
+  ],
+  "jsonld": [],
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "Mehr"
+    },
+    {
+      "tag": "p",
+      "text": "Mehr"
+    },
+    {
+      "tag": "h3",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "tag": "p",
+      "text": "Echtes Männerwochenende auch für Nichtjäger"
+    },
+    {
+      "tag": "p",
+      "text": "Vom Gejagten zum Jäger. Einfach mal raus und was erleben."
+    },
+    {
+      "tag": "p",
+      "text": "Jetzt Platz im nächsten Jagdcamp reservieren für €785,- und die Jagd hautnah erleben."
+    },
+    {
+      "tag": "p",
+      "text": "Zusammenfassung der Jagd-Experience:"
+    },
+    {
+      "tag": "li",
+      "text": "Preis: 785,- inkl. MwSt."
+    },
+    {
+      "tag": "p",
+      "text": "Preis: 785,- inkl. MwSt."
+    },
+    {
+      "tag": "li",
+      "text": "3 Tage Übernachtung im Waldcamp im Zelt und hochwertige Mahlzeiten im Schlosswald von Baron Freyberg (Eigenanreise)"
+    },
+    {
+      "tag": "p",
+      "text": "3 Tage Übernachtung im Waldcamp im Zelt und hochwertige Mahlzeiten im Schlosswald von Baron Freyberg (Eigenanreise)"
+    },
+    {
+      "tag": "li",
+      "text": "Begleitung eines Jägers oder Eigenansitz, Zubereitung des Wildes, diverse Exkursionen und Kurse"
+    },
+    {
+      "tag": "p",
+      "text": "Begleitung eines Jägers oder Eigenansitz, Zubereitung des Wildes, diverse Exkursionen und Kurse"
+    },
+    {
+      "tag": "p",
+      "text": "Was ist enthalten?"
+    },
+    {
+      "tag": "li",
+      "text": "3 Tage und Nächte in einem eigenen Zelt auf einer schönen Waldlichtung oder unter Baumkronen."
+    },
+    {
+      "tag": "p",
+      "text": "3 Tage und Nächte in einem eigenen Zelt auf einer schönen Waldlichtung oder unter Baumkronen."
+    },
+    {
+      "tag": "li",
+      "text": "Alle Mahlzeiten sind inklusive und werden gemeinsam zubereitet"
+    },
+    {
+      "tag": "p",
+      "text": "Alle Mahlzeiten sind inklusive und werden gemeinsam zubereitet"
+    },
+    {
+      "tag": "li",
+      "text": "Nichtalkoholische Getränke wie Tee, Kaffee, Wasser, Saft sind inklusive"
+    },
+    {
+      "tag": "p",
+      "text": "Nichtalkoholische Getränke wie Tee, Kaffee, Wasser, Saft sind inklusive"
+    },
+    {
+      "tag": "li",
+      "text": "3 Ansitze auf Wild auf Wunsch mit einem erfahrenen Jäger"
+    },
+    {
+      "tag": "p",
+      "text": "3 Ansitze auf Wild auf Wunsch mit einem erfahrenen Jäger"
+    },
+    {
+      "tag": "li",
+      "text": "Alle Übungen und Waldexkursionen"
+    },
+    {
+      "tag": "p",
+      "text": "Alle Übungen und Waldexkursionen"
+    },
+    {
+      "tag": "li",
+      "text": "Erlegtes Wild kann nach Absprache übernommen werden"
+    },
+    {
+      "tag": "p",
+      "text": "Erlegtes Wild kann nach Absprache übernommen werden"
+    },
+    {
+      "tag": "li",
+      "text": "Wir werden maximal 10 Teilnehmer sein"
+    },
+    {
+      "tag": "p",
+      "text": "Wir werden maximal 10 Teilnehmer sein"
+    },
+    {
+      "tag": "h5",
+      "text": "Wir laden Dich ein - 3 Tage auf der Jagd. Campleben. Eintauchen in die Natur. Zeit für Dich."
+    },
+    {
+      "tag": "p",
+      "text": "Lass Dich in die Geheimnisse der Jagd einführen. Tauche ein in den Rhythmus der Natur. Beobachte Wild, erkunde den Wald. Finde neue Verbindungen. Entdecke Gemeinschaft. Lass den Alltag weit hinter Dir und schaffe Klarheit."
+    },
+    {
+      "tag": "p",
+      "text": "Was ist wirklich wichtig?"
+    },
+    {
+      "tag": "p",
+      "text": "Werde vom Gejagten zum Jäger"
+    },
+    {
+      "tag": "p",
+      "text": "Als erfahrene Jäger, Förster, Wildnispädagogen und Mentoren laden wir Dich herzlich ein, mit uns gemeinsam 3 Tage und Nächte im Wald zu verbringen bei diesem Jagdurlaub. Wir jagen, leben im Wald , schnitzen und kochen gemeinsam auf dem Lagerfeuer. Erfahre neue Eindrücke, Techniken und Sichtweisen auf die Jagd. Wir laden Dich ein zu Achtsamkeits- und Wahrnehmungsübungen in der Natur und Storytelling am Lagerfeuer. Du wirst Dich ebenso im Fährtenlesen üben können wie in der Orientierung im Wald mit traditionellen Mitteln. In den Morgen- und Abendstunden gehst Du gemeinsam mit erfahrenen Jägern oder alleine hinaus, um die heimische Tier- und Pflanzenwelt kennenzulernen."
+    },
+    {
+      "tag": "p",
+      "text": "In gemeinschaftlichen Ansitzen wirst Du mit etwas Jagdglück die Gelegenheit haben, die respektvolle Tötung eines Wildes mitzuerleben. Dem von uns erlegten Wild werden wir in einer Zeremonie Respekt und Dankbarkeit zeigen und es unter Anleitung für unsere Mahlzeiten abziehen, zerlegen und zubereiten. Hier draußen in der Natur wirst Du merken, wie Du langsam zur Ruhe kommst, sich Deine Sinne schärfen und Du nach und nach klarer wirst. Du spürst, was für Dich richtig ist und was Du wirklich brauchst."
+    },
+    {
+      "tag": "p",
+      "text": "Eintauchen und Verbinden"
+    },
+    {
+      "tag": "p",
+      "text": "Anpacken und spüren"
+    },
+    {
+      "tag": "p",
+      "text": "Gemeinschaft erleben"
+    },
+    {
+      "tag": "h2",
+      "text": "Ablauf dieses Jagdangebotes"
+    },
+    {
+      "tag": "p",
+      "text": "Donnerstagabend:"
+    },
+    {
+      "tag": "li",
+      "text": "Wir heißen wir Euch in einer ersten Runde am Lagerfeuer willkommen, lernen uns kennen, und geben Euch einen ersten Ausblick auf das, was Euch in den kommenden Tagen erwartet."
+    },
+    {
+      "tag": "p",
+      "text": "Wir heißen wir Euch in einer ersten Runde am Lagerfeuer willkommen, lernen uns kennen, und geben Euch einen ersten Ausblick auf das, was Euch in den kommenden Tagen erwartet."
+    },
+    {
+      "tag": "li",
+      "text": "Anschließend wird jeder seinen Platz zum Übernachten finden und sein Zelt. aufstellen oder einfach seinen Schlafsack ausrollen."
+    },
+    {
+      "tag": "p",
+      "text": "Anschließend wird jeder seinen Platz zum Übernachten finden und sein Zelt. aufstellen oder einfach seinen Schlafsack ausrollen."
+    },
+    {
+      "tag": "li",
+      "text": "In gemütlicher Runde schließen wir den Abend mit Geschichten über die Jagd und das Leben und Überleben im Wald."
+    },
+    {
+      "tag": "p",
+      "text": "In gemütlicher Runde schließen wir den Abend mit Geschichten über die Jagd und das Leben und Überleben im Wald."
+    },
+    {
+      "tag": "li",
+      "text": "Die kommenden Tage werden folgende Schwerpunkte und Inhalte haben:"
+    },
+    {
+      "tag": "p",
+      "text": "Die kommenden Tage werden folgende Schwerpunkte und Inhalte haben:"
+    },
+    {
+      "tag": "p",
+      "text": "​"
+    },
+    {
+      "tag": "h6",
+      "text": "Freitag:"
+    },
+    {
+      "tag": "li",
+      "text": "Aufmerksamkeits- und Wahrnehmungsübungen, Verhalten im Wald, erkennen von Beziehungen, Verbindungen und Einflüssen in der Natur, Landschaftsökologie"
+    },
+    {
+      "tag": "p",
+      "text": "Aufmerksamkeits- und Wahrnehmungsübungen, Verhalten im Wald, erkennen von Beziehungen, Verbindungen und Einflüssen in der Natur, Landschaftsökologie"
+    },
+    {
+      "tag": "li",
+      "text": "Holz hacken und sägen"
+    },
+    {
+      "tag": "p",
+      "text": "Holz hacken und sägen"
+    },
+    {
+      "tag": "li",
+      "text": "Feuer machen, Feuerarten"
+    },
+    {
+      "tag": "p",
+      "text": "Feuer machen, Feuerarten"
+    },
+    {
+      "tag": "li",
+      "text": "Kochen am Lagerfeuer"
+    },
+    {
+      "tag": "p",
+      "text": "Kochen am Lagerfeuer"
+    },
+    {
+      "tag": "li",
+      "text": "Erkundung des Campumfeldes – wer lebt hier? Was wächst hier?"
+    },
+    {
+      "tag": "p",
+      "text": "Erkundung des Campumfeldes – wer lebt hier? Was wächst hier?"
+    },
+    {
+      "tag": "li",
+      "text": "Vorbereitungen zur Jagd/Ansitz, Biologie einzelner Tierarten"
+    },
+    {
+      "tag": "p",
+      "text": "Vorbereitungen zur Jagd/Ansitz, Biologie einzelner Tierarten"
+    },
+    {
+      "tag": "li",
+      "text": "Abendjagd. Jeder Teilnehmer trifft für sich die Entscheidung, ob er bei er Tötung eines Wildtieres dabei sein möchte oder nicht."
+    },
+    {
+      "tag": "p",
+      "text": "Abendjagd. Jeder Teilnehmer trifft für sich die Entscheidung, ob er bei er Tötung eines Wildtieres dabei sein möchte oder nicht."
+    },
+    {
+      "tag": "li",
+      "text": "Bei jagdlichen Erfolg werden wir anschließend in einer Zeremonie dem Wild unseren Dank und Respekt zollen und den Wildkörper anschließend aufbrechen."
+    },
+    {
+      "tag": "p",
+      "text": "Bei jagdlichen Erfolg werden wir anschließend in einer Zeremonie dem Wild unseren Dank und Respekt zollen und den Wildkörper anschließend aufbrechen."
+    },
+    {
+      "tag": "li",
+      "text": "Wir teilen das Erlebte in der Gemeinschaft am Lagerfeuer"
+    },
+    {
+      "tag": "p",
+      "text": "Wir teilen das Erlebte in der Gemeinschaft am Lagerfeuer"
+    },
+    {
+      "tag": "h6",
+      "text": "Sonnabend:"
+    },
+    {
+      "tag": "li",
+      "text": "Morgenjagd. Der Ablauf ist gleich wie bei der vorangegangenen Abendjagd."
+    },
+    {
+      "tag": "p",
+      "text": "Morgenjagd. Der Ablauf ist gleich wie bei der vorangegangenen Abendjagd."
+    },
+    {
+      "tag": "li",
+      "text": "Exkursion: Einfluss der Jagd und es Wildes in der heimischen Natur."
+    },
+    {
+      "tag": "p",
+      "text": "Exkursion: Einfluss der Jagd und es Wildes in der heimischen Natur."
+    },
+    {
+      "tag": "li",
+      "text": "Fährtenkunde. Wer geht hier wo?"
+    },
+    {
+      "tag": "p",
+      "text": "Fährtenkunde. Wer geht hier wo?"
+    },
+    {
+      "tag": "li",
+      "text": "Am Lagerfeuer: Grundlagen der Jagdpraxis"
+    },
+    {
+      "tag": "p",
+      "text": "Am Lagerfeuer: Grundlagen der Jagdpraxis"
+    },
+    {
+      "tag": "li",
+      "text": "Große Zeremonie am Wildkörper"
+    },
+    {
+      "tag": "p",
+      "text": "Große Zeremonie am Wildkörper"
+    },
+    {
+      "tag": "li",
+      "text": "Wild aus der Decke schlagen und zerwirken"
+    },
+    {
+      "tag": "p",
+      "text": "Wild aus der Decke schlagen und zerwirken"
+    },
+    {
+      "tag": "li",
+      "text": "Fleisch vorbereiten für die gemeinsame Zubereitung am Lagerfeuer"
+    },
+    {
+      "tag": "p",
+      "text": "Fleisch vorbereiten für die gemeinsame Zubereitung am Lagerfeuer"
+    },
+    {
+      "tag": "li",
+      "text": "Den Körper verwerten: Das Fell für Leder, Knochen für Werkzeuge, Schalen für Schmuck, Därme für Schnüre"
+    },
+    {
+      "tag": "p",
+      "text": "Den Körper verwerten: Das Fell für Leder, Knochen für Werkzeuge, Schalen für Schmuck, Därme für Schnüre"
+    },
+    {
+      "tag": "li",
+      "text": "Kennenlernen von verschiedenen Kocharten am Feuer"
+    },
+    {
+      "tag": "p",
+      "text": "Kennenlernen von verschiedenen Kocharten am Feuer"
+    },
+    {
+      "tag": "li",
+      "text": "Abendjagd"
+    },
+    {
+      "tag": "p",
+      "text": "Abendjagd"
+    },
+    {
+      "tag": "li",
+      "text": "Sharing und Storytelling am Lagerfeuer"
+    },
+    {
+      "tag": "p",
+      "text": "Sharing und Storytelling am Lagerfeuer"
+    },
+    {
+      "tag": "h6",
+      "text": "Sonntag:"
+    },
+    {
+      "tag": "li",
+      "text": "Ausgiebiges Frühstück"
+    },
+    {
+      "tag": "p",
+      "text": "Ausgiebiges Frühstück"
+    },
+    {
+      "tag": "li",
+      "text": "Waldexkursion – Veränderungen in der Landschaft und deren Auswirkungen"
+    },
+    {
+      "tag": "p",
+      "text": "Waldexkursion – Veränderungen in der Landschaft und deren Auswirkungen"
+    },
+    {
+      "tag": "li",
+      "text": "Abschlussrunde"
+    },
+    {
+      "tag": "p",
+      "text": "Abschlussrunde"
+    },
+    {
+      "tag": "h4",
+      "text": "Für wen?"
+    },
+    {
+      "tag": "h4",
+      "text": "​"
+    },
+    {
+      "tag": "p",
+      "text": "Dieses Jagdangebot richtet sich an alle Jäger und jagdlich interessierten Menschen, die für ein paar Tage ihrer häufig hektischen Welt den Rücken kehren möchten um in der Natur ein paar entschleunigte Tage verbringen zu wollen um einfach nur einmal wieder Luft holen zu können, sich zu erden und sich auf das Wesentliche zu besinnen."
+    },
+    {
+      "tag": "h4",
+      "text": "Wer?"
+    },
+    {
+      "tag": "p",
+      "text": "Thomas:"
+    },
+    {
+      "tag": "p",
+      "text": "Thomas Ist gelernter Bankkaufmann und Diplom Ingenieur der Forstwirtschaft. Er hat durch lange Aufenthalte in den USA, Kanada und Südamerika, Erfahrungen in der Wildnis gesammelt. Thomas ist Leiter einer privaten Forstverwaltung und ist als zertifizierter Wildnispädagoge der Ansprechpartner für tiefgreifende und intensive Naturerfahrungen im Unternehmenskontext."
+    },
+    {
+      "tag": "p",
+      "text": "Thomas hat schon immer eine ausgeprägte Verbindung zur Natur und ganz speziell zum Wald gehabt und besitzt die wunderbare Gabe, die Geschichten und Hintergründe von Landschaften zu erkennen, interpretieren und diese weiterzugeben"
+    },
+    {
+      "tag": "p",
+      "text": "Carsten"
+    },
+    {
+      "tag": "p",
+      "text": "Hat Betriebswirtschaft studiert, war in Führungspositionen in großen Unternehmen, hat eigene Unternehmen gegründet und erfolgreich veräußert."
+    },
+    {
+      "tag": "p",
+      "text": "Sein eigentliches Zuhause ist die Natur. Er ist Jäger, Wildnispädagoge, Kanuguide, Wildnisführer und zertifizierter Coach in Transformational Leadership."
+    },
+    {
+      "tag": "h2",
+      "text": "Wo und wann?"
+    },
+    {
+      "tag": "p",
+      "text": "Die nächste Jagdreise für 2024 ist in Planung. Wir bieten diese jedoch regelmäßig an. Kontaktiere uns, damit wir dich auf dem Laufenden halten."
+    },
+    {
+      "tag": "p",
+      "text": "Unser zu Hause wird der Schlosswald von Baron Freyberg in Jetzendorf bei Ingolstadt sein. Ein vielschichtiger historischer Wald mit vielen verschieden zum Teil sehr alten Bäumen. Ganz nah an unserem Waldcamp lebt eine Biberfamilie. Obwohl nur 40 Autominuten von München entfernt, können wir ganz für uns in die Natur eintauchen und uns frei und grenzenlos bewegen."
+    },
+    {
+      "tag": "h4",
+      "text": "Wo und wann?"
+    },
+    {
+      "tag": "p",
+      "text": "Vom 22-25.9.2022"
+    },
+    {
+      "tag": "p",
+      "text": "Du gibst immer alles, hart am Limit. Job und Familie sind fordernd. Dein Smartphone wird geflutet mit Nachrichten. Jeder zerrt an Dir. Die Tage sind hektisch, der Terminkalender voll."
+    },
+    {
+      "tag": "p",
+      "text": "Du willst einfach mal wieder raus? Gehe jagen!"
+    },
+    {
+      "tag": "p",
+      "text": "Home"
+    },
+    {
+      "tag": "p",
+      "text": "Video"
+    },
+    {
+      "tag": "p",
+      "text": "Gutscheine"
+    },
+    {
+      "tag": "p",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "p",
+      "text": "Newsletter"
+    },
+    {
+      "tag": "p",
+      "text": "Impressum"
+    },
+    {
+      "tag": "p",
+      "text": "Datenschutz"
+    },
+    {
+      "tag": "p",
+      "text": "AGB"
+    },
+    {
+      "tag": "p",
+      "text": "Shop"
+    },
+    {
+      "tag": "p",
+      "text": "Über uns"
+    },
+    {
+      "tag": "p",
+      "text": "Ausbildung Naturtherapeut"
+    },
+    {
+      "tag": "p",
+      "text": "Awake in the wild"
+    },
+    {
+      "tag": "p",
+      "text": "Mens Quest Sweden"
+    },
+    {
+      "tag": "p",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "tag": "p",
+      "text": "Mentoring"
+    },
+    {
+      "tag": "p",
+      "text": "Trage dich in unsere Mailingliste ein,"
+    },
+    {
+      "tag": "p",
+      "text": "um kein Event zu verpassen."
+    },
+    {
+      "tag": "p",
+      "text": "© 2023 School of Nature"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h3",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "tag": "h5",
+      "text": "Wir laden Dich ein - 3 Tage auf der Jagd. Campleben. Eintauchen in die Natur. Zeit für Dich."
+    },
+    {
+      "tag": "h2",
+      "text": "Ablauf dieses Jagdangebotes"
+    },
+    {
+      "tag": "h6",
+      "text": "Freitag:"
+    },
+    {
+      "tag": "h6",
+      "text": "Sonnabend:"
+    },
+    {
+      "tag": "h6",
+      "text": "Sonntag:"
+    },
+    {
+      "tag": "h4",
+      "text": "Für wen?"
+    },
+    {
+      "tag": "h4",
+      "text": "​"
+    },
+    {
+      "tag": "h4",
+      "text": "Wer?"
+    },
+    {
+      "tag": "h2",
+      "text": "Wo und wann?"
+    },
+    {
+      "tag": "h4",
+      "text": "Wo und wann?"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/8d58c8_46d6923880c94b8e8e5d76da8b100fcc~mv2.jpg/v1/fill/w_288,h_192,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/8d58c8_46d6923880c94b8e8e5d76da8b100fcc~mv2.jpg",
+      "alt": "",
+      "width": "1920",
+      "height": "1920",
+      "original": "https://static.wixstatic.com/media/8d58c8_46d6923880c94b8e8e5d76da8b100fcc~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/714a53_5913da810d13421d8bc8bdc428216690~mv2.png/v1/fill/w_179,h_73,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/SchoolofNatur-neu2.png",
+      "alt": "SchoolofNatur-neu2.png",
+      "width": "179",
+      "height": "73",
+      "original": "https://static.wixstatic.com/media/714a53_5913da810d13421d8bc8bdc428216690~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/8d58c8_55791d814f9a4de48eb875b00a7dda42~mv2.jpeg/v1/fill/w_123,h_81,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/8d58c8_55791d814f9a4de48eb875b00a7dda42~mv2.jpeg",
+      "alt": "mindful-hunter-image-6",
+      "width": "490",
+      "height": "512",
+      "original": "https://static.wixstatic.com/media/8d58c8_55791d814f9a4de48eb875b00a7dda42~mv2.jpeg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/8d58c8_3a3423b00077426db119e54c56b8f6e2~mv2.jpeg/v1/fill/w_122,h_82,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/8d58c8_3a3423b00077426db119e54c56b8f6e2~mv2.jpeg",
+      "alt": "mindful_hunter_image_2",
+      "width": "490",
+      "height": "481",
+      "original": "https://static.wixstatic.com/media/8d58c8_3a3423b00077426db119e54c56b8f6e2~mv2.jpeg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/8d58c8_e5015d0bcef94bd8924ab22de705cd2a~mv2.jpeg/v1/fill/w_123,h_82,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/8d58c8_e5015d0bcef94bd8924ab22de705cd2a~mv2.jpeg",
+      "alt": "fredrik-ohlander-D_rhKjC_c_U-unsplash.jpeg",
+      "width": "490",
+      "height": "413",
+      "original": "https://static.wixstatic.com/media/8d58c8_e5015d0bcef94bd8924ab22de705cd2a~mv2.jpeg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/8d58c8_f986376da27140339db73e71fd1f78ac~mv2.jpg/v1/fill/w_123,h_90,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/8d58c8_f986376da27140339db73e71fd1f78ac~mv2.jpg",
+      "alt": "",
+      "width": "490",
+      "height": "666",
+      "original": "https://static.wixstatic.com/media/8d58c8_f986376da27140339db73e71fd1f78ac~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/714a53_c92988278b4741479e3f86cbfdab9471~mv2.jpg/v1/fill/w_123,h_82,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/714a53_c92988278b4741479e3f86cbfdab9471~mv2.jpg",
+      "alt": "195603D2-5600-4069-9180-AB047A896E77.jpg",
+      "width": "490",
+      "height": "400",
+      "original": "https://static.wixstatic.com/media/714a53_c92988278b4741479e3f86cbfdab9471~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
+      "alt": "Schwarz Instagram Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png",
+      "alt": "Schwarz Facebook Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/4daf0d4700a04cdc8ff7b682936de67d.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4daf0d4700a04cdc8ff7b682936de67d.png",
+      "alt": "Schwarz Google Icon Spielen",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/4daf0d4700a04cdc8ff7b682936de67d.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/78aa2057f0cb42fbbaffcbc36280a64a.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/78aa2057f0cb42fbbaffcbc36280a64a.png",
+      "alt": "Schwarz YouTube Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/78aa2057f0cb42fbbaffcbc36280a64a.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/8f6f59264a094af0b46e9f6c77dff83e.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8f6f59264a094af0b46e9f6c77dff83e.png",
+      "alt": "Schwarz Pinterest Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/8f6f59264a094af0b46e9f6c77dff83e.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg",
+      "alt": null,
+      "original": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "/contact",
+      "text": "Anfrage senden"
+    },
+    {
+      "href": "/contact",
+      "text": "Schreib uns deine Terminwünsche"
+    },
+    {
+      "href": "/contact",
+      "text": "Interesse anmelden und Kontakt aufnehmen"
+    },
+    {
+      "href": "/start",
+      "text": "Home"
+    },
+    {
+      "href": "/geschenkgutscheine",
+      "text": "Gutscheine"
+    },
+    {
+      "href": "/contact",
+      "text": "Kontakt"
+    },
+    {
+      "href": "/impressum",
+      "text": "Impressum"
+    },
+    {
+      "href": "/datenschutz",
+      "text": "Datenschutz"
+    },
+    {
+      "href": "/agb",
+      "text": "AGB"
+    },
+    {
+      "href": "/shop",
+      "text": "Shop"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/naturtherapeut",
+      "text": "Ausbildung Naturtherapeut"
+    },
+    {
+      "href": "/awake-in-the-wild",
+      "text": "Awake in the wild"
+    },
+    {
+      "href": "/quest",
+      "text": "Mens Quest Sweden"
+    },
+    {
+      "href": "/mindful-hunter",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "href": "/leadership-mentoring",
+      "text": "Mentoring"
+    }
+  ],
+  "external_links": [
+    {
+      "href": "https://www.youtube.com/embed/DIr7uXfvvWw",
+      "text": "Video"
+    },
+    {
+      "href": "https://www.instagram.com/the_school_of_nature/",
+      "text": ""
+    },
+    {
+      "href": "https://www.facebook.com/SchoolofN",
+      "text": ""
+    },
+    {
+      "href": "https://g.page/r/CbDA5xSkhTQwEBA",
+      "text": ""
+    },
+    {
+      "href": "https://www.youtube.com/channel/UC8eM3Bz7NRai3pAyzoWgDWQ",
+      "text": ""
+    },
+    {
+      "href": "https://www.pinterest.de/carstendujesief/",
+      "text": ""
+    }
+  ],
+  "path": "/mindful-hunter",
+  "status": 200,
+  "final_url": "https://www.school-of-nature.com/mindful-hunter",
+  "in_sitemap": true,
+  "lastmod": "2026-03-13"
+}

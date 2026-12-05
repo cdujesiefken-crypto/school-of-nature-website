@@ -1,0 +1,398 @@
+{
+  "url": "https://www.school-of-nature.com/awake-in-the-wild",
+  "title": "Awake in the wild | School Of Nature",
+  "meta_description": null,
+  "meta_robots": null,
+  "canonical": "https://www.school-of-nature.com/awake-in-the-wild",
+  "lang": "de",
+  "og": {
+    "og:title": "Awake in the wild | School Of Nature",
+    "og:image": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg",
+    "og:image:width": "2500",
+    "og:image:height": "1330",
+    "og:url": "https://www.school-of-nature.com/awake-in-the-wild",
+    "og:site_name": "School Of Nature",
+    "og:type": "website"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Awake in the wild | School Of Nature",
+    "twitter:image": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg"
+  },
+  "hreflang": [
+    {
+      "lang": "x-default",
+      "href": "https://www.school-of-nature.com/awake-in-the-wild"
+    },
+    {
+      "lang": "en-gb",
+      "href": "https://www.school-of-nature.com/en/awake-in-the-wild"
+    },
+    {
+      "lang": "de-de",
+      "href": "https://www.school-of-nature.com/awake-in-the-wild"
+    }
+  ],
+  "jsonld": [],
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "Mehr"
+    },
+    {
+      "tag": "p",
+      "text": "Mehr"
+    },
+    {
+      "tag": "h2",
+      "text": "AWAKE IN THE WILD"
+    },
+    {
+      "tag": "p",
+      "text": "Ein Retreat. Eine Reise in die Natur. Und zu Dir selbst."
+    },
+    {
+      "tag": "p",
+      "text": "​"
+    },
+    {
+      "tag": "p",
+      "text": "Die Natur als Spiegel ​"
+    },
+    {
+      "tag": "li",
+      "text": "Bis zu 3 Nächten unter freien Himmel oder Zelt im Wald, den Bergen oder am Meer."
+    },
+    {
+      "tag": "p",
+      "text": "Bis zu 3 Nächten unter freien Himmel oder Zelt im Wald, den Bergen oder am Meer."
+    },
+    {
+      "tag": "li",
+      "text": "Impulse, Reflexionen, Übungen und tiefgreifender Austausch in der Natur."
+    },
+    {
+      "tag": "p",
+      "text": "Impulse, Reflexionen, Übungen und tiefgreifender Austausch in der Natur."
+    },
+    {
+      "tag": "li",
+      "text": "Professionelle Begleitung durch Carsten"
+    },
+    {
+      "tag": "p",
+      "text": "Professionelle Begleitung durch Carsten"
+    },
+    {
+      "tag": "li",
+      "text": "Follow-up-Paket mit Email-Impulsen, Zoom Calls als Vor- und Nachbereitung"
+    },
+    {
+      "tag": "p",
+      "text": "Follow-up-Paket mit Email-Impulsen, Zoom Calls als Vor- und Nachbereitung"
+    },
+    {
+      "tag": "h5",
+      "text": "Du fühlst …"
+    },
+    {
+      "tag": "p",
+      "text": "Dich manchmal leer und müde?"
+    },
+    {
+      "tag": "p",
+      "text": "Du hast den Kopf voller Fragezeichen?"
+    },
+    {
+      "tag": "p",
+      "text": "Im Bauch rumort es."
+    },
+    {
+      "tag": "p",
+      "text": "Deine Emotionen überrennen Dich."
+    },
+    {
+      "tag": "p",
+      "text": "Irgendetwas stimmt nicht."
+    },
+    {
+      "tag": "h5",
+      "text": "Du weisst…"
+    },
+    {
+      "tag": "p",
+      "text": "das sich etwas ändern sollte."
+    },
+    {
+      "tag": "p",
+      "text": "Nur was?"
+    },
+    {
+      "tag": "p",
+      "text": "Dass Du Antworten brauchst."
+    },
+    {
+      "tag": "p",
+      "text": "Aber auf welche Fragen?"
+    },
+    {
+      "tag": "h4",
+      "text": "In der Natur findet Deine Seele nach Hause."
+    },
+    {
+      "tag": "p",
+      "text": "Mach Dich auf den Weg. Zu Deinem Inneren. Entdecke Verborgenes, werde wütend, schließe Frieden, erkenne Grenzen. Überschreite sie. Lerne Dich neu kennen. Wachse. Verändere Dich. Oder betrachte Dich einfach nur total verliebt. Gehe Deinen Weg zu mehr Klarheit, persönlichen Wachstum und tiefer Zufriedenheit Wach auf und werde wild."
+    },
+    {
+      "tag": "h5",
+      "text": "TERMINE"
+    },
+    {
+      "tag": "h6",
+      "text": "Individuell nach Absprache"
+    },
+    {
+      "tag": "p",
+      "text": "Home"
+    },
+    {
+      "tag": "p",
+      "text": "Video"
+    },
+    {
+      "tag": "p",
+      "text": "Gutscheine"
+    },
+    {
+      "tag": "p",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "p",
+      "text": "Newsletter"
+    },
+    {
+      "tag": "p",
+      "text": "Impressum"
+    },
+    {
+      "tag": "p",
+      "text": "Datenschutz"
+    },
+    {
+      "tag": "p",
+      "text": "AGB"
+    },
+    {
+      "tag": "p",
+      "text": "Shop"
+    },
+    {
+      "tag": "p",
+      "text": "Über uns"
+    },
+    {
+      "tag": "p",
+      "text": "Ausbildung Naturtherapeut"
+    },
+    {
+      "tag": "p",
+      "text": "Awake in the wild"
+    },
+    {
+      "tag": "p",
+      "text": "Mens Quest Sweden"
+    },
+    {
+      "tag": "p",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "tag": "p",
+      "text": "Mentoring"
+    },
+    {
+      "tag": "p",
+      "text": "Trage dich in unsere Mailingliste ein,"
+    },
+    {
+      "tag": "p",
+      "text": "um kein Event zu verpassen."
+    },
+    {
+      "tag": "p",
+      "text": "© 2023 School of Nature"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "AWAKE IN THE WILD"
+    },
+    {
+      "tag": "h5",
+      "text": "Du fühlst …"
+    },
+    {
+      "tag": "h5",
+      "text": "Du weisst…"
+    },
+    {
+      "tag": "h4",
+      "text": "In der Natur findet Deine Seele nach Hause."
+    },
+    {
+      "tag": "h5",
+      "text": "TERMINE"
+    },
+    {
+      "tag": "h6",
+      "text": "Individuell nach Absprache"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/714a53_d017ca4648da4efe80097d28d24deedb~mv2.jpg/v1/fill/w_288,h_162,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/714a53_d017ca4648da4efe80097d28d24deedb~mv2.jpg",
+      "alt": "",
+      "width": "1920",
+      "height": "1920",
+      "original": "https://static.wixstatic.com/media/714a53_d017ca4648da4efe80097d28d24deedb~mv2.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/714a53_5913da810d13421d8bc8bdc428216690~mv2.png/v1/fill/w_179,h_73,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/SchoolofNatur-neu2.png",
+      "alt": "SchoolofNatur-neu2.png",
+      "width": "179",
+      "height": "73",
+      "original": "https://static.wixstatic.com/media/714a53_5913da810d13421d8bc8bdc428216690~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
+      "alt": "Schwarz Instagram Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png",
+      "alt": "Schwarz Facebook Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/4daf0d4700a04cdc8ff7b682936de67d.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4daf0d4700a04cdc8ff7b682936de67d.png",
+      "alt": "Schwarz Google Icon Spielen",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/4daf0d4700a04cdc8ff7b682936de67d.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/78aa2057f0cb42fbbaffcbc36280a64a.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/78aa2057f0cb42fbbaffcbc36280a64a.png",
+      "alt": "Schwarz YouTube Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/78aa2057f0cb42fbbaffcbc36280a64a.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/8f6f59264a094af0b46e9f6c77dff83e.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8f6f59264a094af0b46e9f6c77dff83e.png",
+      "alt": "Schwarz Pinterest Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/8f6f59264a094af0b46e9f6c77dff83e.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg",
+      "alt": null,
+      "original": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "/contact",
+      "text": "Fragen? Melde Dich gerne bei uns!"
+    },
+    {
+      "href": "/start",
+      "text": "Home"
+    },
+    {
+      "href": "/geschenkgutscheine",
+      "text": "Gutscheine"
+    },
+    {
+      "href": "/contact",
+      "text": "Kontakt"
+    },
+    {
+      "href": "/impressum",
+      "text": "Impressum"
+    },
+    {
+      "href": "/datenschutz",
+      "text": "Datenschutz"
+    },
+    {
+      "href": "/agb",
+      "text": "AGB"
+    },
+    {
+      "href": "/shop",
+      "text": "Shop"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/naturtherapeut",
+      "text": "Ausbildung Naturtherapeut"
+    },
+    {
+      "href": "/awake-in-the-wild",
+      "text": "Awake in the wild"
+    },
+    {
+      "href": "/quest",
+      "text": "Mens Quest Sweden"
+    },
+    {
+      "href": "/mindful-hunter",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "href": "/leadership-mentoring",
+      "text": "Mentoring"
+    }
+  ],
+  "external_links": [
+    {
+      "href": "https://www.youtube.com/embed/DIr7uXfvvWw",
+      "text": "Video"
+    },
+    {
+      "href": "https://www.instagram.com/the_school_of_nature/",
+      "text": ""
+    },
+    {
+      "href": "https://www.facebook.com/SchoolofN",
+      "text": ""
+    },
+    {
+      "href": "https://g.page/r/CbDA5xSkhTQwEBA",
+      "text": ""
+    },
+    {
+      "href": "https://www.youtube.com/channel/UC8eM3Bz7NRai3pAyzoWgDWQ",
+      "text": ""
+    },
+    {
+      "href": "https://www.pinterest.de/carstendujesief/",
+      "text": ""
+    }
+  ],
+  "path": "/awake-in-the-wild",
+  "status": 200,
+  "final_url": "https://www.school-of-nature.com/awake-in-the-wild",
+  "in_sitemap": true,
+  "lastmod": "2026-03-13"
+}

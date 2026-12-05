@@ -1,0 +1,302 @@
+{
+  "url": "https://www.school-of-nature.com/",
+  "title": "Wird überarbeitet | School Of Nature",
+  "meta_description": null,
+  "meta_robots": null,
+  "canonical": "https://www.school-of-nature.com",
+  "lang": "de",
+  "og": {
+    "og:title": "Wird überarbeitet | School Of Nature",
+    "og:image": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg",
+    "og:image:width": "2500",
+    "og:image:height": "1330",
+    "og:url": "https://www.school-of-nature.com",
+    "og:site_name": "School Of Nature",
+    "og:type": "website"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Wird überarbeitet | School Of Nature",
+    "twitter:image": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg"
+  },
+  "hreflang": [
+    {
+      "lang": "x-default",
+      "href": "https://www.school-of-nature.com/"
+    },
+    {
+      "lang": "en-gb",
+      "href": "https://www.school-of-nature.com/en"
+    },
+    {
+      "lang": "de-de",
+      "href": "https://www.school-of-nature.com/"
+    }
+  ],
+  "jsonld": [
+    {
+      "@context": "https://schema.org/",
+      "@type": "LocalBusiness",
+      "name": "School of Nature - eine Marke der Pure Blue GmbH",
+      "url": "https://www.school-of-nature.com",
+      "image": "https://static.wixstatic.com/media/2733d3_23902305d20d4fa39a87121fba50bbea~mv2.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "DE",
+        "addressLocality": "Jesteburg",
+        "postalCode": "21266",
+        "streetAddress": "18 Roybergschneise"
+      }
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "WebSite",
+      "name": "School Of Nature",
+      "url": "https://www.school-of-nature.com"
+    }
+  ],
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "Mehr"
+    },
+    {
+      "tag": "p",
+      "text": "Mehr"
+    },
+    {
+      "tag": "h3",
+      "text": "Wir überarbeiten gerade unsere Seite und sind bald wieder für Euch da..."
+    },
+    {
+      "tag": "p",
+      "text": "Home"
+    },
+    {
+      "tag": "p",
+      "text": "Video"
+    },
+    {
+      "tag": "p",
+      "text": "Gutscheine"
+    },
+    {
+      "tag": "p",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "p",
+      "text": "Newsletter"
+    },
+    {
+      "tag": "p",
+      "text": "Impressum"
+    },
+    {
+      "tag": "p",
+      "text": "Datenschutz"
+    },
+    {
+      "tag": "p",
+      "text": "AGB"
+    },
+    {
+      "tag": "p",
+      "text": "Shop"
+    },
+    {
+      "tag": "p",
+      "text": "Über uns"
+    },
+    {
+      "tag": "p",
+      "text": "Ausbildung Naturtherapeut"
+    },
+    {
+      "tag": "p",
+      "text": "Awake in the wild"
+    },
+    {
+      "tag": "p",
+      "text": "Mens Quest Sweden"
+    },
+    {
+      "tag": "p",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "tag": "p",
+      "text": "Mentoring"
+    },
+    {
+      "tag": "p",
+      "text": "Trage dich in unsere Mailingliste ein,"
+    },
+    {
+      "tag": "p",
+      "text": "um kein Event zu verpassen."
+    },
+    {
+      "tag": "p",
+      "text": "​"
+    },
+    {
+      "tag": "p",
+      "text": "© 2023 School of Nature"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h3",
+      "text": "Wir überarbeiten gerade unsere Seite und sind bald wieder für Euch da..."
+    }
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/11062b_caa3d3c782ab4cd3a4020c52d5ba3c76f000.jpg/v1/fill/w_288,h_162,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11062b_caa3d3c782ab4cd3a4020c52d5ba3c76f000.jpg",
+      "alt": "",
+      "width": "1920",
+      "height": "1920",
+      "original": "https://static.wixstatic.com/media/11062b_caa3d3c782ab4cd3a4020c52d5ba3c76f000.jpg"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/714a53_5913da810d13421d8bc8bdc428216690~mv2.png/v1/fill/w_179,h_73,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/SchoolofNatur-neu2.png",
+      "alt": "SchoolofNatur-neu2.png",
+      "width": "179",
+      "height": "73",
+      "original": "https://static.wixstatic.com/media/714a53_5913da810d13421d8bc8bdc428216690~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_23902305d20d4fa39a87121fba50bbea~mv2.png/v1/fill/w_152,h_152,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2733d3_23902305d20d4fa39a87121fba50bbea~mv2.png",
+      "alt": "",
+      "width": "152",
+      "height": "152",
+      "original": "https://static.wixstatic.com/media/2733d3_23902305d20d4fa39a87121fba50bbea~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
+      "alt": "Schwarz Instagram Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png",
+      "alt": "Schwarz Facebook Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/4daf0d4700a04cdc8ff7b682936de67d.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4daf0d4700a04cdc8ff7b682936de67d.png",
+      "alt": "Schwarz Google Icon Spielen",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/4daf0d4700a04cdc8ff7b682936de67d.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/78aa2057f0cb42fbbaffcbc36280a64a.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/78aa2057f0cb42fbbaffcbc36280a64a.png",
+      "alt": "Schwarz YouTube Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/78aa2057f0cb42fbbaffcbc36280a64a.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/8f6f59264a094af0b46e9f6c77dff83e.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8f6f59264a094af0b46e9f6c77dff83e.png",
+      "alt": "Schwarz Pinterest Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/8f6f59264a094af0b46e9f6c77dff83e.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg",
+      "alt": null,
+      "original": "https://static.wixstatic.com/media/2733d3_03de340526874f0fa897243f1b57caae%7Emv2.jpg"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "/start",
+      "text": "Home"
+    },
+    {
+      "href": "/geschenkgutscheine",
+      "text": "Gutscheine"
+    },
+    {
+      "href": "/contact",
+      "text": "Kontakt"
+    },
+    {
+      "href": "/impressum",
+      "text": "Impressum"
+    },
+    {
+      "href": "/datenschutz",
+      "text": "Datenschutz"
+    },
+    {
+      "href": "/agb",
+      "text": "AGB"
+    },
+    {
+      "href": "/shop",
+      "text": "Shop"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/naturtherapeut",
+      "text": "Ausbildung Naturtherapeut"
+    },
+    {
+      "href": "/awake-in-the-wild",
+      "text": "Awake in the wild"
+    },
+    {
+      "href": "/quest",
+      "text": "Mens Quest Sweden"
+    },
+    {
+      "href": "/mindful-hunter",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "href": "/leadership-mentoring",
+      "text": "Mentoring"
+    }
+  ],
+  "external_links": [
+    {
+      "href": "https://www.youtube.com/embed/DIr7uXfvvWw",
+      "text": "Video"
+    },
+    {
+      "href": "https://www.instagram.com/the_school_of_nature/",
+      "text": ""
+    },
+    {
+      "href": "https://www.facebook.com/SchoolofN",
+      "text": ""
+    },
+    {
+      "href": "https://g.page/r/CbDA5xSkhTQwEBA",
+      "text": ""
+    },
+    {
+      "href": "https://www.youtube.com/channel/UC8eM3Bz7NRai3pAyzoWgDWQ",
+      "text": ""
+    },
+    {
+      "href": "https://www.pinterest.de/carstendujesief/",
+      "text": ""
+    }
+  ],
+  "path": "/",
+  "status": 200,
+  "final_url": "https://www.school-of-nature.com/",
+  "in_sitemap": true,
+  "lastmod": "2026-03-13"
+}

@@ -1,0 +1,523 @@
+{
+  "url": "https://www.school-of-nature.com/product-page/the-mindful-hunter",
+  "title": "The Mindful Hunter | School Of Nature",
+  "meta_description": null,
+  "meta_robots": "index",
+  "canonical": "https://www.school-of-nature.com/product-page/the-mindful-hunter",
+  "lang": "de",
+  "og": {
+    "og:title": "The Mindful Hunter | School Of Nature",
+    "og:description": "Zusammenfassung der Experience:\n • Preis: 785,- inkl. MwSt.\n • 3 Tage Waldcamp übernachten samt Zelt und Verpflegung​ im Schlosswald von Baron Freyberg (Eigenanreise)\n • Begleitung eines Jägers samt Zubereitung des Fleisches, diversen Exkursionen und Kursen\n \nDatumsoptionen 2024 folgen (Updates abonnieren(https://www.school-of-nature.com/contact)):\n \n \nWas ist enthalten?\n • 3 Tage und Nächte in einem eigenen Zelt auf einer schönen Waldlichtung oder unter Baumkronen.\n • Alle Mahlzeiten sind inklusive und werden gemeinsam zubereitet\n • Nichtalkoholische Getränke wie Tee, Kaffee, Wasser, Saft sind inklusive\n • 3 Ansitze auf Wild auf Wunsch mit einem erfahrenen Jäger\n • Alle Übungen, Meditationen und Waldexkursionen\n • Erlegtes Wild kann nach Absprache übernommen werden\n • Wir werden maximal 10 Teilnehmer sein",
+    "og:image": "https://static.wixstatic.com/media/2733d3_298e72cecf5a450ea6b3fa520a9bf7a2~mv2.png/v1/fit/w_500,h_500,q_90/file.png",
+    "og:image:width": "580",
+    "og:image:height": "580",
+    "og:url": "https://www.school-of-nature.com/product-page/the-mindful-hunter",
+    "og:site_name": "School Of Nature",
+    "og:type": "product",
+    "og:availability": "InStock"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "The Mindful Hunter | School Of Nature",
+    "twitter:description": "Zusammenfassung der Experience:\n • Preis: 785,- inkl. MwSt.\n • 3 Tage Waldcamp übernachten samt Zelt und Verpflegung​ im Schlosswald von Baron Freyberg (Eigenanreise)\n • Begleitung eines Jägers samt Zubereitung des Fleisches, diversen Exkursionen und Kursen\n \nDatumsoptionen 2024 folgen (Updates abonnieren(https://www.school-of-nature.com/contact)):\n \n \nWas ist enthalten?\n • 3 Tage und Nächte in einem eigenen Zelt auf einer schönen Waldlichtung oder unter Baumkronen.\n • Alle Mahlzeiten sind inklusive und werden gemeinsam zubereitet\n • Nichtalkoholische Getränke wie Tee, Kaffee, Wasser, Saft sind inklusive\n • 3 Ansitze auf Wild auf Wunsch mit einem erfahrenen Jäger\n • Alle Übungen, Meditationen und Waldexkursionen\n • Erlegtes Wild kann nach Absprache übernommen werden\n • Wir werden maximal 10 Teilnehmer sein",
+    "twitter:image": "https://static.wixstatic.com/media/2733d3_298e72cecf5a450ea6b3fa520a9bf7a2~mv2.png/v1/fit/w_500,h_500,q_90/file.png"
+  },
+  "hreflang": [
+    {
+      "lang": "x-default",
+      "href": "https://www.school-of-nature.com/product-page/the-mindful-hunter"
+    },
+    {
+      "lang": "en-gb",
+      "href": "https://www.school-of-nature.com/en/product-page/the-mindful-hunter"
+    },
+    {
+      "lang": "de-de",
+      "href": "https://www.school-of-nature.com/product-page/the-mindful-hunter"
+    }
+  ],
+  "jsonld": [
+    {
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": "The Mindful Hunter",
+      "description": "Zusammenfassung der Experience:\n • Preis: 785,- inkl. MwSt.\n • 3 Tage Waldcamp übernachten samt Zelt und Verpflegung​ im Schlosswald von Baron Freyberg (Eigenanreise)\n • Begleitung eines Jägers samt Zubereitung des Fleisches, diversen Exkursionen und Kursen\n \nDatumsoptionen 2024 folgen (Updates abonnieren(https://www.school-of-nature.com/contact)):\n \n \nWas ist enthalten?\n • 3 Tage und Nächte in einem eigenen Zelt auf einer schönen Waldlichtung oder unter Baumkronen.\n • Alle Mahlzeiten sind inklusive und werden gemeinsam zubereitet\n • Nichtalkoholische Getränke wie Tee, Kaffee, Wasser, Saft sind inklusive\n • 3 Ansitze auf Wild auf Wunsch mit einem erfahrenen Jäger\n • Alle Übungen, Meditationen und Waldexkursionen\n • Erlegtes Wild kann nach Absprache übernommen werden\n • Wir werden maximal 10 Teilnehmer sein",
+      "sku": "TMH2022",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "height": "580",
+          "width": "580",
+          "contentUrl": "https://static.wixstatic.com/media/2733d3_298e72cecf5a450ea6b3fa520a9bf7a2~mv2.png/v1/fit/w_500,h_500,q_90/file.png",
+          "representativeOfPage": true,
+          "thumbnail": {
+            "@type": "ImageObject",
+            "height": "50",
+            "width": "50",
+            "contentUrl": "https://static.wixstatic.com/media/2733d3_298e72cecf5a450ea6b3fa520a9bf7a2~mv2.png/v1/fit/w_50,h_50,q_90/file.png"
+          }
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.school-of-nature.com/product-page/the-mindful-hunter",
+        "priceCurrency": "EUR",
+        "price": "785",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@type": "Organization",
+          "name": "School of Nature - eine Marke der Pure Blue GmbH",
+          "sameAs": "https://www.school-of-nature.com"
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "Mehr"
+    },
+    {
+      "tag": "p",
+      "text": "Mehr"
+    },
+    {
+      "tag": "p",
+      "text": "Zusammenfassung der Experience:"
+    },
+    {
+      "tag": "li",
+      "text": "Preis: 785,- inkl. MwSt."
+    },
+    {
+      "tag": "p",
+      "text": "Preis: 785,- inkl. MwSt."
+    },
+    {
+      "tag": "li",
+      "text": "3 Tage Waldcamp übernachten samt Zelt und Verpflegung​ im Schlosswald von Baron Freyberg (Eigenanreise)"
+    },
+    {
+      "tag": "p",
+      "text": "3 Tage Waldcamp übernachten samt Zelt und Verpflegung​ im Schlosswald von Baron Freyberg (Eigenanreise)"
+    },
+    {
+      "tag": "li",
+      "text": "Begleitung eines Jägers samt Zubereitung des Fleisches, diversen Exkursionen und Kursen"
+    },
+    {
+      "tag": "p",
+      "text": "Begleitung eines Jägers samt Zubereitung des Fleisches, diversen Exkursionen und Kursen"
+    },
+    {
+      "tag": "p",
+      "text": "Datumsoptionen 2024 folgen ( Updates abonnieren ):"
+    },
+    {
+      "tag": "p",
+      "text": "Was ist enthalten?"
+    },
+    {
+      "tag": "li",
+      "text": "3 Tage und Nächte in einem eigenen Zelt auf einer schönen Waldlichtung oder unter Baumkronen."
+    },
+    {
+      "tag": "p",
+      "text": "3 Tage und Nächte in einem eigenen Zelt auf einer schönen Waldlichtung oder unter Baumkronen."
+    },
+    {
+      "tag": "li",
+      "text": "Alle Mahlzeiten sind inklusive und werden gemeinsam zubereitet"
+    },
+    {
+      "tag": "p",
+      "text": "Alle Mahlzeiten sind inklusive und werden gemeinsam zubereitet"
+    },
+    {
+      "tag": "li",
+      "text": "Nichtalkoholische Getränke wie Tee, Kaffee, Wasser, Saft sind inklusive"
+    },
+    {
+      "tag": "p",
+      "text": "Nichtalkoholische Getränke wie Tee, Kaffee, Wasser, Saft sind inklusive"
+    },
+    {
+      "tag": "li",
+      "text": "3 Ansitze auf Wild auf Wunsch mit einem erfahrenen Jäger"
+    },
+    {
+      "tag": "p",
+      "text": "3 Ansitze auf Wild auf Wunsch mit einem erfahrenen Jäger"
+    },
+    {
+      "tag": "li",
+      "text": "Alle Übungen, Meditationen und Waldexkursionen"
+    },
+    {
+      "tag": "p",
+      "text": "Alle Übungen, Meditationen und Waldexkursionen"
+    },
+    {
+      "tag": "li",
+      "text": "Erlegtes Wild kann nach Absprache übernommen werden"
+    },
+    {
+      "tag": "p",
+      "text": "Erlegtes Wild kann nach Absprache übernommen werden"
+    },
+    {
+      "tag": "li",
+      "text": "Wir werden maximal 10 Teilnehmer sein"
+    },
+    {
+      "tag": "p",
+      "text": "Wir werden maximal 10 Teilnehmer sein"
+    },
+    {
+      "tag": "h1",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "tag": "button",
+      "text": "Auswählen"
+    },
+    {
+      "tag": "button",
+      "text": "In den Warenkorb"
+    },
+    {
+      "tag": "button",
+      "text": "Sofort kaufen"
+    },
+    {
+      "tag": "li",
+      "text": "Angebotsdetails Wir laden Dich ein - 3 Tage auf der Jagd. Campleben. Eintauchen in die Natur. Zeit für Dich. Lass Dich in die Geheimnisse der Jagd einführen. Tauche ein in den Rhythmus der Natur. Beobachte Wild, erkunde den Wald. Finde neue Verbindungen. Entdecke Gemeinschaft. Lass den Alltag weit hinter Dir und schaffe Klarheit. Was ist wirklich wichtig? Werde vom Gejagten zum Jäger"
+    },
+    {
+      "tag": "button",
+      "text": "Angebotsdetails"
+    },
+    {
+      "tag": "h2",
+      "text": "Angebotsdetails"
+    },
+    {
+      "tag": "p",
+      "text": "Wir laden Dich ein - 3 Tage auf der Jagd. Campleben. Eintauchen in die Natur. Zeit für Dich."
+    },
+    {
+      "tag": "p",
+      "text": "Lass Dich in die Geheimnisse der Jagd einführen. Tauche ein in den Rhythmus der Natur. Beobachte Wild, erkunde den Wald. Finde neue Verbindungen. Entdecke Gemeinschaft. Lass den Alltag weit hinter Dir und schaffe Klarheit."
+    },
+    {
+      "tag": "p",
+      "text": "Was ist wirklich wichtig?"
+    },
+    {
+      "tag": "p",
+      "text": "Werde vom Gejagten zum Jäger"
+    },
+    {
+      "tag": "li",
+      "text": "Buchungsbedingungen Stornierbar bis 14 Tage vorher."
+    },
+    {
+      "tag": "button",
+      "text": "Buchungsbedingungen"
+    },
+    {
+      "tag": "h2",
+      "text": "Buchungsbedingungen"
+    },
+    {
+      "tag": "p",
+      "text": "Stornierbar bis 14 Tage vorher."
+    },
+    {
+      "tag": "li",
+      "text": "Teilnahmebedingungen Volljährig Lebensmittelunverträglichkeiten und Allergien müssen vorab angegeben werden. Kein Alkohol, Keine Drogen"
+    },
+    {
+      "tag": "button",
+      "text": "Teilnahmebedingungen"
+    },
+    {
+      "tag": "h2",
+      "text": "Teilnahmebedingungen"
+    },
+    {
+      "tag": "li",
+      "text": "Volljährig"
+    },
+    {
+      "tag": "p",
+      "text": "Volljährig"
+    },
+    {
+      "tag": "li",
+      "text": "Lebensmittelunverträglichkeiten und Allergien müssen vorab angegeben werden."
+    },
+    {
+      "tag": "p",
+      "text": "Lebensmittelunverträglichkeiten und Allergien müssen vorab angegeben werden."
+    },
+    {
+      "tag": "li",
+      "text": "Kein Alkohol, Keine Drogen"
+    },
+    {
+      "tag": "p",
+      "text": "Kein Alkohol, Keine Drogen"
+    },
+    {
+      "tag": "p",
+      "text": "Home"
+    },
+    {
+      "tag": "p",
+      "text": "Video"
+    },
+    {
+      "tag": "p",
+      "text": "Gutscheine"
+    },
+    {
+      "tag": "p",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "p",
+      "text": "Newsletter"
+    },
+    {
+      "tag": "p",
+      "text": "Impressum"
+    },
+    {
+      "tag": "p",
+      "text": "Datenschutz"
+    },
+    {
+      "tag": "p",
+      "text": "AGB"
+    },
+    {
+      "tag": "p",
+      "text": "Shop"
+    },
+    {
+      "tag": "p",
+      "text": "Über uns"
+    },
+    {
+      "tag": "p",
+      "text": "Ausbildung Naturtherapeut"
+    },
+    {
+      "tag": "p",
+      "text": "Awake in the wild"
+    },
+    {
+      "tag": "p",
+      "text": "Mens Quest Sweden"
+    },
+    {
+      "tag": "p",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "tag": "p",
+      "text": "Mentoring"
+    },
+    {
+      "tag": "p",
+      "text": "Trage dich in unsere Mailingliste ein,"
+    },
+    {
+      "tag": "p",
+      "text": "um kein Event zu verpassen."
+    },
+    {
+      "tag": "p",
+      "text": "​"
+    },
+    {
+      "tag": "p",
+      "text": "© 2023 School of Nature"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "tag": "h2",
+      "text": "Angebotsdetails"
+    },
+    {
+      "tag": "h2",
+      "text": "Buchungsbedingungen"
+    },
+    {
+      "tag": "h2",
+      "text": "Teilnahmebedingungen"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/714a53_5913da810d13421d8bc8bdc428216690~mv2.png/v1/fill/w_179,h_73,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/SchoolofNatur-neu2.png",
+      "alt": "SchoolofNatur-neu2.png",
+      "width": "179",
+      "height": "73",
+      "original": "https://static.wixstatic.com/media/714a53_5913da810d13421d8bc8bdc428216690~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_298e72cecf5a450ea6b3fa520a9bf7a2~mv2.png/v1/fill/w_58,h_58,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2733d3_298e72cecf5a450ea6b3fa520a9bf7a2~mv2.png",
+      "alt": "The Mindful Hunter",
+      "width": "580",
+      "height": "580",
+      "original": "https://static.wixstatic.com/media/2733d3_298e72cecf5a450ea6b3fa520a9bf7a2~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01c3aff52f2a4dffa526d7a9843d46ea.png",
+      "alt": "Schwarz Instagram Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fdef751204647a3bbd7eaa2827ed4f9.png",
+      "alt": "Schwarz Facebook Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/4daf0d4700a04cdc8ff7b682936de67d.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4daf0d4700a04cdc8ff7b682936de67d.png",
+      "alt": "Schwarz Google Icon Spielen",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/4daf0d4700a04cdc8ff7b682936de67d.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/78aa2057f0cb42fbbaffcbc36280a64a.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/78aa2057f0cb42fbbaffcbc36280a64a.png",
+      "alt": "Schwarz YouTube Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/78aa2057f0cb42fbbaffcbc36280a64a.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/8f6f59264a094af0b46e9f6c77dff83e.png/v1/fill/w_34,h_34,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8f6f59264a094af0b46e9f6c77dff83e.png",
+      "alt": "Schwarz Pinterest Icon",
+      "width": "34",
+      "height": "34",
+      "original": "https://static.wixstatic.com/media/8f6f59264a094af0b46e9f6c77dff83e.png"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "/contact",
+      "text": "Updates abonnieren"
+    },
+    {
+      "href": "/start",
+      "text": "Home"
+    },
+    {
+      "href": "/geschenkgutscheine",
+      "text": "Gutscheine"
+    },
+    {
+      "href": "/contact",
+      "text": "Kontakt"
+    },
+    {
+      "href": "/impressum",
+      "text": "Impressum"
+    },
+    {
+      "href": "/datenschutz",
+      "text": "Datenschutz"
+    },
+    {
+      "href": "/agb",
+      "text": "AGB"
+    },
+    {
+      "href": "/shop",
+      "text": "Shop"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/naturtherapeut",
+      "text": "Ausbildung Naturtherapeut"
+    },
+    {
+      "href": "/awake-in-the-wild",
+      "text": "Awake in the wild"
+    },
+    {
+      "href": "/quest",
+      "text": "Mens Quest Sweden"
+    },
+    {
+      "href": "/mindful-hunter",
+      "text": "The Mindful Hunter"
+    },
+    {
+      "href": "/leadership-mentoring",
+      "text": "Mentoring"
+    }
+  ],
+  "external_links": [
+    {
+      "href": "http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.school-of-nature.com%2Fproduct-page%2Fthe-mindful-hunter&title=The+Mindful+Hunter",
+      "text": ""
+    },
+    {
+      "href": "http://pinterest.com/pin/create/button/?url=https%3A%2F%2Fwww.school-of-nature.com%2Fproduct-page%2Fthe-mindful-hunter&media=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F2733d3_298e72cecf5a450ea6b3fa520a9bf7a2~mv2.png%2Fv1%2Ffill%2Fw_580%2Ch_580%2Cal_c%2F2733d3_298e72cecf5a450ea6b3fa520a9bf7a2~mv2.png&description=The+Mindful+Hunter",
+      "text": ""
+    },
+    {
+      "href": "https://api.whatsapp.com/send?text=https%3A%2F%2Fwww.school-of-nature.com%2Fproduct-page%2Fthe-mindful-hunter",
+      "text": ""
+    },
+    {
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.school-of-nature.com%2Fproduct-page%2Fthe-mindful-hunter&text=The+Mindful+Hunter%0A",
+      "text": ""
+    },
+    {
+      "href": "https://www.youtube.com/embed/DIr7uXfvvWw",
+      "text": "Video"
+    },
+    {
+      "href": "https://www.instagram.com/the_school_of_nature/",
+      "text": ""
+    },
+    {
+      "href": "https://www.facebook.com/SchoolofN",
+      "text": ""
+    },
+    {
+      "href": "https://g.page/r/CbDA5xSkhTQwEBA",
+      "text": ""
+    },
+    {
+      "href": "https://www.youtube.com/channel/UC8eM3Bz7NRai3pAyzoWgDWQ",
+      "text": ""
+    },
+    {
+      "href": "https://www.pinterest.de/carstendujesief/",
+      "text": ""
+    }
+  ],
+  "path": "/product-page/the-mindful-hunter",
+  "status": 200,
+  "final_url": "https://www.school-of-nature.com/product-page/the-mindful-hunter",
+  "in_sitemap": true,
+  "lastmod": "2026-11-04"
+}
